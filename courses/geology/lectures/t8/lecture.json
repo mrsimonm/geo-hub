@@ -268,7 +268,7 @@
     },
     {
       "id": "t8-longest",
-      "q": "Which pair on the slide has the LONGEST half-life?",
+      "q": "In the slide 14 table, which pair has the LONGEST half-life?",
       "answer": "Rubidium-87 / Strontium-87",
       "wrong": [
         "Uranium-238 / Lead-206",
@@ -416,7 +416,7 @@
     },
     {
       "id": "t8-life",
-      "q": "According to the slide, when did life first appear?",
+      "q": "According to slide 21, when did life first appear?",
       "answer": "More than 3.5 Ga",
       "wrong": [
         "About 540 Ma",
@@ -610,7 +610,7 @@
     },
     {
       "id": "t8-future",
-      "q": "What does the slide say about the future?",
+      "q": "What does slide 32 say about the future?",
       "answer": "There will probably be another supercontinent",
       "wrong": [
         "The continents will stay dispersed as they are today",
