@@ -11,9 +11,9 @@
     "**Relative dating** puts events in order: **superposition** (younger on top), **original horizontality**, **lateral continuity**, **cross-cutting** (whatever cuts is younger).",
     "**Absolute dating** = the age in years from **radioactive decay**. **Parent** isotope → **daughter** isotope; **half-life** = time for half of the parent atoms to decay.",
     "Pairs: **U-238 → Pb-206** (4.5 billion yr), **K-40 → Ar-40**, **Rb-87 → Sr-87** for old rocks; **C-14 → N-14** (5,730 yr) only for young events.",
-    "Time units **eon > era > period > epoch > age** (geochronology); the rocks formed in them: **eonthem > erathem > system > series > stage** (chronostratigraphy).",
+    "Time scale: **Hadean → Archean → Proterozoic → Phanerozoic**; the Phanerozoic eras are **Paleozoic → Mesozoic → Cenozoic**.",
     "Earth ~**4.6 Ga**. **Hadean** 4.6–4 Ga (lava planet, no rocks), **Archean** 4–2.5 Ga (first continental crust, stromatolites, photosynthesis), **Proterozoic** 2.5 Ga–540 Ma (oxygen rise, eukaryotes, multicellular life). **Phanerozoic** from ~540 Ma.",
-    "**Supercontinent cycle** = the Wilson cycle repeated: **Kenorland** ~2.7 Ga, **Columbia (Nuna)** ~1.8 Ga, **Rodinia** ~1.0 Ga, **Pannotia** ~600 Ma, **Pangea** ~300 Ma."
+    "**Supercontinent cycle** = the Wilson cycle repeated: all continents merge into one, then break up again."
   ],
   "must": "dating principles, half-life and the eons",
   "next": "Monday 30 Nov",
@@ -313,30 +313,6 @@
       "e": "Slide 18: Darwin needed deep time to explain the evolution of species. Radioactivity was only discovered in 1896 (Becquerel)."
     },
     {
-      "id": "t8-units",
-      "q": "What is the correct order of geochronological units, from largest to smallest?",
-      "answer": "Eon, era, period, epoch, age",
-      "wrong": [
-        "Era, eon, period, age, epoch",
-        "Period, era, eon, epoch, age",
-        "Eon, period, era, age, epoch"
-      ],
-      "e": "Eon > era > period > epoch > age.",
-      "fol": true
-    },
-    {
-      "id": "t8-system",
-      "q": "Which chronostratigraphic unit matches the geochronological PERIOD?",
-      "h": "Rocks formed during a period.",
-      "answer": "System",
-      "wrong": [
-        "Series",
-        "Stage",
-        "Erathem"
-      ],
-      "e": "Eon–eonthem, era–erathem, period–system, epoch–series, age–stage."
-    },
-    {
       "id": "t8-holo",
       "q": "Which epoch are we living in now?",
       "answer": "Holocene",
@@ -357,28 +333,6 @@
         "The geological study of large-scale regions using several disciplines"
       ],
       "e": "Slide 20 definition. The wrong options are absolute dating, historical geology and regional geology."
-    },
-    {
-      "id": "t8-litho",
-      "q": "Which kind of stratigraphy is based on rock type (lithology), with units like formation, member and group?",
-      "answer": "Lithostratigraphy",
-      "wrong": [
-        "Biostratigraphy",
-        "Chronostratigraphy",
-        "Geochronology"
-      ],
-      "e": "Litho = rock. Bio = fossils (biozone). Chrono = relative time (system, series, stage)."
-    },
-    {
-      "id": "t8-bio",
-      "q": "Biostratigraphy divides rocks by …",
-      "answer": "Their fossil content (biozones)",
-      "wrong": [
-        "Their rock type (formations, members, groups)",
-        "Absolute radiometric ages (e.g. 341 ± 3 Ma)",
-        "Relative geological time (systems, series, stages)"
-      ],
-      "e": "Slide 20 table: bio = fossils (biozone). Rock type = lithostratigraphy, radiometric ages = geochronology, relative time = chronostratigraphy."
     },
     {
       "id": "t8-age",
@@ -584,40 +538,6 @@
       ],
       "e": "Supercontinents form and break up again and again over hundreds of millions of years.",
       "fol": true
-    },
-    {
-      "id": "t8-pangea",
-      "q": "When did Pangea exist?",
-      "answer": "About 300 Ma",
-      "wrong": [
-        "About 1.0 Ga",
-        "About 2.7 Ga",
-        "About 600 Ma"
-      ],
-      "e": "Pangea ~300 Ma. Rodinia ~1.0 Ga, Pannotia ~600 Ma, Kenorland ~2.7 Ga."
-    },
-    {
-      "id": "t8-sccorder",
-      "q": "What is the correct order of supercontinents, from oldest to youngest?",
-      "answer": "Kenorland, Columbia (Nuna), Rodinia, Pannotia, Pangea",
-      "wrong": [
-        "Pangea, Rodinia, Pannotia, Columbia, Kenorland",
-        "Rodinia, Kenorland, Pangea, Columbia, Pannotia",
-        "Columbia, Kenorland, Pannotia, Rodinia, Pangea"
-      ],
-      "e": "~2.7 Ga, ~1.8 Ga, ~1.0 Ga, ~600 Ma, ~300 Ma.",
-      "fol": true
-    },
-    {
-      "id": "t8-future",
-      "q": "What does slide 32 say about the future?",
-      "answer": "There will probably be another supercontinent",
-      "wrong": [
-        "The continents will stay dispersed as they are today",
-        "Pangea was the last supercontinent",
-        "Rodinia will re-form from today's continents"
-      ],
-      "e": "Today the continents are dispersed; in the future they will probably merge again."
     }
   ],
   "vocab": [
@@ -708,16 +628,6 @@
     },
     {
       "group": "Geological time",
-      "term": "Geochronology",
-      "meaning": "Divides time itself: eon, era, period, epoch, age. Also the absolute dating of rocks, e.g. 341 ± 3 Ma."
-    },
-    {
-      "group": "Geological time",
-      "term": "Chronostratigraphy",
-      "meaning": "Divides rocks by the relative time they represent: eonthem, erathem, system, series, stage."
-    },
-    {
-      "group": "Geological time",
       "term": "Unconformity",
       "meaning": "A surface between two rock sequences that marks a hiatus: a period of non-deposition or active erosion. Example: Siccar Point, Scotland."
     },
@@ -728,18 +638,8 @@
     },
     {
       "group": "Geological time",
-      "term": "Lithostratigraphy",
-      "meaning": "Stratigraphy based on rock type (lithology). Units: formation, member, group."
-    },
-    {
-      "group": "Geological time",
-      "term": "Biostratigraphy",
-      "meaning": "Stratigraphy based on fossil content. Unit: biozone."
-    },
-    {
-      "group": "Geological time",
       "term": "Eon",
-      "meaning": "The largest unit of geological time, e.g. Archean, Phanerozoic. Matching rock unit: eonthem."
+      "meaning": "The largest unit of geological time, e.g. Archean, Phanerozoic."
     },
     {
       "group": "Geological time",
@@ -749,7 +649,7 @@
     {
       "group": "Geological time",
       "term": "Period",
-      "meaning": "A unit of geological time inside an era, e.g. Jurassic. Matching rock unit: system."
+      "meaning": "A unit of geological time inside an era, e.g. Jurassic."
     },
     {
       "group": "Early Earth",
@@ -825,16 +725,6 @@
       "group": "Supercontinents",
       "term": "Supercontinent cycle",
       "meaning": "The repetition of the Wilson cycle: all continents merge into one and then break up again."
-    },
-    {
-      "group": "Supercontinents",
-      "term": "Rodinia",
-      "meaning": "Supercontinent at ~1.0 Ga."
-    },
-    {
-      "group": "Supercontinents",
-      "term": "Pangea",
-      "meaning": "The most recent supercontinent, ~300 Ma."
     }
   ],
   "confusable": [
@@ -860,13 +750,6 @@
       "Decay chain"
     ],
     [
-      "Geochronology",
-      "Chronostratigraphy",
-      "Lithostratigraphy",
-      "Biostratigraphy",
-      "Stratigraphy"
-    ],
-    [
       "Hadean",
       "Archean",
       "Proterozoic",
@@ -883,10 +766,6 @@
       "Orogen",
       "Terrane",
       "Basin"
-    ],
-    [
-      "Rodinia",
-      "Pangea"
     ]
   ],
   "facts": [
@@ -982,18 +861,9 @@
       6,
       "An unconformity marks a hiatus: a period of non-deposition or active {erosion|folding|volcanism|metamorphism}."
     ],
-    [
-      7,
-      "The geochronological units from largest to smallest are eon, era, {period|age|stage|system}, epoch, age."
-    ],
-    [
-      7,
-      "The rock unit that matches a period is a {system|series|stage|erathem}."
-    ],
-    [
-      7,
-      "The rock unit that matches an epoch is a {series|system|stage|eonthem}."
-    ],
+    null,
+    null,
+    null,
     [
       7,
       "The Mesozoic era contains the Triassic, Jurassic and {Cretaceous|Permian|Devonian|Neogene} periods."
@@ -1002,14 +872,8 @@
       7,
       "The Carboniferous is split into the Mississippian and the {Pennsylvanian|Permian|Devonian|Silurian}."
     ],
-    [
-      8,
-      "Lithostratigraphy is based on {rock type|fossils|absolute ages|magnetism} and uses formations, members and groups."
-    ],
-    [
-      8,
-      "The unit of biostratigraphy is the {biozone|formation|stage|eon}."
-    ],
+    null,
+    null,
     [
       8,
       "The Earth is about {4.6|2.5|13.8|0.54} billion years old."
@@ -1074,22 +938,13 @@
       12,
       "The supercontinent cycle is the repetition of the {Wilson|rock|carbon|water} cycle."
     ],
-    [
-      12,
-      "Rodinia existed about {1.0 Ga|300 Ma|2.7 Ga|600 Ma}."
-    ],
-    [
-      12,
-      "The oldest supercontinent on the slide is {Kenorland|Rodinia|Pangea|Pannotia}, about 2.7 Ga."
-    ],
-    [
-      12,
-      "Columbia is also called {Nuna|Gondwana|Laurasia|Baltica}."
-    ]
+    null,
+    null,
+    null
   ],
   "cards": {
     "tab": "Time cards",
-    "h1": "Eons, isotopes and supercontinents",
+    "h1": "Eons and isotopes",
     "who": "Which one am I?",
     "lede": "Tap a card to flip it. Say the age and one key point before you flip.",
     "labels": {
@@ -1165,48 +1020,13 @@
         "w": "Decays to nitrogen-14 (beta decay)",
         "k": "Half-life 5,730 years",
         "x": "Young events only"
-      },
-      {
-        "n": "Kenorland",
-        "grp": "Supercontinents",
-        "w": "~2.7 Ga",
-        "k": "Oldest on the slide",
-        "x": "Archean"
-      },
-      {
-        "n": "Columbia (Nuna)",
-        "grp": "Supercontinents",
-        "w": "~1.8 Ga",
-        "k": "Two names",
-        "x": "Proterozoic"
-      },
-      {
-        "n": "Rodinia",
-        "grp": "Supercontinents",
-        "w": "~1.0 Ga",
-        "k": "One billion years ago",
-        "x": "Proterozoic"
-      },
-      {
-        "n": "Pannotia",
-        "grp": "Supercontinents",
-        "w": "~600 Ma",
-        "k": "Just before the Phanerozoic",
-        "x": "Late Proterozoic"
-      },
-      {
-        "n": "Pangea",
-        "grp": "Supercontinents",
-        "w": "~300 Ma",
-        "k": "The most recent supercontinent",
-        "x": "Late Paleozoic"
       }
     ]
   },
   "names": {
     "tab": "Key facts",
     "h1": "Historical geology I at a glance",
-    "small": "Dating, time units, eons, supercontinents",
+    "small": "Dating, time scale, eons",
     "intro": "Which facts do you need? **Must know** rows matter most for the weekly test and the exam.",
     "tables": [
       {
@@ -1351,41 +1171,6 @@
         ]
       },
       {
-        "title": "Supercontinents",
-        "head": [
-          "Supercontinent",
-          "Age",
-          "Need it?"
-        ],
-        "rows": [
-          [
-            "Kenorland",
-            "~2.7 Ga",
-            "nice"
-          ],
-          [
-            "Columbia (Nuna)",
-            "~1.8 Ga",
-            "nice"
-          ],
-          [
-            "Rodinia",
-            "~1.0 Ga",
-            "must"
-          ],
-          [
-            "Pannotia",
-            "~600 Ma",
-            "nice"
-          ],
-          [
-            "Pangea",
-            "~300 Ma",
-            "must"
-          ]
-        ]
-      },
-      {
         "title": "Exact chart ages",
         "head": [
           "Boundary",
@@ -1468,65 +1253,6 @@
         [
           "Decay chain",
           "Parents and daughters until a stable daughter (U-238 → Pb-206)"
-        ]
-      ]
-    ],
-    [
-      "Time units",
-      [
-        "Time (geochronology)",
-        "Rock (chronostratigraphy)"
-      ],
-      [
-        [
-          "Eon",
-          "Eonthem"
-        ],
-        [
-          "Era",
-          "Erathem"
-        ],
-        [
-          "Period",
-          "System"
-        ],
-        [
-          "Epoch",
-          "Series"
-        ],
-        [
-          "Age",
-          "Stage"
-        ]
-      ]
-    ],
-    [
-      "Stratigraphy",
-      [
-        "Type",
-        "Based on",
-        "Unit"
-      ],
-      [
-        [
-          "Chronostratigraphy",
-          "Relative time in rocks",
-          "System, series, stage"
-        ],
-        [
-          "Lithostratigraphy",
-          "Rock type",
-          "Formation, member, group"
-        ],
-        [
-          "Biostratigraphy",
-          "Fossils",
-          "Biozone"
-        ],
-        [
-          "Geochronology",
-          "Absolute dating",
-          "Age, e.g. 341 ± 3 Ma"
         ]
       ]
     ],
@@ -1637,9 +1363,9 @@
     "geochronological": "Units of TIME: Eon, Era, Period, Epoch, Age.",
     "rocks": "The material formed during a time unit gets its own matching name.",
     "chronostratigraphic": "Units of ROCK: Eonothem, Erathem, System, Series, Stage.",
-    "Era": "A unit of time below an Eon. Its rocks are an Erathem.",
-    "Epoch": "A unit of time below a Period. Its rocks are a Series.",
-    "Age": "The smallest of these time units. Its rocks are a Stage.",
+    "Era": "A unit of time below an Eon.",
+    "Epoch": "A unit of time below a Period.",
+    "Age": "The smallest of these time units.",
     "System": "The rocks laid down during a Period.",
     "Cenozoic": "The youngest era of the Phanerozoic: Paleogene, Neogene and Quaternary.",
     "Mesozoic": "The middle era of the Phanerozoic: Triassic, Jurassic and Cretaceous.",
@@ -1733,46 +1459,6 @@
         "Potassium-40 (1.25 billion years)",
         "Uranium-238 (4.5 billion years)",
         "Rubidium-87 (48.8 billion years)"
-      ]
-    },
-    {
-      "step": "Dividing geological time",
-      "type": "arrange",
-      "title": "Time units: largest at the top",
-      "items": [
-        "Eon",
-        "Era",
-        "Period",
-        "Epoch",
-        "Age"
-      ],
-      "done": "Eon, Era, Period, Epoch, Age."
-    },
-    {
-      "step": "Dividing geological time",
-      "type": "match",
-      "title": "Time unit and its rock unit",
-      "pairs": [
-        [
-          "Eon",
-          "Eonothem"
-        ],
-        [
-          "Era",
-          "Erathem"
-        ],
-        [
-          "Period",
-          "System"
-        ],
-        [
-          "Epoch",
-          "Series"
-        ],
-        [
-          "Age",
-          "Stage"
-        ]
       ]
     },
     {
@@ -1875,19 +1561,143 @@
         "Molten “lava planet”",
         "Liquid water (oceans) likely by the end of the Hadean"
       ]
-    },
-    {
-      "step": "The supercontinent cycle",
-      "type": "arrange",
-      "title": "Supercontinents: oldest at the top",
-      "items": [
-        "Kenorland",
-        "Columbia (Nuna)",
-        "Rodinia",
-        "Pannotia",
-        "Pangea"
-      ],
-      "done": "About 2.7 Ga, 1.8 Ga, 1.0 Ga, 600 Ma, 300 Ma."
     }
-  ]
+  ],
+  "extra": {
+    "text": "### Time units and rock units\n\n:::idea The idea\nTime itself is split into **geochronological** units. The **rocks** that formed during each unit get a matching **chronostratigraphic** name.\n:::\n\n| Geochronology (time) | Chronostratigraphy (rocks) |\n|---|---|\n| **Eon** | Eonthem |\n| **Era** | Erathem |\n| **Period** | System |\n| **Epoch** | Series |\n| **Age** | Stage |\n\n:::ana Analogy\n\"The Jurassic **Period**\" is a span of time. \"The Jurassic **System**\" is the pile of rocks laid down during it. Same name, one is time, the other is rock.\n:::\n\nOfficial chart: stratigraphy.org/chart\n\n### Four kinds of stratigraphy\n\n| Type | Based on | Typical unit |\n|---|---|---|\n| **Chronostratigraphy** | Relative geological time represented by rocks | System, Series, Stage |\n| **Lithostratigraphy** | Rock type (lithology) | Formation, Member, Group |\n| **Biostratigraphy** | Fossil content | Biozone |\n| **Geochronology** | Absolute dating | An age, e.g. 341 ± 3 Ma |\n\n### Supercontinents\n\n| Supercontinent | About |\n|---|---|\n| **Kenorland** | ~2.7 Ga |\n| **Columbia (Nuna)** | ~1.8 Ga |\n| **Rodinia** | ~1.0 Ga |\n| **Pannotia** | ~600 Ma |\n| **Pangea** | ~300 Ma |\n| Today | Dispersed continents |\n| Future | Probably another supercontinent |\n\n:::ana Memory trick\n**K**en **C**ould **R**ide **P**ast **P**angea: Kenorland, Columbia, Rodinia, Pannotia, Pangea.\n:::",
+    "questions": [
+      {
+        "id": "t8-units",
+        "q": "What is the correct order of geochronological units, from largest to smallest?",
+        "answer": "Eon, era, period, epoch, age",
+        "wrong": [
+          "Era, eon, period, age, epoch",
+          "Period, era, eon, epoch, age",
+          "Eon, period, era, age, epoch"
+        ],
+        "e": "Eon > era > period > epoch > age.",
+        "fol": true
+      },
+      {
+        "id": "t8-system",
+        "q": "Which chronostratigraphic unit matches the geochronological PERIOD?",
+        "h": "Rocks formed during a period.",
+        "answer": "System",
+        "wrong": [
+          "Series",
+          "Stage",
+          "Erathem"
+        ],
+        "e": "Eon–eonthem, era–erathem, period–system, epoch–series, age–stage."
+      },
+      {
+        "id": "t8-litho",
+        "q": "Which kind of stratigraphy is based on rock type (lithology), with units like formation, member and group?",
+        "answer": "Lithostratigraphy",
+        "wrong": [
+          "Biostratigraphy",
+          "Chronostratigraphy",
+          "Geochronology"
+        ],
+        "e": "Litho = rock. Bio = fossils (biozone). Chrono = relative time (system, series, stage)."
+      },
+      {
+        "id": "t8-bio",
+        "q": "Biostratigraphy divides rocks by …",
+        "answer": "Their fossil content (biozones)",
+        "wrong": [
+          "Their rock type (formations, members, groups)",
+          "Absolute radiometric ages (e.g. 341 ± 3 Ma)",
+          "Relative geological time (systems, series, stages)"
+        ],
+        "e": "Slide 20 table: bio = fossils (biozone). Rock type = lithostratigraphy, radiometric ages = geochronology, relative time = chronostratigraphy."
+      },
+      {
+        "id": "t8-pangea",
+        "q": "When did Pangea exist?",
+        "answer": "About 300 Ma",
+        "wrong": [
+          "About 1.0 Ga",
+          "About 2.7 Ga",
+          "About 600 Ma"
+        ],
+        "e": "Pangea ~300 Ma. Rodinia ~1.0 Ga, Pannotia ~600 Ma, Kenorland ~2.7 Ga."
+      },
+      {
+        "id": "t8-sccorder",
+        "q": "What is the correct order of supercontinents, from oldest to youngest?",
+        "answer": "Kenorland, Columbia (Nuna), Rodinia, Pannotia, Pangea",
+        "wrong": [
+          "Pangea, Rodinia, Pannotia, Columbia, Kenorland",
+          "Rodinia, Kenorland, Pangea, Columbia, Pannotia",
+          "Columbia, Kenorland, Pannotia, Rodinia, Pangea"
+        ],
+        "e": "~2.7 Ga, ~1.8 Ga, ~1.0 Ga, ~600 Ma, ~300 Ma.",
+        "fol": true
+      },
+      {
+        "id": "t8-future",
+        "q": "What does slide 32 say about the future?",
+        "answer": "There will probably be another supercontinent",
+        "wrong": [
+          "The continents will stay dispersed as they are today",
+          "Pangea was the last supercontinent",
+          "Rodinia will re-form from today's continents"
+        ],
+        "e": "Today the continents are dispersed; in the future they will probably merge again."
+      }
+    ],
+    "activities": [
+      {
+        "type": "arrange",
+        "title": "Time units: largest at the top",
+        "items": [
+          "Eon",
+          "Era",
+          "Period",
+          "Epoch",
+          "Age"
+        ],
+        "done": "Eon, Era, Period, Epoch, Age."
+      },
+      {
+        "type": "match",
+        "title": "Time unit and its rock unit",
+        "pairs": [
+          [
+            "Eon",
+            "Eonothem"
+          ],
+          [
+            "Era",
+            "Erathem"
+          ],
+          [
+            "Period",
+            "System"
+          ],
+          [
+            "Epoch",
+            "Series"
+          ],
+          [
+            "Age",
+            "Stage"
+          ]
+        ]
+      },
+      {
+        "type": "arrange",
+        "title": "Supercontinents: oldest at the top",
+        "items": [
+          "Kenorland",
+          "Columbia (Nuna)",
+          "Rodinia",
+          "Pannotia",
+          "Pangea"
+        ],
+        "done": "About 2.7 Ga, 1.8 Ga, 1.0 Ga, 600 Ma, 300 Ma."
+      }
+    ]
+  }
 }

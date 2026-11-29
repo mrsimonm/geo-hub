@@ -40,7 +40,7 @@ var STEPS=[
 <h3>Credit (zápočet): pass / fail</h3>
 <ul><li><b>Lectures</b>: attendance mandatory ("kinda").</li><li><b>Practicals</b>: attendance mandatory, you can miss <b>at most 3</b>.</li><li><b>Presentation</b> on environmental geology at the <b>8th + 9th practical</b> (December).</li><li><b>Essay</b> at the <b>11th practical</b>; you pick from given topics, e.g. mining and the environment. <span class="chip">recording</span></li><li>You can sign up for the exam <b>before</b> finishing the essay. <span class="chip">recording</span></li></ul>
 <h3>Grading: option 2 won the class vote</h3>
-<ul><li><b>Final exam = 60 %</b>, <b>regular tests = 40 %</b> of the final grade. <span class="chip">recording</span></li><li>Regular tests: <b>5 minutes at the beginning</b> of each lecture, <b>only on the previous lecture</b>. If you come late, you write it individually at the end of the lecture.</li><li><b>8 tests in total</b> (not in the first two weeks); <b>6 are graded</b>: the 2 worst are deleted, so you can miss 2. <b>No retakes</b>. <span class="chip">recording</span></li><li>Style: a few A/B/C/D questions, mostly facts from the slides. Slides with a <b>yellow</b> background are not tested.</li></ul>
+<ul><li><b>Final exam = 60 %</b>, <b>regular tests = 40 %</b> of the final grade. <span class="chip">recording</span></li><li>Regular tests: <b>5 minutes at the beginning</b> of each lecture, <b>only on the previous lecture</b>. If you come late, you write it individually at the end of the lecture.</li><li><b>8 tests in total</b> (not in the first two weeks); <b>6 are graded</b>: the 2 worst are deleted, so you can miss 2. <b>No retakes</b>. <span class="chip">recording</span></li><li>Style: a few A/B/C/D questions, mostly facts from the slides. Text in <b>yellow boxes</b> on the slides is not tested.</li></ul>
 <h3>Final exam</h3>
 <ul><li><b>90 minutes</b>, <b>written</b>; sign up in <b>UIS</b>.</li><li>First date <b>18 Dec</b>, then at least 3–4 dates in January and February.</li><li>Covers <b>the whole (and only) geology taught</b> in the lectures; everything is in the presentations. It can include diagrams or pictures to fill in. <span class="chip">recording</span></li><li>Scale: <b>0–49 % = 4 (fail)</b>, <b>50–65 % = 3</b>, <b>66–80 % = 2</b>, <b>81–100 % = 1</b>.</li></ul>
 <div class="box idea"><b>Specific needs</b>Send or bring an official document from the <b>CPS CZU</b> in advance (by <b>11 Dec 2026</b> at the latest).</div>
@@ -84,7 +84,7 @@ var Q=[
 {id:"in15",q:"Which field studies fossils and past life?",h:"Between biology and geology.",o:["Paleontology","Petrology","Mineralogy","Hydrogeology"],e:"Paleontology: fossils and the history of life."},
 {id:"in16",q:"What is petrology?",h:"Petra = rock.",o:["The study of rocks and their formative processes","The study of oil only","The study of fossils","The study of maps"],e:"Petrology studies rocks and how they form (lectures 3–5)."},
 {id:"in17",q:"What do you need for the credit (zápočet)?",h:"Three things besides attendance.",o:["Practical attendance, a presentation and an essay","Only the final exam","Only the weekly tests","A field trip report"],e:"Credit: attendance, presentation (8th + 9th practical), essay (11th practical). Pass/fail."},
-{id:"in18",q:"Which slides are NOT tested?",h:"A colour.",o:["Slides with a yellow background","Slides with pictures","The last slide of each lecture","All slides with tables"],e:"The teacher said yellow slides won't be in the tests."},
+{id:"in18",q:"Which slide content is NOT tested?",h:"A colour.",o:["Text in yellow boxes","Pictures","The last slide of each lecture","All tables"],e:"The teacher said the yellow material won't be in the tests. On the slides it sits in yellow boxes."},
 {id:"in19",q:"What is the teacher's own field?",h:"Chemistry of rocks.",o:["Rock geochemistry (dating and analysing rocks)","Paleontology","Volcanology","Glaciology"],e:"He is a rock geochemist."},
 {id:"in20",q:"Can the weekly tests be retaken?",h:"Asked in class.",o:["No, there are no retakes","Yes, once","Yes, any time","Only with a doctor's note"],e:"No retakes; instead the 2 worst of 8 are deleted."}
 ];
@@ -97,7 +97,7 @@ var VOC=[
 ["Course","UIS","The university information system (is.czu.cz): syllabus, grades, exam sign-up."],
 ["Course","Moodle","The e-learning system (moodle.czu.cz): presentations, materials, in-class quizzes."],
 ["Course","CPS CZU","The university office for students with specific needs; send its document in advance."],
-["Course","Yellow slide","A slide with a yellow background: extra information, not tested."],
+["Course","Yellow box","A yellow text box on a slide: extra information, not tested."],
 ["Fields","Geology","The study of the Earth, mainly the non-living Earth: rocks, minerals and processes."]
 ].concat(FIELDS.map(function(f){return ["Fields",f.n,f.d+"."]}));
 var VCON=[["Petrology","Mineralogy","Geochemistry"],["Structural geology","Tectonics"],["UIS","Moodle"],["Zápočet (credit)","Final exam","Regular (weekly) test"]];
@@ -124,7 +124,7 @@ GEO.register({
   h1:"How the course works",
   start:{lede:"Built from the lecture 1 slides and your 5 Oct recording. This lecture had no weekly test, but it explains how you are graded. Worth 15 minutes once.",
     plan:'<ol><li><b>Learn, step by step</b>: 4 short steps, especially step 3 (grading) with the grade calculator.</li><li>Then go to the lecture you need to study from the <b>All topics</b> page.</li></ol>',
-    six:["Weekly tests: <b>5 minutes at the start</b>, only on the <b>previous</b> lecture; 8 tests, best 6 count, no retakes.","Grade: <b>60 % final exam + 40 % weekly tests</b>.","Final exam: <b>written, 90 minutes</b>, whole course, sign up in <b>UIS</b>; first date <b>18 Dec</b>.","Scale: <b>50 %</b> to pass; 66 % for a 2; 81 % for a 1.","Credit: practicals (miss max 3), <b>presentation</b> (8th + 9th practical), <b>essay</b> (11th practical).","<b>Yellow slides are not tested.</b> Presentations are on <b>Moodle</b>."]},
+    six:["Weekly tests: <b>5 minutes at the start</b>, only on the <b>previous</b> lecture; 8 tests, best 6 count, no retakes.","Grade: <b>60 % final exam + 40 % weekly tests</b>.","Final exam: <b>written, 90 minutes</b>, whole course, sign up in <b>UIS</b>; first date <b>18 Dec</b>.","Scale: <b>50 %</b> to pass; 66 % for a 2; 81 % for a 1.","Credit: practicals (miss max 3), <b>presentation</b> (8th + 9th practical), <b>essay</b> (11th practical).","<b>Yellow boxes are not tested.</b> Presentations are on <b>Moodle</b>."]},
   must:"tests and grading",
   steps:STEPS,Q:Q,VOC:VOC,VCON:VCON,sheet:SHEET,
   mockNote:"There was no weekly test on lecture 1. Use this only to check the course rules.",
@@ -149,7 +149,7 @@ if(GEO.byId["t1"])GEO.byId["t1"].EXPL={
  "50 %": "The minimum score needed to pass the course.",
  "presentation": "A talk on environmental geology, needed for credit, given in December.",
  "essay": "A written piece on a topic you pick from a given list, needed for credit.",
- "Yellow slides are not tested.": "Slides with a yellow background are extra, so no test question comes from them.",
+ "Yellow boxes are not tested.": "Text in yellow boxes is extra, so no test question comes from it.",
  "Mgr. Václav Santolík, Ph.D.": "The postdoc and rock geochemist who teaches this course.",
  "rock geochemist": "A scientist who studies rocks' chemistry; he dates and analyses them with special instruments.",
  "santolik@fzp.czu.cz": "Write here to reach the teacher or to arrange a consultation.",
@@ -178,7 +178,7 @@ if(GEO.byId["t1"])GEO.byId["t1"].EXPL={
  "8 tests in total": "The number of weekly tests all semester; none in the first two weeks.",
  "6 are graded": "Only your best six test results count towards the grade.",
  "No retakes": "You cannot rewrite a test you did badly on or missed.",
- "yellow": "Slides with this background colour are never asked about.",
+ "yellow boxes": "Text in boxes of this colour is never asked about.", "yellow": "Text in boxes of this colour is never asked about.",
  "90 minutes": "The length of the final exam.",
  "written": "The final exam is done on paper, not spoken.",
  "the whole (and only) geology taught": "The exam covers everything geological taught in the lectures, all found in the presentations.",

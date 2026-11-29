@@ -200,21 +200,7 @@ Slide 16: play the **Geological time – events** quiz and the **Geological time
 
 ## Dividing geological time | 10 min
 
-:::idea The idea
-Time itself is split into **geochronological** units. The **rocks** that formed during each unit get a matching **chronostratigraphic** name.
-:::
-
-| Geochronology (time) | Chronostratigraphy (rocks) |
-|---|---|
-| **Eon** | Eonthem |
-| **Era** | Erathem |
-| **Period** | System |
-| **Epoch** | Series |
-| **Age** | Stage |
-
-:::ana Analogy
-"The Jurassic **Period**" is a span of time. "The Jurassic **System**" is the pile of rocks laid down during it. Same name, one is time, the other is rock.
-:::
+Geological time is split into **eons**, **eras**, **periods** and **epochs**.
 
 ### The chart on slide 19
 
@@ -239,22 +225,11 @@ The chart also splits the **Carboniferous** into the **Mississippian** (older) a
 | Neogene | Miocene, Pliocene |
 | Quaternary | Pleistocene, Holocene |
 
-The official version is the **International Stratigraphic Chart**: stratigraphy.org/chart.
-
-{{q:t8-units}}
-{{q:t8-system}}
 {{q:t8-holo}}
 
 ## Stratigraphy and the key numbers | 8 min
 
 **Stratigraphy** is the study of rock layers and their relationships in space and time.
-
-| Type | Based on | Typical unit |
-|---|---|---|
-| **Chronostratigraphy** | Relative geological time represented by rocks | System, Series, Stage |
-| **Lithostratigraphy** | Rock type (lithology) | Formation, Member, Group |
-| **Biostratigraphy** | Fossil content | Biozone |
-| **Geochronology** | Absolute dating | An age, e.g. 341 ± 3 Ma |
 
 ### Numbers to know (slide 21)
 
@@ -273,8 +248,6 @@ The exact chart values. The slide 19 chart uses older numbers (Cambrian 542 Ma, 
 :::
 
 {{q:t8-strat}}
-{{q:t8-litho}}
-{{q:t8-bio}}
 {{q:t8-age}}
 {{q:t8-phan}}
 {{q:t8-ga}}
@@ -382,25 +355,8 @@ A craton is an old wooden table. Where you can see the bare wood, it is a **shie
 The **supercontinent cycle** is the **Wilson cycle repeated** (lecture 7): all the continents merge at one point into a supercontinent and then break up again.
 :::
 
-| Supercontinent | About |
-|---|---|
-| **Kenorland** | ~2.7 Ga |
-| **Columbia (Nuna)** | ~1.8 Ga |
-| **Rodinia** | ~1.0 Ga |
-| **Pannotia** | ~600 Ma |
-| **Pangea** | ~300 Ma |
-| Today | Dispersed continents |
-| Future | Probably another supercontinent |
-
-:::ana Memory trick
-**K**en **C**ould **R**ide **P**ast **P**angea: Kenorland, Columbia, Rodinia, Pannotia, Pangea.
-:::
-
 :::teach Video in class
 Slide 33: "Plate Tectonics, Paleogeography, & Ice Ages (540 million years ago – present-day)" by Christopher R. Scotese, an animation of the continents moving since the start of the Phanerozoic.
 :::
 
 {{q:t8-scc}}
-{{q:t8-pangea}}
-{{q:t8-sccorder}}
-{{q:t8-future}}
