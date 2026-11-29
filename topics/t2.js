@@ -488,3 +488,63 @@ if(GEO.byId["t2"])GEO.byId["t2"].EXPL={
  "serpentine": "A mineral that makes the metamorphic rock serpentinite in lecture 5.",
  "chromite": "A mineral that forms mineable layers in lopolith intrusions."
 };
+/* extra lesson activities */
+if(GEO.byId["t2"])GEO.byId["t2"].ACT=[
+ {
+  "step": "How we describe a mineral",
+  "type": "arrange",
+  "title": "Mohs hardness: softest at the top",
+  "items": [
+   "Graphite",
+   "Calcite",
+   "Quartz",
+   "Diamond"
+  ],
+  "done": "Graphite 1–2, calcite 3, quartz 7, diamond 10."
+ },
+ {
+  "step": "The 22 minerals, part 2",
+  "type": "sort",
+  "title": "Which mineral class?",
+  "groups": [
+   "Silicate",
+   "Oxide",
+   "Sulfide",
+   "Native element"
+  ],
+  "items": [
+   [
+    "Olivine",
+    0
+   ],
+   [
+    "Quartz",
+    1
+   ],
+   [
+    "Pyrite",
+    2
+   ],
+   [
+    "Diamond",
+    3
+   ],
+   [
+    "Garnet",
+    0
+   ],
+   [
+    "Hematite",
+    1
+   ],
+   [
+    "Galena",
+    2
+   ],
+   [
+    "Graphite",
+    3
+   ]
+  ]
+ }
+];

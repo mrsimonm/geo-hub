@@ -498,3 +498,28 @@ if(GEO.byId["t6"])GEO.byId["t6"].EXPL={
  "constantly interact through the flow of matter and energy": "The spheres keep exchanging material and energy.",
  "lithosphere, asthenosphere and mesosphere are layers": "They are shells of the solid Earth, not Earth-system spheres."
 };
+/* extra lesson activities */
+if(GEO.byId["t6"])GEO.byId["t6"].ACT=[
+ {
+  "step": "The three chemical layers",
+  "type": "arrange",
+  "title": "Chemical layers: surface at the top",
+  "items": [
+   "Crust",
+   "Mantle",
+   "Core"
+  ]
+ },
+ {
+  "step": "The five physical layers",
+  "type": "arrange",
+  "title": "Physical layers: surface at the top",
+  "items": [
+   "Lithosphere",
+   "Asthenosphere",
+   "Mesosphere",
+   "Outer core",
+   "Inner core"
+  ]
+ }
+];

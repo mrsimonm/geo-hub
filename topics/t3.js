@@ -503,3 +503,29 @@ if(GEO.byId["t3"])GEO.byId["t3"].EXPL={
  "spodumene, the main ore of lithium": "A special mineral from pegmatite that is mined mainly for lithium.",
  "tourmaline": "The mineral that forms the black crystals in pegmatite."
 };
+/* extra lesson activities */
+if(GEO.byId["t3"])GEO.byId["t3"].ACT=[
+ {
+  "step": "Volcanic rocks and pegmatite",
+  "type": "match",
+  "title": "Deep rock and its volcanic twin",
+  "pairs": [
+   [
+    "Granite",
+    "Rhyolite"
+   ],
+   [
+    "Diorite",
+    "Andesite"
+   ],
+   [
+    "Gabbro",
+    "Basalt"
+   ],
+   [
+    "Peridotite",
+    "Komatiite"
+   ]
+  ]
+ }
+];

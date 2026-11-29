@@ -1689,5 +1689,205 @@
     "Kenorland": "A supercontinent of about 2.7 Ga.",
     "Columbia (Nuna)": "A supercontinent of about 1.8 Ga.",
     "Pannotia": "A supercontinent of about 600 Ma."
-  }
+  },
+  "activities": [
+    {
+      "step": "Relative dating puzzle",
+      "type": "arrange",
+      "title": "Put the events in order: oldest at the top",
+      "items": [
+        "Layer C",
+        "Layer B",
+        "Layer A",
+        "Dike D",
+        "Fault E"
+      ],
+      "done": "Superposition for the layers, cross-cutting for the dike and then the fault."
+    },
+    {
+      "step": "Absolute dating",
+      "type": "match",
+      "title": "What stops which radiation?",
+      "pairs": [
+        [
+          "Alpha",
+          "A sheet of paper"
+        ],
+        [
+          "Beta",
+          "Aluminium"
+        ],
+        [
+          "Gamma",
+          "Only weakened by thick concrete"
+        ]
+      ]
+    },
+    {
+      "step": "Parent, daughter",
+      "type": "arrange",
+      "title": "Half-life: shortest at the top",
+      "items": [
+        "Carbon-14 (5,730 years)",
+        "Uranium-235 (704 million years)",
+        "Potassium-40 (1.25 billion years)",
+        "Uranium-238 (4.5 billion years)",
+        "Rubidium-87 (48.8 billion years)"
+      ]
+    },
+    {
+      "step": "Dividing geological time",
+      "type": "arrange",
+      "title": "Time units: largest at the top",
+      "items": [
+        "Eon",
+        "Era",
+        "Period",
+        "Epoch",
+        "Age"
+      ],
+      "done": "Eon, Era, Period, Epoch, Age."
+    },
+    {
+      "step": "Dividing geological time",
+      "type": "match",
+      "title": "Time unit and its rock unit",
+      "pairs": [
+        [
+          "Eon",
+          "Eonothem"
+        ],
+        [
+          "Era",
+          "Erathem"
+        ],
+        [
+          "Period",
+          "System"
+        ],
+        [
+          "Epoch",
+          "Series"
+        ],
+        [
+          "Age",
+          "Stage"
+        ]
+      ]
+    },
+    {
+      "step": "Dividing geological time",
+      "type": "arrange",
+      "title": "Phanerozoic eras: oldest at the top",
+      "items": [
+        "Paleozoic",
+        "Mesozoic",
+        "Cenozoic"
+      ]
+    },
+    {
+      "step": "Dividing geological time",
+      "type": "arrange",
+      "title": "Paleozoic periods: oldest at the top",
+      "items": [
+        "Cambrian",
+        "Ordovician",
+        "Silurian",
+        "Devonian",
+        "Carboniferous",
+        "Permian"
+      ]
+    },
+    {
+      "step": "Dividing geological time",
+      "type": "sort",
+      "title": "Which era is it in?",
+      "groups": [
+        "Paleozoic",
+        "Mesozoic",
+        "Cenozoic"
+      ],
+      "items": [
+        [
+          "Triassic",
+          1
+        ],
+        [
+          "Cambrian",
+          0
+        ],
+        [
+          "Quaternary",
+          2
+        ],
+        [
+          "Jurassic",
+          1
+        ],
+        [
+          "Devonian",
+          0
+        ],
+        [
+          "Neogene",
+          2
+        ],
+        [
+          "Cretaceous",
+          1
+        ],
+        [
+          "Permian",
+          0
+        ],
+        [
+          "Paleogene",
+          2
+        ]
+      ]
+    },
+    {
+      "step": "Stratigraphy",
+      "type": "match",
+      "title": "Match the key number",
+      "pairs": [
+        [
+          "Age of the Earth",
+          "~4.6 Ga"
+        ],
+        [
+          "First life",
+          "> 3.5 Ga"
+        ],
+        [
+          "Phanerozoic begins",
+          "~540 Ma"
+        ]
+      ]
+    },
+    {
+      "step": "Early Earth",
+      "type": "arrange",
+      "title": "From gas cloud to oceans: first at the top",
+      "items": [
+        "Rotating cloud of gas and dust",
+        "Sun at the centre, planets from orbiting material",
+        "Molten “lava planet”",
+        "Liquid water (oceans) likely by the end of the Hadean"
+      ]
+    },
+    {
+      "step": "The supercontinent cycle",
+      "type": "arrange",
+      "title": "Supercontinents: oldest at the top",
+      "items": [
+        "Kenorland",
+        "Columbia (Nuna)",
+        "Rodinia",
+        "Pannotia",
+        "Pangea"
+      ],
+      "done": "About 2.7 Ga, 1.8 Ga, 1.0 Ga, 600 Ma, 300 Ma."
+    }
+  ]
 }

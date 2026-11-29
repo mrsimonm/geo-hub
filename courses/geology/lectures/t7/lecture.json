@@ -474,5 +474,202 @@
     "two or three": "The size of each group for the next task.",
     "poster": "A large sheet presenting your chosen region's structures and tectonics.",
     "scissors and markers": "Supplies you should take to the next practical."
-  }
+  },
+  "activities": [
+    {
+      "step": "Stress, strain",
+      "type": "match",
+      "title": "Match the word to its meaning",
+      "pairs": [
+        [
+          "Stress",
+          "Force per unit area"
+        ],
+        [
+          "Strain",
+          "Physical change in response to the force"
+        ],
+        [
+          "Deformation",
+          "Any change in shape, position or orientation"
+        ],
+        [
+          "Internal strength",
+          "Ability to resist deformation"
+        ]
+      ]
+    },
+    {
+      "step": "Types of stress",
+      "type": "sort",
+      "title": "Brittle or ductile conditions?",
+      "groups": [
+        "Brittle",
+        "Ductile"
+      ],
+      "items": [
+        [
+          "High temperature",
+          1
+        ],
+        [
+          "High pressure",
+          1
+        ],
+        [
+          "High strain rate",
+          0
+        ],
+        [
+          "Depth 0–15 km",
+          0
+        ],
+        [
+          "Below about 300 °C",
+          0
+        ],
+        [
+          "Above about 300 °C",
+          1
+        ]
+      ]
+    },
+    {
+      "step": "Brittle deformation",
+      "type": "sort",
+      "title": "Joint, fault or vein?",
+      "groups": [
+        "Joint",
+        "Fault",
+        "Vein"
+      ],
+      "items": [
+        [
+          "Fracture with no visible displacement",
+          0
+        ],
+        [
+          "Matching layers are now shifted",
+          1
+        ],
+        [
+          "Crack filled with quartz from fluids",
+          2
+        ],
+        [
+          "Fracture along which displacement occurred",
+          1
+        ],
+        [
+          "Calcite precipitated in an open crack",
+          2
+        ]
+      ]
+    },
+    {
+      "step": "Describing faults",
+      "type": "match",
+      "title": "Fault type and its movement",
+      "pairs": [
+        [
+          "Normal",
+          "Hanging wall moves down"
+        ],
+        [
+          "Reverse",
+          "Hanging wall moves up"
+        ],
+        [
+          "Thrust",
+          "Up, at a low angle"
+        ],
+        [
+          "Strike-slip",
+          "Blocks move sideways"
+        ]
+      ]
+    },
+    {
+      "step": "Ductile deformation",
+      "type": "match",
+      "title": "Shape of the fold, and foliation grade",
+      "pairs": [
+        [
+          "Anticline",
+          "Arch ∩"
+        ],
+        [
+          "Syncline",
+          "U-shape, like a valley"
+        ],
+        [
+          "Slaty cleavage",
+          "Low grade"
+        ],
+        [
+          "Gneissic banding",
+          "High grade"
+        ]
+      ]
+    },
+    {
+      "step": "Plates and what",
+      "type": "arrange",
+      "title": "Mantle convection: first step at the top",
+      "items": [
+        "Mantle rock is heated near the core",
+        "It expands, gets less dense and rises",
+        "Near the surface it cools",
+        "It sinks again"
+      ]
+    },
+    {
+      "step": "Plates and what",
+      "type": "match",
+      "title": "Boundary and what it does",
+      "pairs": [
+        [
+          "Divergent",
+          "Crustal extension (tension)"
+        ],
+        [
+          "Convergent",
+          "Crustal compression"
+        ],
+        [
+          "Transform",
+          "Horizontal shear"
+        ]
+      ]
+    },
+    {
+      "step": "Divergent boundaries",
+      "type": "arrange",
+      "title": "How an ocean opens: first stage at the top",
+      "items": [
+        "Rift valley (East Africa)",
+        "Young narrow sea (Red Sea)",
+        "Wide ocean basin (Atlantic)"
+      ]
+    },
+    {
+      "step": "Convergent boundaries",
+      "type": "match",
+      "title": "Which plates make what?",
+      "pairs": [
+        [
+          "Oceanic × oceanic",
+          "Island arc"
+        ],
+        [
+          "Oceanic × continental",
+          "Continental arc"
+        ],
+        [
+          "Continental × continental",
+          "Orogenic mountain belt"
+        ]
+      ]
+    }
+  ]
 }

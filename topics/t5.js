@@ -466,3 +466,20 @@ if(GEO.byId["t5"])GEO.byId["t5"].EXPL={
  "metamorphosed": "A shortcut: igneous rock can change by heat and pressure without becoming sediment.",
  "protolith, grade, texture, minerals": "For each card learn the parent rock, strength of change, structure and minerals."
 };
+/* extra lesson activities */
+if(GEO.byId["t5"])GEO.byId["t5"].ACT=[
+ {
+  "step": "Metasedimentary rocks",
+  "type": "arrange",
+  "title": "Rising metamorphism: lowest at the top",
+  "items": [
+   "Mudstone",
+   "Shale",
+   "Slate",
+   "Phyllite",
+   "Schist",
+   "Gneiss",
+   "Migmatite"
+  ]
+ }
+];

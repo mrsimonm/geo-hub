@@ -194,3 +194,25 @@ if(GEO.byId["t1"])GEO.byId["t1"].EXPL={
  "Engineering and construction": "Buildings and roads need a geological survey, and building materials come from rocks.",
  "Agriculture and environmental science": "Geology matters here through erosion and soil, which forms from bedrock by weathering."
 };
+/* extra lesson activities */
+if(GEO.byId["t1"])GEO.byId["t1"].ACT=[
+ {
+  "step": "How you pass",
+  "type": "match",
+  "title": "Where do you find it?",
+  "pairs": [
+   [
+    "Moodle",
+    "Presentations and in-class quizzes"
+   ],
+   [
+    "UIS",
+    "Grades and exam sign-up"
+   ],
+   [
+    "MCEV Z326",
+    "Teacher's office"
+   ]
+  ]
+ }
+];
