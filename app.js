@@ -321,6 +321,7 @@ function renderExtra(t){
     var h=$(".act-host",box);
     if(a.type==="arrange")actArrange(h,a);
     else if(a.type==="match")actMatch(h,a);
+    else if(a.type==="explain")actExplain(h,a);
     else GEO.sorter(h,a.items.map(function(x){return [x[0],String(x[1]),x[2]||""]}),a.groups.map(function(g,i){return [String(i),g]}));
   });
   (X.q||[]).forEach(function(q){
@@ -716,18 +717,88 @@ function actMatch(host,a){
     }else{miss++;first.classList.add("no");b.classList.add("no");fx(b,"shake")}
   };
 }
-var ACT_HOW={arrange:"Drag the cards (or use ▲▼) into the right order, then check.",sort:"Choose the group for each one.",match:"Tap one on the left, then its partner on the right."};
+/* "Explain it": the reverse question. The student types an explanation, the hub ticks the key points
+   it can find in those words (typos forgiven), and the student can correct any tick. */
+var XPL_KEY="hubkit.explain.v1";
+var XPL_NUM={zero:"0",one:"1",two:"2",three:"3",four:"4",five:"5",six:"6",seven:"7",eight:"8"};
+function xplWords(s){
+  return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/\+\s*(\d)/g," plus $1").replace(/n['’]t\b/g," not").replace(/\b(do|does|did|is|are|was|ca|wo)nt\b/g,"$1 not")
+    .replace(/([a-z])-?(\d)/g,"$1 $2").replace(/[^a-z0-9]+/g," ").trim().split(" ").filter(Boolean).map(function(w){return XPL_NUM[w]||w});
+}
+/* does one of the typed words count as the wanted word? short words and numbers must be exact */
+function xplHas(words,want){
+  return words.some(function(w){
+    if(w===want)return true;
+    if(/\d/.test(want)||want.length<4)return false;
+    if(w.indexOf(want)===0)return true;
+    if(want.length<5||w.charAt(0)!==want.charAt(0))return false;
+    var slack=want.length>=8?2:1;
+    return lev(w,want)<=slack||(w.length>want.length&&lev(w.slice(0,want.length),want)<=1);
+  });
+}
+/* a point is found when every word of any one of its word groups was typed */
+function xplFound(text,points){
+  var words=xplWords(text);
+  return points.map(function(p){return p.k.some(function(g){return g.every(function(w){return xplHas(words,w)})})});
+}
+function xplLoad(){try{return JSON.parse(localStorage.getItem(XPL_KEY))||{}}catch(e){return {}}}
+function xplSave(id,missed){var all=xplLoad();all[id]={missed:missed};try{localStorage.setItem(XPL_KEY,JSON.stringify(all))}catch(e){}}
+function actExplain(host,a){
+  var saved=xplLoad(),at=0;
+  /* cards with something missed last time come first, then new ones, then the ones fully explained */
+  function rank(c){var r=saved[c.id];return !r?1:r.missed.length?0:2}
+  var cards=a.cards.map(function(c,i){return {c:c,i:i}}).sort(function(x,y){return rank(x.c)-rank(y.c)||x.i-y.i}).map(function(x){return x.c});
+  function draw(){
+    var c=cards[at],last=xplLoad()[c.id];
+    var missedBefore=last?last.missed.length:0;
+    host.innerHTML='<div class="xpl-n">Card '+(at+1)+' of '+cards.length+'</div><p class="xpl-q">'+esc(c.q)+'</p>'+
+      (missedBefore?'<p class="xpl-last">Last time you missed '+missedBefore+' point'+(missedBefore>1?'s':'')+'. Try again.</p>':'')+
+      '<textarea rows="4" aria-label="Your explanation" placeholder="Explain it in your own words. Rough is fine, typos too. Or say it out loud and press Show."></textarea>'+
+      '<div class="row" style="margin-top:8px"><button type="button" class="btn" data-show>Show</button><button type="button" class="ghost" data-next>Next card ▶</button></div><div class="xpl-res" hidden></div>';
+    var area=$("textarea",host);
+    area.onkeydown=function(e){if(e.key==="Enter"&&(e.ctrlKey||e.metaKey)){e.preventDefault();reveal()}};
+  }
+  function score(){
+    var c=cards[at],boxes=$$(".xpl-res input",host),missed=[];
+    boxes.forEach(function(b,i){if(!b.checked)missed.push(i);b.parentElement.classList.toggle("ok",b.checked)});
+    xplSave(c.id,missed);
+    $(".xpl-score",host).textContent=missed.length?"You got "+(c.points.length-missed.length)+" of "+c.points.length+". This card comes first next time.":"All "+c.points.length+" points! 🎉";
+  }
+  function reveal(){
+    if($("[data-show]",host).disabled)return;
+    var c=cards[at],text=$("textarea",host).value,found=xplFound(text,c.points),res=$(".xpl-res",host),first=!xplLoad()[c.id];
+    res.hidden=false;
+    res.innerHTML='<p><b>A full answer has these points.</b> Ticked = I found it in your words. Wrong? Tap to change it.</p>'+
+      c.points.map(function(p,i){return '<label class="xpl-pt"><input type="checkbox"'+(found[i]?" checked":"")+'><span>'+esc(p.t)+'</span></label>'}).join("")+
+      '<p class="xpl-score"></p>';
+    res.onchange=score;score();
+    $("[data-show]",host).disabled=true;
+    if(first&&text.trim().length>=10)xp(3,"explained it");
+  }
+  host.onclick=function(e){
+    if(e.target.closest("[data-show]")){reveal();return}
+    if(e.target.closest("[data-next]")){at=(at+1)%cards.length;draw()}
+  };
+  draw();
+}
+(function(){
+  var s=document.createElement("style");
+  s.textContent=".xpl-n{font-size:.8rem;color:var(--mute);font-weight:700}.xpl-q{font-size:1.15rem;font-weight:700;margin:4px 0 8px}.xpl-last{margin:0 0 8px;color:var(--mute)}.act textarea{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:10px;border:2px solid var(--mute);border-radius:10px;background:var(--card);color:var(--ink);resize:vertical}.xpl-res{margin-top:12px}.xpl-pt{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;margin:6px 0;border:2px solid var(--line);border-radius:10px;cursor:pointer}.xpl-pt.ok{border-color:var(--ok);background:var(--ok-soft)}.xpl-pt input{width:20px;height:20px;flex:none;margin:2px 0 0}.xpl-score{font-weight:700}";
+  document.head.appendChild(s);
+})();
+var ACT_HOW={arrange:"Drag the cards (or use ▲▼) into the right order, then check.",sort:"Choose the group for each one.",match:"Tap one on the left, then its partner on the right.",explain:"The question backwards: you explain, then check what you got."};
 function addActivities(art){
   var list=(CUR&&CUR.ACT)||[],title=art.getAttribute("data-title")||"";
   list.filter(function(a){return a.step&&title.indexOf(a.step)===0&&ACT_HOW[a.type]}).forEach(function(a){
     actCSS();
     var box=document.createElement("section");box.className="act";
-    box.innerHTML='<h3>🧩 '+esc(a.title)+'</h3><p class="act-how">'+ACT_HOW[a.type]+'</p><div class="act-host"></div>';
+    box.innerHTML='<h3>'+(a.type==="explain"?"🗣️ ":"🧩 ")+esc(a.title)+'</h3><p class="act-how">'+ACT_HOW[a.type]+'</p><div class="act-host"></div>';
     var before=$$(":scope > .chk",art)[0]||$$(":scope > .row",art).filter(function(r){return r.querySelector("[data-gocards]")})[0];
     art.insertBefore(box,before||null);
     var host=$(".act-host",box);
     if(a.type==="arrange")actArrange(host,a);
     else if(a.type==="match")actMatch(host,a);
+    else if(a.type==="explain")actExplain(host,a);
     else GEO.sorter(host,a.items.map(function(x){return [x[0],String(x[1]),x[2]||""]}),a.groups.map(function(g,i){return [String(i),g]}));
   });
 }

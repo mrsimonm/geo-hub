@@ -1454,6 +1454,735 @@
         "Molten “lava planet”",
         "Liquid water (oceans) likely by the end of the Hadean"
       ]
+    },
+    {
+      "step": "Absolute dating",
+      "type": "sort",
+      "title": "Build it: alpha, beta or gamma?",
+      "groups": [
+        "Alpha",
+        "Beta",
+        "Gamma",
+        "Not true"
+      ],
+      "items": [
+        [
+          "A helium nucleus flies out",
+          0
+        ],
+        [
+          "An electron flies out",
+          1
+        ],
+        [
+          "It is electromagnetic radiation",
+          2
+        ],
+        [
+          "A neutron turns into a proton and an electron",
+          1
+        ],
+        [
+          "Mass number drops by 4",
+          0
+        ],
+        [
+          "Atomic number goes up by 1",
+          1
+        ],
+        [
+          "Stopped by a sheet of paper",
+          0
+        ],
+        [
+          "Stopped by aluminium",
+          1
+        ],
+        [
+          "Only weakened by thick concrete or lead",
+          2
+        ],
+        [
+          "U-238 turns into Th-234",
+          0
+        ],
+        [
+          "C-14 turns into N-14",
+          1
+        ],
+        [
+          "A whole uranium nucleus flies out",
+          3
+        ],
+        [
+          "Mass number goes up by 4",
+          3
+        ],
+        [
+          "Passes through thick lead without weakening",
+          3
+        ]
+      ]
+    },
+    {
+      "step": "Absolute dating",
+      "type": "explain",
+      "title": "Explain it: radiation and dating",
+      "cards": [
+        {
+          "id": "t8-x-alpha",
+          "q": "Explain alpha decay.",
+          "points": [
+            {
+              "t": "A helium nucleus is ejected",
+              "k": [
+                [
+                  "helium"
+                ]
+              ]
+            },
+            {
+              "t": "The atom loses 2 protons and 2 neutrons",
+              "k": [
+                [
+                  "2",
+                  "proton",
+                  "neutron"
+                ],
+                [
+                  "lose",
+                  "proton",
+                  "neutron"
+                ],
+                [
+                  "loses",
+                  "proton",
+                  "neutron"
+                ]
+              ]
+            },
+            {
+              "t": "Mass number drops by 4 (atomic number by 2)",
+              "k": [
+                [
+                  "mass",
+                  "4"
+                ],
+                [
+                  "number",
+                  "4"
+                ],
+                [
+                  "atomic",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "t": "Example: U-238 turns into Th-234",
+              "k": [
+                [
+                  "238"
+                ],
+                [
+                  "234"
+                ],
+                [
+                  "thorium"
+                ]
+              ]
+            },
+            {
+              "t": "It is stopped by a sheet of paper",
+              "k": [
+                [
+                  "paper"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t8-x-beta",
+          "q": "Explain beta decay.",
+          "points": [
+            {
+              "t": "A neutron breaks down into a proton and an electron",
+              "k": [
+                [
+                  "neutron",
+                  "proton"
+                ],
+                [
+                  "neutron",
+                  "electron"
+                ]
+              ]
+            },
+            {
+              "t": "The electron is ejected (or a positron)",
+              "k": [
+                [
+                  "electron",
+                  "ejected"
+                ],
+                [
+                  "electron",
+                  "emitted"
+                ],
+                [
+                  "electron",
+                  "out"
+                ],
+                [
+                  "electron",
+                  "released"
+                ],
+                [
+                  "electron",
+                  "shot"
+                ],
+                [
+                  "electron",
+                  "flies"
+                ],
+                [
+                  "electron",
+                  "leaves"
+                ],
+                [
+                  "positron"
+                ]
+              ]
+            },
+            {
+              "t": "Atomic number goes up by 1",
+              "k": [
+                [
+                  "atomic",
+                  "up"
+                ],
+                [
+                  "number",
+                  "up"
+                ],
+                [
+                  "atomic",
+                  "increas"
+                ],
+                [
+                  "number",
+                  "increas"
+                ],
+                [
+                  "atomic",
+                  "plus",
+                  "1"
+                ],
+                [
+                  "gain",
+                  "proton"
+                ],
+                [
+                  "proton",
+                  "plus",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "t": "Mass number stays the same",
+              "k": [
+                [
+                  "mass",
+                  "same"
+                ],
+                [
+                  "mass",
+                  "stay"
+                ],
+                [
+                  "mass",
+                  "unchanged"
+                ],
+                [
+                  "mass",
+                  "not",
+                  "change"
+                ],
+                [
+                  "mass",
+                  "constant"
+                ]
+              ]
+            },
+            {
+              "t": "Example: C-14 turns into N-14",
+              "k": [
+                [
+                  "14"
+                ],
+                [
+                  "carbon",
+                  "nitrogen"
+                ]
+              ]
+            },
+            {
+              "t": "It is stopped by aluminium",
+              "k": [
+                [
+                  "alumin"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t8-x-gamma",
+          "q": "Explain gamma rays.",
+          "points": [
+            {
+              "t": "Electromagnetic radiation, not a particle",
+              "k": [
+                [
+                  "electromagnetic"
+                ],
+                [
+                  "wave"
+                ],
+                [
+                  "not",
+                  "particle"
+                ],
+                [
+                  "energy"
+                ]
+              ]
+            },
+            {
+              "t": "It accompanies the other decays",
+              "k": [
+                [
+                  "accompan"
+                ],
+                [
+                  "with",
+                  "alpha"
+                ],
+                [
+                  "with",
+                  "beta"
+                ],
+                [
+                  "along"
+                ],
+                [
+                  "alongside"
+                ],
+                [
+                  "after",
+                  "decay"
+                ]
+              ]
+            },
+            {
+              "t": "Only thick concrete or lead weakens it",
+              "k": [
+                [
+                  "concrete"
+                ],
+                [
+                  "lead"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t8-x-relabs",
+          "q": "What is the difference between relative and absolute dating?",
+          "points": [
+            {
+              "t": "Relative dating puts rocks and events in order (older or younger)",
+              "k": [
+                [
+                  "order"
+                ],
+                [
+                  "relative",
+                  "older"
+                ],
+                [
+                  "relative",
+                  "younger"
+                ],
+                [
+                  "relative",
+                  "compar"
+                ]
+              ]
+            },
+            {
+              "t": "Relative dating gives no number",
+              "k": [
+                [
+                  "no",
+                  "number"
+                ],
+                [
+                  "without",
+                  "number"
+                ],
+                [
+                  "no",
+                  "age"
+                ],
+                [
+                  "without",
+                  "age"
+                ],
+                [
+                  "not",
+                  "age"
+                ],
+                [
+                  "not",
+                  "number"
+                ],
+                [
+                  "no",
+                  "years"
+                ],
+                [
+                  "not",
+                  "exact"
+                ]
+              ]
+            },
+            {
+              "t": "Absolute dating gives the age in years",
+              "k": [
+                [
+                  "years"
+                ],
+                [
+                  "absolute",
+                  "age"
+                ],
+                [
+                  "exact",
+                  "age"
+                ],
+                [
+                  "precise",
+                  "age"
+                ],
+                [
+                  "number",
+                  "age"
+                ]
+              ]
+            },
+            {
+              "t": "Absolute dating uses radioactive decay",
+              "k": [
+                [
+                  "radio"
+                ],
+                [
+                  "decay"
+                ],
+                [
+                  "isotope"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "step": "Parent, daughter",
+      "type": "explain",
+      "title": "Explain it: half-life and decay chains",
+      "cards": [
+        {
+          "id": "t8-x-parent",
+          "q": "Explain parent and daughter isotopes.",
+          "points": [
+            {
+              "t": "Parent: the original radioactive element",
+              "k": [
+                [
+                  "parent",
+                  "original"
+                ],
+                [
+                  "parent",
+                  "radioactive"
+                ],
+                [
+                  "parent",
+                  "start"
+                ],
+                [
+                  "parent",
+                  "first"
+                ],
+                [
+                  "parent",
+                  "decays"
+                ]
+              ]
+            },
+            {
+              "t": "Daughter: the product of the decay",
+              "k": [
+                [
+                  "daughter",
+                  "product"
+                ],
+                [
+                  "daughter",
+                  "result"
+                ],
+                [
+                  "daughter",
+                  "made"
+                ],
+                [
+                  "daughter",
+                  "formed"
+                ],
+                [
+                  "daughter",
+                  "new"
+                ],
+                [
+                  "into",
+                  "daughter"
+                ],
+                [
+                  "becomes",
+                  "daughter"
+                ]
+              ]
+            },
+            {
+              "t": "Their ratio shows how many half-lives have passed",
+              "k": [
+                [
+                  "ratio"
+                ],
+                [
+                  "how",
+                  "old"
+                ],
+                [
+                  "half",
+                  "lives",
+                  "passed"
+                ],
+                [
+                  "compar"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t8-x-half",
+          "q": "What is half-life? What is left after 2 half-lives?",
+          "points": [
+            {
+              "t": "The time for half of the atoms to decay",
+              "k": [
+                [
+                  "half",
+                  "of"
+                ],
+                [
+                  "half",
+                  "atom"
+                ],
+                [
+                  "50"
+                ]
+              ]
+            },
+            {
+              "t": "After 2 half-lives: 25 % parent left, 75 % daughter",
+              "k": [
+                [
+                  "25"
+                ],
+                [
+                  "quarter"
+                ],
+                [
+                  "fourth"
+                ]
+              ]
+            },
+            {
+              "t": "The decay runs at a steady, known rate",
+              "k": [
+                [
+                  "steady"
+                ],
+                [
+                  "constant"
+                ],
+                [
+                  "known",
+                  "rate"
+                ],
+                [
+                  "same",
+                  "rate"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t8-x-chain",
+          "q": "What is a decay chain?",
+          "points": [
+            {
+              "t": "Parents and daughters keep forming, one after another",
+              "k": [
+                [
+                  "parent",
+                  "daughter"
+                ],
+                [
+                  "series"
+                ],
+                [
+                  "1",
+                  "after"
+                ],
+                [
+                  "keep"
+                ],
+                [
+                  "again"
+                ],
+                [
+                  "step"
+                ],
+                [
+                  "several"
+                ]
+              ]
+            },
+            {
+              "t": "It ends at a stable (non-radioactive) daughter",
+              "k": [
+                [
+                  "stable"
+                ],
+                [
+                  "not",
+                  "radioactive"
+                ],
+                [
+                  "non",
+                  "radioactive"
+                ]
+              ]
+            },
+            {
+              "t": "Example: U-238 ends as Pb-206",
+              "k": [
+                [
+                  "206"
+                ],
+                [
+                  "uranium",
+                  "lead"
+                ],
+                [
+                  "238",
+                  "lead"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t8-x-c14",
+          "q": "Why can carbon-14 not date dinosaurs or old rocks?",
+          "points": [
+            {
+              "t": "Its half-life is short: 5,730 years",
+              "k": [
+                [
+                  "short"
+                ],
+                [
+                  "5730"
+                ],
+                [
+                  "5",
+                  "730"
+                ]
+              ]
+            },
+            {
+              "t": "After tens of thousands of years almost none is left",
+              "k": [
+                [
+                  "none",
+                  "left"
+                ],
+                [
+                  "nothing",
+                  "left"
+                ],
+                [
+                  "almost",
+                  "none"
+                ],
+                [
+                  "gone"
+                ],
+                [
+                  "all",
+                  "decayed"
+                ],
+                [
+                  "no",
+                  "left"
+                ],
+                [
+                  "not",
+                  "enough"
+                ]
+              ]
+            },
+            {
+              "t": "Old rocks need U-Pb, K-Ar or Rb-Sr instead",
+              "k": [
+                [
+                  "uranium"
+                ],
+                [
+                  "potassium"
+                ],
+                [
+                  "rubidium"
+                ],
+                [
+                  "argon"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "extra": {
