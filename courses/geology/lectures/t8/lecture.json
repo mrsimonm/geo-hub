@@ -11,7 +11,7 @@
     "**Relative dating** puts events in order: **superposition** (younger on top), **original horizontality**, **lateral continuity**, **cross-cutting** (whatever cuts is younger).",
     "**Absolute dating** = the age in years from **radioactive decay**. **Parent** isotope → **daughter** isotope; **half-life** = time for half of the parent atoms to decay.",
     "Pairs: **U-238 → Pb-206** (4.5 billion yr), **K-40 → Ar-40**, **Rb-87 → Sr-87** for old rocks; **C-14 → N-14** (5,730 yr) only for young events.",
-    "Time scale: **Hadean → Archean → Proterozoic → Phanerozoic**; the Phanerozoic eras are **Paleozoic → Mesozoic → Cenozoic**.",
+    "Eons, oldest first: **Hadean → Archean → Proterozoic → Phanerozoic**.",
     "Earth ~**4.6 Ga**. **Hadean** 4.6–4 Ga (lava planet, no rocks), **Archean** 4–2.5 Ga (first continental crust, stromatolites, photosynthesis), **Proterozoic** 2.5 Ga–540 Ma (oxygen rise, eukaryotes, multicellular life). **Phanerozoic** from ~540 Ma.",
     "**Supercontinent cycle** = the Wilson cycle repeated: all continents merge into one, then break up again."
   ],
@@ -321,7 +321,7 @@
         "Pliocene",
         "Paleocene"
       ],
-      "e": "Quaternary period = Pleistocene, then Holocene (since ~10 ka on the slide)."
+      "e": "The Holocene began about 10 ka (slide 21)."
     },
     {
       "id": "t8-strat",
@@ -355,7 +355,7 @@
         "About 2.5 Ga",
         "About 66 Ma"
       ],
-      "e": "~540 Ma, at the start of the Cambrian. Everything before is the Precambrian."
+      "e": "~540 Ma. Everything before is the Precambrian."
     },
     {
       "id": "t8-ga",
@@ -647,11 +647,6 @@
       "meaning": "The present epoch of the Quaternary period, since ~10 ka (slide 21)."
     },
     {
-      "group": "Geological time",
-      "term": "Period",
-      "meaning": "A unit of geological time inside an era, e.g. Jurassic."
-    },
-    {
       "group": "Early Earth",
       "term": "Nebular theory",
       "meaning": "The Solar System formed ~4.6 Ga from a rotating cloud of gas and dust: the Sun in the centre, the planets in orbit."
@@ -674,7 +669,7 @@
     {
       "group": "Early Earth",
       "term": "Phanerozoic",
-      "meaning": "Eon from ~540 Ma to today: Paleozoic, Mesozoic and Cenozoic eras."
+      "meaning": "Eon from ~540 Ma to today."
     },
     {
       "group": "Early Earth",
@@ -864,14 +859,8 @@
     null,
     null,
     null,
-    [
-      7,
-      "The Mesozoic era contains the Triassic, Jurassic and {Cretaceous|Permian|Devonian|Neogene} periods."
-    ],
-    [
-      7,
-      "The Carboniferous is split into the Mississippian and the {Pennsylvanian|Permian|Devonian|Silurian}."
-    ],
+    null,
+    null,
     null,
     null,
     [
@@ -983,8 +972,8 @@
         "n": "Phanerozoic",
         "grp": "Eons",
         "w": "~540 Ma to today",
-        "k": "Paleozoic, Mesozoic, Cenozoic",
-        "x": "Starts with the Cambrian"
+        "k": "Everything before it is the Precambrian",
+        "x": "The current eon"
       },
       {
         "n": "Uranium-238",
@@ -1165,33 +1154,8 @@
           [
             "Phanerozoic",
             "540 Ma–today",
-            "Paleozoic, Mesozoic, Cenozoic",
+            "The current eon",
             "must"
-          ]
-        ]
-      },
-      {
-        "title": "Exact chart ages",
-        "head": [
-          "Boundary",
-          "Slide 19 chart",
-          "Need it?"
-        ],
-        "rows": [
-          [
-            "Cambrian / Paleozoic begins",
-            "542 Ma",
-            "skip"
-          ],
-          [
-            "Triassic / Mesozoic begins",
-            "251 Ma",
-            "skip"
-          ],
-          [
-            "Paleogene / Cenozoic begins",
-            "65.5 Ma",
-            "skip"
           ]
         ]
       }
@@ -1462,77 +1426,6 @@
       ]
     },
     {
-      "step": "Dividing geological time",
-      "type": "arrange",
-      "title": "Phanerozoic eras: oldest at the top",
-      "items": [
-        "Paleozoic",
-        "Mesozoic",
-        "Cenozoic"
-      ]
-    },
-    {
-      "step": "Dividing geological time",
-      "type": "arrange",
-      "title": "Paleozoic periods: oldest at the top",
-      "items": [
-        "Cambrian",
-        "Ordovician",
-        "Silurian",
-        "Devonian",
-        "Carboniferous",
-        "Permian"
-      ]
-    },
-    {
-      "step": "Dividing geological time",
-      "type": "sort",
-      "title": "Which era is it in?",
-      "groups": [
-        "Paleozoic",
-        "Mesozoic",
-        "Cenozoic"
-      ],
-      "items": [
-        [
-          "Triassic",
-          1
-        ],
-        [
-          "Cambrian",
-          0
-        ],
-        [
-          "Quaternary",
-          2
-        ],
-        [
-          "Jurassic",
-          1
-        ],
-        [
-          "Devonian",
-          0
-        ],
-        [
-          "Neogene",
-          2
-        ],
-        [
-          "Cretaceous",
-          1
-        ],
-        [
-          "Permian",
-          0
-        ],
-        [
-          "Paleogene",
-          2
-        ]
-      ]
-    },
-    {
       "step": "Stratigraphy",
       "type": "match",
       "title": "Match the key number",
@@ -1564,7 +1457,7 @@
     }
   ],
   "extra": {
-    "text": "### Time units and rock units\n\n:::idea The idea\nTime itself is split into **geochronological** units. The **rocks** that formed during each unit get a matching **chronostratigraphic** name.\n:::\n\n| Geochronology (time) | Chronostratigraphy (rocks) |\n|---|---|\n| **Eon** | Eonthem |\n| **Era** | Erathem |\n| **Period** | System |\n| **Epoch** | Series |\n| **Age** | Stage |\n\n:::ana Analogy\n\"The Jurassic **Period**\" is a span of time. \"The Jurassic **System**\" is the pile of rocks laid down during it. Same name, one is time, the other is rock.\n:::\n\nOfficial chart: stratigraphy.org/chart\n\n### Four kinds of stratigraphy\n\n| Type | Based on | Typical unit |\n|---|---|---|\n| **Chronostratigraphy** | Relative geological time represented by rocks | System, Series, Stage |\n| **Lithostratigraphy** | Rock type (lithology) | Formation, Member, Group |\n| **Biostratigraphy** | Fossil content | Biozone |\n| **Geochronology** | Absolute dating | An age, e.g. 341 ± 3 Ma |\n\n### Supercontinents\n\n| Supercontinent | About |\n|---|---|\n| **Kenorland** | ~2.7 Ga |\n| **Columbia (Nuna)** | ~1.8 Ga |\n| **Rodinia** | ~1.0 Ga |\n| **Pannotia** | ~600 Ma |\n| **Pangea** | ~300 Ma |\n| Today | Dispersed continents |\n| Future | Probably another supercontinent |\n\n:::ana Memory trick\n**K**en **C**ould **R**ide **P**ast **P**angea: Kenorland, Columbia, Rodinia, Pannotia, Pangea.\n:::",
+    "text": "### Time units and rock units\n\n:::idea The idea\nTime itself is split into **geochronological** units. The **rocks** that formed during each unit get a matching **chronostratigraphic** name.\n:::\n\n| Geochronology (time) | Chronostratigraphy (rocks) |\n|---|---|\n| **Eon** | Eonthem |\n| **Era** | Erathem |\n| **Period** | System |\n| **Epoch** | Series |\n| **Age** | Stage |\n\n:::ana Analogy\n\"The Jurassic **Period**\" is a span of time. \"The Jurassic **System**\" is the pile of rocks laid down during it. Same name, one is time, the other is rock.\n:::\n\nOfficial chart: stratigraphy.org/chart\n\n### Four kinds of stratigraphy\n\n| Type | Based on | Typical unit |\n|---|---|---|\n| **Chronostratigraphy** | Relative geological time represented by rocks | System, Series, Stage |\n| **Lithostratigraphy** | Rock type (lithology) | Formation, Member, Group |\n| **Biostratigraphy** | Fossil content | Biozone |\n| **Geochronology** | Absolute dating | An age, e.g. 341 ± 3 Ma |\n\n### Supercontinents\n\n| Supercontinent | About |\n|---|---|\n| **Kenorland** | ~2.7 Ga |\n| **Columbia (Nuna)** | ~1.8 Ga |\n| **Rodinia** | ~1.0 Ga |\n| **Pannotia** | ~600 Ma |\n| **Pangea** | ~300 Ma |\n| Today | Dispersed continents |\n| Future | Probably another supercontinent |\n\n:::ana Memory trick\n**K**en **C**ould **R**ide **P**ast **P**angea: Kenorland, Columbia, Rodinia, Pannotia, Pangea.\n:::\n\n### Eras, periods and epochs (slide 19)\n\n| Eon | Era | Periods (oldest → youngest) |\n|---|---|---|\n| **Phanerozoic** | **Cenozoic** | Paleogene, Neogene (together the old \"Tertiary\"), Quaternary |\n| | **Mesozoic** | Triassic, Jurassic, Cretaceous |\n| | **Paleozoic** | Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian |\n| **Proterozoic** | | |\n| **Archean** | | |\n| **Hadean** | | |\n\n:::ana Memory trick\nPaleozoic and Mesozoic periods in order: **C**amels **O**ften **S**it **D**own **C**arefully, **P**erhaps **T**heir **J**oints **C**reak (Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian, Triassic, Jurassic, Cretaceous).\n:::\n\nThe chart also splits the **Carboniferous** into the **Mississippian** (older) and **Pennsylvanian** (younger), and lists the **epochs** of the Cenozoic:\n\n| Period | Epochs (oldest → youngest) |\n|---|---|\n| Paleogene | Paleocene, Eocene, Oligocene |\n| Neogene | Miocene, Pliocene |\n| Quaternary | Pleistocene, Holocene |\n\n:::skip Don't memorise\nThe exact chart values. The slide 19 chart uses older numbers (Cambrian 542 Ma, Triassic 251 Ma, Paleogene 65.5 Ma). Today's chart gives about 539, 252 and 66 Ma, the Quaternary 2.58 Ma and the Holocene 11,700 years.\n:::\n\n**Period**: A unit of geological time inside an era, e.g. Jurassic.",
     "questions": [
       {
         "id": "t8-units",
@@ -1697,6 +1590,74 @@
           "Pangea"
         ],
         "done": "About 2.7 Ga, 1.8 Ga, 1.0 Ga, 600 Ma, 300 Ma."
+      },
+      {
+        "type": "arrange",
+        "title": "Phanerozoic eras: oldest at the top",
+        "items": [
+          "Paleozoic",
+          "Mesozoic",
+          "Cenozoic"
+        ]
+      },
+      {
+        "type": "arrange",
+        "title": "Paleozoic periods: oldest at the top",
+        "items": [
+          "Cambrian",
+          "Ordovician",
+          "Silurian",
+          "Devonian",
+          "Carboniferous",
+          "Permian"
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Which era is it in?",
+        "groups": [
+          "Paleozoic",
+          "Mesozoic",
+          "Cenozoic"
+        ],
+        "items": [
+          [
+            "Triassic",
+            1
+          ],
+          [
+            "Cambrian",
+            0
+          ],
+          [
+            "Quaternary",
+            2
+          ],
+          [
+            "Jurassic",
+            1
+          ],
+          [
+            "Devonian",
+            0
+          ],
+          [
+            "Neogene",
+            2
+          ],
+          [
+            "Cretaceous",
+            1
+          ],
+          [
+            "Permian",
+            0
+          ],
+          [
+            "Paleogene",
+            2
+          ]
+        ]
       }
     ]
   }

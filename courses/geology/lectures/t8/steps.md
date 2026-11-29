@@ -198,32 +198,9 @@ Slide 16: play the **Geological time – events** quiz and the **Geological time
 {{q:t8-unconf}}
 {{q:t8-darwin}}
 
-## Dividing geological time | 10 min
+## Dividing geological time | 3 min
 
-Geological time is split into **eons**, **eras**, **periods** and **epochs**.
-
-### The chart on slide 19
-
-| Eon | Era | Periods (oldest → youngest) |
-|---|---|---|
-| **Phanerozoic** | **Cenozoic** | Paleogene, Neogene (together the old "Tertiary"), Quaternary |
-| | **Mesozoic** | Triassic, Jurassic, Cretaceous |
-| | **Paleozoic** | Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian |
-| **Proterozoic** | | |
-| **Archean** | | |
-| **Hadean** | | |
-
-:::ana Memory trick
-Paleozoic and Mesozoic periods in order: **C**amels **O**ften **S**it **D**own **C**arefully, **P**erhaps **T**heir **J**oints **C**reak (Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian, Triassic, Jurassic, Cretaceous).
-:::
-
-The chart also splits the **Carboniferous** into the **Mississippian** (older) and **Pennsylvanian** (younger), and lists the **epochs** of the Cenozoic:
-
-| Period | Epochs (oldest → youngest) |
-|---|---|
-| Paleogene | Paleocene, Eocene, Oligocene |
-| Neogene | Miocene, Pliocene |
-| Quaternary | Pleistocene, Holocene |
+Know the four **eons**, oldest first: **Hadean → Archean → Proterozoic → Phanerozoic**.
 
 {{q:t8-holo}}
 
@@ -242,10 +219,6 @@ The chart also splits the **Carboniferous** into the **Mississippian** (older) a
 | Beginning of the Holocene | ~10 ka |
 
 **Ga** = billions of years ago, **Ma** = millions of years ago, **ka** = thousands of years ago.
-
-:::skip Don't memorise
-The exact chart values. The slide 19 chart uses older numbers (Cambrian 542 Ma, Triassic 251 Ma, Paleogene 65.5 Ma). Today's chart gives about 539, 252 and 66 Ma, the Quaternary 2.58 Ma and the Holocene 11,700 years. Learn the rounded slide 21 numbers.
-:::
 
 {{q:t8-strat}}
 {{q:t8-age}}
