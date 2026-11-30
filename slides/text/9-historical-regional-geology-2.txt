@@ -1,0 +1,1689 @@
+
+=== SLIDE 1 ===
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Faculty of Environmental Sciences, Czech University of Life Sciences, Prague
+Mgr. Václav Santolík, PhD
+Geology
+Historical and
+regional
+geology II
+=== SLIDE 2 ===
+￼
+“Historical geology or
+palaeogeology is a discipline that
+uses the principles and methods
+of geology to reconstruct the
+geological history of Earth“
+Historical geology
+- Levin & King, TheEarthThroughTime
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 3 ===
+￼
+“Regional geology is the
+geological study of large-scale
+regions. Usually, it encompasses
+multiple geological disciplines to
+piece together the history of an
+area.“
+Regional geology
+- Wikipedia
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 4 ===
+￼
+Historical and regional geology
+Why bother?
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+• Climate change in
+geological perspective
+• Biodiversity crises
+• Natural resources
+• Landscape evolution
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 5 ===
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Content
+9th lecture
+• Last lecture recap
+• Phanerozoic evolution
+• Climate changes
+• Mass extinctions
+• World geological provinces
+=== SLIDE 6 ===
+￼
+=== SLIDE 7 ===
+￼
+Geological time
+￼
+• Eons + order
+• Phanerozoic eras + order
+• Phanerozoic periods +
+order
+• Quatenary epochs + order
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 8 ===
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Phanerozoic
+=== SLIDE 9 ===
+Paleozoic
+￼
+Cambrian
+• Begins ~540 Ma
+• Large southern
+continent: Gondwana
+• Smaller northern
+continents
+• Cambrian explosion:
+rapid diversification of
+life
+• Marine-dominated life
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 10 ===
+Paleozoic
+￼
+Ordovician, Silurian,
+Devonian
+• Large southern continent:
+Gondwana
+• Large northern continent:
+Euramerica
+• Marine-dominated life,
+but gradually colonizing
+the land:
+• Plants in the Silurian
+• Vertebrates in the
+Devonian
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 11 ===
+Paleozoic
+￼
+Carboniferous
+• Collision of Gondwana
+and Euramerica
+• Variscan-Appalachian
+orogeny
+• Formation of Pangea
+• Tropical forests →coal
+deposits
+• High atmospheric O₂
+• Age of arthropods
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 12 ===
+Paleozoic
+￼
+Permian
+• Pangea at its peak
+• Enormous continental
+interior
+• Increasing aridity
+• Age of synapsids
+• Permian-Triassic mass
+extinction „the Great
+Dying“
+• 70-90% of animal
+species died out
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 13 ===
+Mesozoic
+￼
+Triassic
+• Pangea at its peak
+• Enormous continental
+interior
+• Hot and dry climate
+• First mammals
+• First dinosaurs
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 14 ===
+Mesozoic
+￼
+Jurassic
+• Pangea is begining to
+break up
+• Warm greenhouse
+world
+• Extensive shallow seas
+• Age of the dinosaurs
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 15 ===
+Mesozoic
+￼
+Creataceous
+• Pangea broke up,
+continents are dispersing
+• Warm greenhouse world
+• Extensive shallow seas
+• Age of the dinosaurs
+• First flowering plants
+• End-Cretaceous mass
+extinction (K-T boundary)
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 16 ===
+Cenozoic
+￼
+Cenozoic - Tertiary
+• Continents continue
+dispersing
+• Alpine orogeny
+• India races north to
+collide with Asia and form
+the Himalayas
+• From greenhouse to
+icehouse
+• Age of the mammals
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 17 ===
+Cenozoic
+￼
+Quatenary - Pleistocene
+• Begins ~2 Ma
+• Present-day continents
+• Alpine-Himalayan
+orogeny
+• Alternation of glacial-
+interglacial periods
+• Age of the mammals
+• Water stored in the
+icesheets–sea level
+much lower
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 18 ===
+Cenozic
+￼
+Pleistocene land
+bridges
+• Water was
+stored in
+icebergs
+• Sea level was
+up to 130m
+lower than
+today
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 19 ===
+Cenozic
+￼
+Pleistocene land bridges
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 20 ===
+Cenozoic
+￼
+Quatenary - Holocene
+• Begins ~10 ka
+• Last interglacial period
+• Present-day continents
+• Alpine-Himalayan
+orogeny
+• Age of human
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 21 ===
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Climate changes
+=== SLIDE 22 ===
+Temperature changes
+￼
+Quatenary
+temperature
+oscilation
+• Temprature peaks
+–interglacial
+• Temperature
+downs –glacial
+• Measured by
+oxygen isotopic
+ratios
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+What
+caused
+this
+cycle?
+=== SLIDE 23 ===
+Temperature changes
+￼
+Milankovitch cycles
+• Changes in Earth’s
+orbit
+• Cycles of 20 –100
+thousand years
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 24 ===
+Temperature changes
+￼
+Surface temperature
+during the Phanerozoic
+• Large changes
+• Mean temperature
+today is 15°C
+• For most of the
+Phanerozoic, the
+temperature was
+higher than today
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+What caused
+these long-
+term changes?
+=== SLIDE 25 ===
+Temperature changes
+￼
+Surface temperature
+during the Phanerozoic
+• Atmospheric CO2
+concentration
+• Increase: Volcanic
+eruptions (ridges,
+arcs, flood basalts)
+• Decrease: Chemical
+weathering of
+silicates, organic
+matter burial
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Pangea assembly, high
+orogens, low volcanic activity,
+CO2 burial in coal swamps
+￼
+=== SLIDE 26 ===
+Temperature changes
+￼
+Surface temperature
+during the Phanerozoic
+• Atmospheric CO2
+concentration
+• Increase: Volcanic
+eruptions (ridges,
+arcs, flood basalts)
+• Decrease: Chemical
+weathering of
+silicates, organic
+matter burial
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Pangea breakup, high
+volcanic activity
+￼
+=== SLIDE 27 ===
+Temperature changes
+￼
+Surface temperature
+during the Phanerozoic
+• Atmospheric CO2
+concentration
+• Increase: Volcanic
+eruptions (ridges,
+arcs, flood basalts)
+• Decrease: Chemical
+weathering of
+silicates, organic
+matter burial
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Himalayan orogeny +
+monsoons = high chemical
+weathering, changes in ocean
+circulation, ice albedo
+￼
+=== SLIDE 28 ===
+Geotectonic setting and climate changes:
+Bohemian Massif example
+￼
+Crustal units developed
+through multiple
+geological events
+• Different latitude
+• Different climate
+• Different geotectonic
+setting
+• Bohemian massif
+example
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 29 ===
+Geotectonic setting and climate changes:
+Bohemian Massif example
+￼
+Bohemian massif
+• Proterozoic arc
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+• Paleozoic marine
+basins
+• Variscan collisional
+orogeny
+• Intramountain
+tropical swamps
+• Cretaceous shallow
+sea
+• Cenozoic volcanoes
+and swamps
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 30 ===
+Geotectonic setting and climate changes:
+Bohemian Massif example
+￼
+Bohemian massif
+• Proterozoic arc
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+• Paleozoic marine
+basins
+• Variscan collisional
+orogeny
+• Intramountain
+tropical swamps
+• Cretaceous shallow
+sea
+• Cenozoic volcanoes
+and swamps
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 31 ===
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Mass extinctions
+=== SLIDE 32 ===
+Mass extinctions
+￼
+Mass extinctions
+• Species die out
+because of sudden
+catastrophic events
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+End-Permian
+• Largest of them all
+•
+„the Great Dying“
+• 70-90% of animal
+species died out
+• Flood basalts
+￼
+K-T
+• Cretaceous-Tertiary
+• Non-avian dinosaurs
+died out
+• Asteroid + flood basalts
+￼
+The sixth mass extinction
+• Holocene
+• 7% of species died out
+• Human dominance and
+destruction
+=== SLIDE 33 ===
+Mass extinctions
+￼
+Mass extinctions
+• Species die
+out because of
+sudden
+catastrophic
+events
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 34 ===
+Mass extinctions
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+The sixth mass extinction
+• Holocene
+• 7% of species died out
+• Human dominance and
+destruction
+• Prehistoric people
+• Modern people
+=== SLIDE 35 ===
+Mass extinctions
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+The sixth mass extinction
+• Holocene
+• 7% of species died out
+• Human dominance and destruction
+• Prehistoric people
+• Modern people
+￼
+￼
+A pile of Bison skulls
+=== SLIDE 36 ===
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+World geologic
+provinces
+=== SLIDE 37 ===
+￼
+=== SLIDE 38 ===
+World geologic provinces
+￼
+Superior craton
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Amazonian craton
+￼
+Kaapvaal craton
+￼
+East-European craton
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 39 ===
+World geologic provinces
+￼
+Kamchatka arc
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Mariana arc
+￼
+Philippines arc
+￼
+Japan arc
+￼
+￼
+￼
+￼
+￼
+￼
+Cordilleran arc
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 40 ===
+World geologic provinces
+￼
+Mid-Atlantic ridge
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+East-African rift
+￼
+East pacific rise
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 41 ===
+World geologic provinces
+￼
+Himalayas
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Alps
+￼
+Atlas
+￼
+Zagros
+￼
+￼
+￼
+￼
+￼
+￼
+Cordilleras
+￼
+￼
+￼
+￼
+￼
+Accretionary orogens
+Collisional orogens
+=== SLIDE 42 ===
+Thanks for
+your attention
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
