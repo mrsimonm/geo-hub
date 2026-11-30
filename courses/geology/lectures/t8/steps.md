@@ -206,7 +206,8 @@ Oldest to youngest: Hadean → Archean → Proterozoic → Phanerozoic (the one 
 
 How to read the ages: **Ga** = billion years ago, **Ma** = million years ago. So "2500–540 Ma" means from 2500 million to 540 million years ago.
 
-{{q:t8-holo}}
+{{q:t8-eonfirst}}
+{{q:t8-mamean}}
 
 ## Stratigraphy and the key numbers | 8 min
 

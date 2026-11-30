@@ -313,15 +313,28 @@
       "e": "Slide 18: Darwin needed deep time to explain the evolution of species. Radioactivity was only discovered in 1896 (Becquerel)."
     },
     {
-      "id": "t8-holo",
-      "q": "Which epoch are we living in now?",
-      "answer": "Holocene",
+      "id": "t8-eonfirst",
+      "q": "Which of the four eons is the oldest?",
+      "h": "The first name in the arrow line.",
+      "answer": "Hadean",
       "wrong": [
-        "Pleistocene",
-        "Pliocene",
-        "Paleocene"
+        "Archean",
+        "Proterozoic",
+        "Phanerozoic"
       ],
-      "e": "The Holocene began about 10 ka (slide 21)."
+      "e": "Oldest to youngest: Hadean, Archean, Proterozoic, Phanerozoic."
+    },
+    {
+      "id": "t8-mamean",
+      "q": "What does \"540 Ma\" mean?",
+      "h": "M is for million.",
+      "answer": "540 million years ago",
+      "wrong": [
+        "540 billion years ago",
+        "540 thousand years ago",
+        "540 years ago"
+      ],
+      "e": "Ma = million years ago. Ga = billion years ago."
     },
     {
       "id": "t8-strat",
@@ -644,7 +657,7 @@
     {
       "group": "Geological time",
       "term": "Holocene",
-      "meaning": "The present epoch of the Quaternary period, since ~10 ka (slide 21)."
+      "meaning": "The time we live in now; it began about 10 ka (slide 21)."
     },
     {
       "group": "Early Earth",
@@ -2267,6 +2280,17 @@
           "Rodinia will re-form from today's continents"
         ],
         "e": "Today the continents are dispersed; in the future they will probably merge again."
+      },
+      {
+        "id": "t8-holo",
+        "q": "Which epoch are we living in now?",
+        "answer": "Holocene",
+        "wrong": [
+          "Pleistocene",
+          "Pliocene",
+          "Paleocene"
+        ],
+        "e": "The Holocene began about 10 ka (slide 21)."
       }
     ],
     "activities": [
