@@ -202,6 +202,8 @@ svg.xsec,svg.shadow,svg.qapf{width:100%;height:auto;max-width:380px;display:bloc
 /* slides panel (lib/slides.js) */
 #slidesbtn{position:fixed;right:14px;bottom:14px;z-index:20;border:0;border-radius:99px;padding:11px 18px;font-weight:700;background:var(--acc);color:var(--acc-ink);box-shadow:0 4px 14px rgba(0,0,0,.25)}
 #slidesbtn[hidden],#slidespanel[hidden]{display:none}
+/* Below ~1100px the centred Back/Next bar reaches the right edge, so the pill sits above it instead of on Next. */
+@media (max-width:1099px){body:has(#lessonnav:not([hidden])) #slidesbtn{bottom:86px}}
 #slidespanel{position:fixed;z-index:15;left:0;right:0;bottom:0;height:50vh;background:var(--card);border-top:2px solid var(--acc);display:flex;flex-direction:column}
 .slides-tall #slidespanel{height:88vh}
 .slides-on{padding-bottom:50vh}.slides-on.slides-tall{padding-bottom:88vh}
