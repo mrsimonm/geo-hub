@@ -18,9 +18,16 @@ function tp(id){if(!S.tp[id]||typeof S.tp[id]!=="object")S.tp[id]={};var x=S.tp[
 
 var GEO=window.GEO={topics:[],byId:{},ALL:{},$:$,$$:$$,shuffle:shuffle,esc:esc,el:el};
 GEO._getState=function(){return S};
+function keepDrills(mine,theirs){
+  var out=Object.assign({},theirs||{});
+  Object.keys(mine||{}).forEach(function(k){if(/^drill\|[^|]+\|\d+\|(mc|hc|all)$/.test(k)&&mine[k])out[k]=mine[k]});
+  return out;
+}
 GEO._setState=function(next){
   if(!isObj(next))return;
-  S=Object.assign(fresh(),next);
+  /* a cloud copy can be older than this screen: never let it re-lock a quick drill round already cleared here */
+  var kept=keepDrills(S.games,next.games);
+  S=Object.assign(fresh(),next);S.games=kept;
   save(true);hud();badge();if(window.CAT)CAT.refresh();
   if(!el("v-home").hidden)renderHome();
   else if(CUR&&!el("v-start").hidden)progress();
