@@ -1,0 +1,3010 @@
+{
+  "num": 9,
+  "id": "t9",
+  "title": "Historical & regional geology II",
+  "short": "Historical geology II",
+  "sub": "Lecture 9 · 30 Nov · weekly test at the next lecture + final exam",
+  "blurb": "The Phanerozoic period by period (Gondwana, Pangea, ice ages), short and long-term climate change, the Bohemian Massif, mass extinctions and the world's geologic provinces.",
+  "h1": "Historical and regional geology II, one step at a time",
+  "lede": "The last ~540 million years, the **Phanerozoic**. First the **time scale** in order, then the story **period by period**: continents, climate, life. Then **why the climate changed**, how the **Bohemian Massif** was built, the **mass extinctions** and the **world's geologic provinces**.",
+  "six": [
+    "Know the order: **Paleozoic** (Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian) → **Mesozoic** (Triassic, Jurassic, Cretaceous) → **Cenozoic** (Tertiary, Quaternary = Pleistocene + Holocene).",
+    "**Pangea**: Gondwana + Euramerica collide in the **Carboniferous** (Variscan orogeny, coal), peak in the **Permian–Triassic**, break up from the **Jurassic**.",
+    "Life firsts: plants on land **Silurian**, vertebrates **Devonian**, first mammals and dinosaurs **Triassic**, flowering plants **Cretaceous**.",
+    "**Short** climate cycles (20–100 kyr, glacial/interglacial) = **Milankovitch** (orbit). **Long** changes = **CO₂**: volcanoes add it, silicate weathering and burial remove it.",
+    "Mass extinctions: **end-Permian** (largest, 70–90 %, flood basalts), **K-T** (non-avian dinosaurs, asteroid + flood basalts), **sixth** (Holocene, 7 %, humans).",
+    "Provinces: cratons (Superior, Kaapvaal…), arcs (Japan, Mariana…), ridges/rifts (Mid-Atlantic, East-African), **collisional** orogens (Alps, Himalayas) vs **accretionary** (Cordilleras)."
+  ],
+  "must": "the order of eras, periods and epochs",
+  "next": "Monday 7 Dec",
+  "mockNote": "Questions come from the lecture 9 slides only (there is no recording of this lecture yet).",
+  "foot": "Source: lecture 9 slides \"Historical and regional geology II\" (Mgr. Václav Santolík, PhD, CZU). No class recording was available, so nothing here is marked \"recording\". Dates follow the slides; grey notes give today's chart values where the slides round them, and fix the slides' spelling (Quaternary, Cretaceous, Cenozoic).",
+  "questions": [
+    {
+      "id": "t9-why",
+      "q": "Slide 4 asks \"Why bother?\" with historical and regional geology. Which is one of its answers?",
+      "answer": "Climate change in geological perspective",
+      "wrong": [
+        "Predicting the exact day of earthquakes",
+        "Dating single minerals in the laboratory",
+        "Mapping the ocean floor with sonar"
+      ],
+      "e": "Slide 4: climate change in geological perspective, biodiversity crises, natural resources, landscape evolution."
+    },
+    {
+      "id": "t9-eras",
+      "q": "What is the order of the Phanerozoic eras, oldest first?",
+      "answer": "Paleozoic → Mesozoic → Cenozoic",
+      "wrong": [
+        "Mesozoic → Paleozoic → Cenozoic",
+        "Cenozoic → Mesozoic → Paleozoic",
+        "Paleozoic → Cenozoic → Mesozoic"
+      ],
+      "e": "Paleo = old life, meso = middle life, ceno = new life.",
+      "fol": true
+    },
+    {
+      "id": "t9-paleoper",
+      "q": "Which list gives the Paleozoic periods in order, oldest first?",
+      "answer": "Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian",
+      "wrong": [
+        "Cambrian, Silurian, Ordovician, Devonian, Carboniferous, Permian",
+        "Ordovician, Cambrian, Silurian, Devonian, Permian, Carboniferous",
+        "Cambrian, Ordovician, Devonian, Silurian, Carboniferous, Permian"
+      ],
+      "e": "Camels Often Sit Down Carefully, Perhaps…",
+      "fol": true
+    },
+    {
+      "id": "t9-mesoper",
+      "q": "The Mesozoic periods, oldest first, are …",
+      "answer": "Triassic, Jurassic, Cretaceous",
+      "wrong": [
+        "Jurassic, Triassic, Cretaceous",
+        "Cretaceous, Jurassic, Triassic",
+        "Triassic, Cretaceous, Jurassic"
+      ],
+      "e": "…Their Joints Creak: Triassic, Jurassic, Cretaceous.",
+      "fol": true
+    },
+    {
+      "id": "t9-quatep",
+      "q": "What are the two epochs of the Quaternary, oldest first?",
+      "answer": "Pleistocene, Holocene",
+      "wrong": [
+        "Holocene, Pleistocene",
+        "Pliocene, Pleistocene",
+        "Miocene, Pliocene"
+      ],
+      "e": "Pleistocene (ice ages, from ~2 Ma), then Holocene (from ~10 ka, today).",
+      "fol": true
+    },
+    {
+      "id": "t9-tertiary",
+      "q": "On the slide 7 chart, the Tertiary is split into which two parts?",
+      "answer": "Paleogene and Neogene",
+      "wrong": [
+        "Pleistocene and Holocene",
+        "Triassic and Jurassic",
+        "Mississippian and Pennsylvanian"
+      ],
+      "e": "Tertiary = Paleogene + Neogene. Pleistocene + Holocene = Quaternary; Mississippian + Pennsylvanian = Carboniferous."
+    },
+    {
+      "id": "t9-carbsplit",
+      "q": "Which period does the chart split into the Mississippian and the Pennsylvanian?",
+      "answer": "Carboniferous",
+      "wrong": [
+        "Devonian",
+        "Permian",
+        "Cretaceous"
+      ],
+      "e": "The Carboniferous: Mississippian (older), Pennsylvanian (younger)."
+    },
+    {
+      "id": "t9-cenoep",
+      "q": "Which is the oldest epoch of the Cenozoic?",
+      "answer": "Paleocene",
+      "wrong": [
+        "Eocene",
+        "Pliocene",
+        "Pleistocene"
+      ],
+      "e": "Paleocene, Eocene, Oligocene, Miocene, Pliocene, Pleistocene, Holocene. Paleo = old."
+    },
+    {
+      "id": "t9-k65",
+      "q": "On slide 7, when does the Cenozoic (Paleocene) begin?",
+      "answer": "65.5 Ma",
+      "wrong": [
+        "251 Ma",
+        "146 Ma",
+        "23.0 Ma"
+      ],
+      "e": "65.5 Ma, the K-T boundary. 251 Ma starts the Mesozoic, 146 Ma the Cretaceous, 23 Ma the Miocene."
+    },
+    {
+      "id": "t9-251",
+      "q": "On slide 7, when does the Mesozoic (Triassic) begin?",
+      "answer": "251 Ma",
+      "wrong": [
+        "299 Ma",
+        "542 Ma",
+        "65.5 Ma"
+      ],
+      "e": "251 Ma, right after the end-Permian extinction. 542 Ma starts the Paleozoic, 65.5 Ma the Cenozoic."
+    },
+    {
+      "id": "t9-camb",
+      "q": "Which large continent lay in the south during the Cambrian?",
+      "answer": "Gondwana",
+      "wrong": [
+        "Pangea",
+        "Euramerica",
+        "Siberia"
+      ],
+      "e": "Slide 9: a large southern continent, Gondwana, and smaller northern continents. Pangea came later (Carboniferous)."
+    },
+    {
+      "id": "t9-explosion",
+      "q": "What was the Cambrian explosion?",
+      "answer": "A rapid diversification of life",
+      "wrong": [
+        "A sudden mass extinction of animals",
+        "A rapid spread of plants onto land",
+        "A meteorite impact on Gondwana"
+      ],
+      "e": "Slide 9: rapid diversification of life, still marine-dominated. Plants reached land in the Silurian.",
+      "fol": true
+    },
+    {
+      "id": "t9-euram",
+      "q": "Which large northern continent existed from the Ordovician to the Devonian?",
+      "answer": "Euramerica",
+      "wrong": [
+        "Gondwana",
+        "Pangea",
+        "Panthalassa"
+      ],
+      "e": "Slide 10: Gondwana in the south, Euramerica in the north. Panthalassa was the ocean."
+    },
+    {
+      "id": "t9-plants",
+      "q": "In which period did plants start colonizing the land?",
+      "answer": "Silurian",
+      "wrong": [
+        "Cambrian",
+        "Devonian",
+        "Carboniferous"
+      ],
+      "e": "Slide 10: plants in the Silurian, vertebrates in the Devonian.",
+      "fol": true
+    },
+    {
+      "id": "t9-vert",
+      "q": "In which period did vertebrates start colonizing the land?",
+      "answer": "Devonian",
+      "wrong": [
+        "Silurian",
+        "Ordovician",
+        "Permian"
+      ],
+      "e": "Slide 10: vertebrates in the Devonian, after the plants (Silurian).",
+      "fol": true
+    },
+    {
+      "id": "t9-pangeaform",
+      "q": "Which collision formed Pangea in the Carboniferous?",
+      "answer": "Gondwana colliding with Euramerica",
+      "wrong": [
+        "India colliding with Asia",
+        "Africa colliding with Siberia",
+        "North and South America joining"
+      ],
+      "e": "Slide 11: collision of Gondwana and Euramerica, the Variscan-Appalachian orogeny, formation of Pangea.",
+      "fol": true
+    },
+    {
+      "id": "t9-variscan",
+      "q": "Which orogeny came from the collision of Gondwana and Euramerica?",
+      "answer": "Variscan-Appalachian orogeny",
+      "wrong": [
+        "Alpine-Himalayan orogeny",
+        "Andean subduction orogeny",
+        "Caledonian orogeny"
+      ],
+      "e": "Variscan-Appalachian = Carboniferous, building Pangea. Alpine-Himalayan = Cenozoic."
+    },
+    {
+      "id": "t9-coal",
+      "q": "Why are there big coal deposits from the Carboniferous?",
+      "answer": "Tropical forests were buried and turned into coal",
+      "wrong": [
+        "Shallow seas deposited thick limestone reefs",
+        "Volcanoes covered the land with carbon-rich lava",
+        "Deserts trapped organic dust inside dunes"
+      ],
+      "e": "Slide 11: tropical forests → coal deposits. Burying them also removed CO₂ from the air.",
+      "fol": true
+    },
+    {
+      "id": "t9-o2",
+      "q": "What was special about the Carboniferous atmosphere?",
+      "answer": "A high oxygen (O₂) content",
+      "wrong": [
+        "A very low oxygen content",
+        "A very high methane content",
+        "A high sulphur dioxide content"
+      ],
+      "e": "Slide 11: high atmospheric O₂, thanks to the huge forests."
+    },
+    {
+      "id": "t9-arthro",
+      "q": "The Carboniferous is called the age of …",
+      "answer": "Arthropods",
+      "wrong": [
+        "Dinosaurs",
+        "Mammals",
+        "Synapsids"
+      ],
+      "e": "Carboniferous = arthropods, Permian = synapsids, Jurassic and Cretaceous = dinosaurs, Tertiary = mammals."
+    },
+    {
+      "id": "t9-synap",
+      "q": "The Permian is called the age of …",
+      "answer": "Synapsids",
+      "wrong": [
+        "Arthropods",
+        "Dinosaurs",
+        "Mammals"
+      ],
+      "e": "Slide 12: age of synapsids."
+    },
+    {
+      "id": "t9-permclim",
+      "q": "What was the Permian climate like on Pangea?",
+      "answer": "Increasingly arid, with an enormous continental interior",
+      "wrong": [
+        "Increasingly wet, with tropical coal swamps everywhere",
+        "Glacial, with ice sheets over most of the interior",
+        "Mild, with extensive shallow seas over the interior"
+      ],
+      "e": "Slide 12: Pangea at its peak, enormous continental interior, increasing aridity."
+    },
+    {
+      "id": "t9-firstmam",
+      "q": "In which period did the first mammals and the first dinosaurs appear?",
+      "answer": "Triassic",
+      "wrong": [
+        "Jurassic",
+        "Permian",
+        "Cretaceous"
+      ],
+      "e": "Slide 13: Triassic, first mammals and first dinosaurs.",
+      "fol": true
+    },
+    {
+      "id": "t9-trclim",
+      "q": "What was the Triassic climate like?",
+      "answer": "Hot and dry",
+      "wrong": [
+        "Cold and dry",
+        "Warm and wet",
+        "Cold and wet"
+      ],
+      "e": "Slide 13: hot and dry, with Pangea's enormous continental interior."
+    },
+    {
+      "id": "t9-jur",
+      "q": "What happened to Pangea in the Jurassic?",
+      "answer": "It began to break up",
+      "wrong": [
+        "It first formed",
+        "It reached its largest size",
+        "It collided with India"
+      ],
+      "e": "Slide 14: Pangea is beginning to break up. It formed in the Carboniferous and peaked in the Permian–Triassic.",
+      "fol": true
+    },
+    {
+      "id": "t9-greenhouse",
+      "q": "How do the slides describe the Jurassic and Cretaceous climate?",
+      "answer": "A warm greenhouse world with extensive shallow seas",
+      "wrong": [
+        "A cold icehouse world with large ice sheets",
+        "A hot, dry world with a huge desert interior",
+        "A cooling world turning from greenhouse to icehouse"
+      ],
+      "e": "Slides 14–15: warm greenhouse world, extensive shallow seas."
+    },
+    {
+      "id": "t9-dinoage",
+      "q": "Which periods do the slides call the age of the dinosaurs?",
+      "answer": "Jurassic and Cretaceous",
+      "wrong": [
+        "Triassic and Jurassic",
+        "Permian and Triassic",
+        "Cretaceous and Tertiary"
+      ],
+      "e": "The first dinosaurs appear in the Triassic, but the age of the dinosaurs is the Jurassic and Cretaceous (slides 14–15)."
+    },
+    {
+      "id": "t9-flower",
+      "q": "In which period did the first flowering plants appear?",
+      "answer": "Cretaceous",
+      "wrong": [
+        "Jurassic",
+        "Triassic",
+        "Carboniferous"
+      ],
+      "e": "Slide 15: first flowering plants in the Cretaceous.",
+      "fol": true
+    },
+    {
+      "id": "t9-alpine",
+      "q": "Which orogeny is listed for the Tertiary?",
+      "answer": "Alpine orogeny",
+      "wrong": [
+        "Variscan orogeny",
+        "Caledonian orogeny",
+        "Appalachian orogeny"
+      ],
+      "e": "Slide 16: Alpine orogeny. Variscan-Appalachian is Carboniferous.",
+      "fol": true
+    },
+    {
+      "id": "t9-india",
+      "q": "How did the Himalayas form?",
+      "answer": "India moved north and collided with Asia",
+      "wrong": [
+        "Africa rifted away from Asia",
+        "Asia split apart above a mantle plume",
+        "The Pacific plate slid beneath Asia"
+      ],
+      "e": "Slide 16: India races north to collide with Asia and form the Himalayas.",
+      "fol": true
+    },
+    {
+      "id": "t9-icehouse",
+      "q": "Which climate trend happened during the Tertiary?",
+      "answer": "From greenhouse to icehouse",
+      "wrong": [
+        "From icehouse to greenhouse",
+        "A steady greenhouse world",
+        "A steady icehouse world"
+      ],
+      "e": "Slide 16: from greenhouse to icehouse. The cooling continues into the Quaternary ice ages."
+    },
+    {
+      "id": "t9-mammage",
+      "q": "The Tertiary and the Pleistocene are called the age of …",
+      "answer": "Mammals",
+      "wrong": [
+        "Dinosaurs",
+        "Synapsids",
+        "Arthropods"
+      ],
+      "e": "Slides 16–17: age of the mammals. The Holocene is the age of humans."
+    },
+    {
+      "id": "t9-pleist",
+      "q": "When does the Pleistocene begin (slide 17)?",
+      "answer": "About 2 Ma",
+      "wrong": [
+        "About 10 ka",
+        "About 65 Ma",
+        "About 23 Ma"
+      ],
+      "e": "~2 Ma (the slide 7 chart says 1.8 Ma). 10 ka is the Holocene."
+    },
+    {
+      "id": "t9-holo",
+      "q": "When does the Holocene begin?",
+      "answer": "About 10 ka",
+      "wrong": [
+        "About 2 Ma",
+        "About 100 ka",
+        "About 1 ka"
+      ],
+      "e": "Slide 20: ~10 ka, i.e. 10,000 years ago.",
+      "fol": true
+    },
+    {
+      "id": "t9-glacint",
+      "q": "What characterizes the Pleistocene climate?",
+      "answer": "Glacial and interglacial periods alternate",
+      "wrong": [
+        "One long, steady greenhouse period",
+        "One single glaciation lasting 2 million years",
+        "Steady warming since the dinosaurs died out"
+      ],
+      "e": "Slide 17: alternation of glacial and interglacial periods."
+    },
+    {
+      "id": "t9-sealevel",
+      "q": "During Pleistocene glacials, the sea level was up to … lower than today.",
+      "answer": "130 m",
+      "wrong": [
+        "13 m",
+        "1,300 m",
+        "30 m"
+      ],
+      "e": "Slide 18: up to 130 m lower, because the water was stored in ice.",
+      "fol": true
+    },
+    {
+      "id": "t9-bridge",
+      "q": "Why did land bridges appear in the Pleistocene?",
+      "answer": "Water stored in ice sheets lowered the sea level",
+      "wrong": [
+        "Volcanic islands rose and joined the continents",
+        "Plate collisions pushed the sea floor upwards",
+        "Rivers filled the straits with sediment"
+      ],
+      "e": "Slides 17–18: water stored in the ice sheets, sea level up to 130 m lower, so shallow sea floor became dry land.",
+      "fol": true
+    },
+    {
+      "id": "t9-bering",
+      "q": "Which two regions did the land bridge on slide 18 connect?",
+      "answer": "Siberia and Alaska",
+      "wrong": [
+        "Greenland and Canada",
+        "Spain and Morocco",
+        "Australia and Antarctica"
+      ],
+      "e": "The Bering land bridge between Siberia (Russia) and Alaska (USA)."
+    },
+    {
+      "id": "t9-pangeapeak",
+      "q": "In which two periods was Pangea at its peak?",
+      "answer": "Permian and Triassic",
+      "wrong": [
+        "Carboniferous and Permian",
+        "Jurassic and Cretaceous",
+        "Cambrian and Ordovician"
+      ],
+      "e": "Slides 12–13: Pangea at its peak in the Permian and Triassic. It formed in the Carboniferous and broke up in the Jurassic–Cretaceous.",
+      "fol": true
+    },
+    {
+      "id": "t9-ages",
+      "q": "Which pairing of period and \"age of\" is right?",
+      "answer": "Permian: age of synapsids",
+      "wrong": [
+        "Carboniferous: age of mammals",
+        "Triassic: age of arthropods",
+        "Holocene: age of dinosaurs"
+      ],
+      "e": "Carboniferous = arthropods, Permian = synapsids, Jurassic and Cretaceous = dinosaurs, Tertiary and Pleistocene = mammals, Holocene = humans."
+    },
+    {
+      "id": "t9-isotope",
+      "q": "How are the Quaternary temperature changes measured (slide 22)?",
+      "answer": "With oxygen isotope ratios",
+      "wrong": [
+        "With carbon-14 half-lives",
+        "With uranium-lead ratios",
+        "With tree-ring widths"
+      ],
+      "e": "Slide 22: measured by oxygen isotopic ratios (e.g. in Antarctic ice cores).",
+      "fol": true
+    },
+    {
+      "id": "t9-peaks",
+      "q": "On the slide 22 curve, the temperature peaks are …",
+      "answer": "Interglacials",
+      "wrong": [
+        "Glacials",
+        "Mass extinctions",
+        "Orogenies"
+      ],
+      "e": "Peaks = interglacials (warm), downs = glacials (cold)."
+    },
+    {
+      "id": "t9-milank",
+      "q": "What caused the glacial–interglacial cycle?",
+      "answer": "Milankovitch cycles: changes in Earth's orbit",
+      "wrong": [
+        "Flood basalt eruptions every 100,000 years",
+        "Continental collisions every 100,000 years",
+        "Asteroid impacts every 100,000 years"
+      ],
+      "e": "Slide 23: Milankovitch cycles, changes in Earth's orbit, 20–100 thousand years.",
+      "fol": true
+    },
+    {
+      "id": "t9-milanklen",
+      "q": "How long are Milankovitch cycles?",
+      "answer": "20–100 thousand years",
+      "wrong": [
+        "20–100 years",
+        "20–100 million years",
+        "2–10 thousand years"
+      ],
+      "e": "Slide 23: cycles of 20–100 thousand years. Million-year changes are driven by CO₂ instead."
+    },
+    {
+      "id": "t9-three",
+      "q": "Which three orbital changes are drawn on slide 23?",
+      "answer": "Eccentricity, obliquity (tilt) and precession",
+      "wrong": [
+        "Eccentricity, albedo and continental drift",
+        "Tilt, sunspots and ocean currents",
+        "Precession, monsoons and volcanism"
+      ],
+      "e": "Eccentricity = shape of the orbit, obliquity = tilt of the axis, precession = wobble of the axis."
+    },
+    {
+      "id": "t9-tilt",
+      "q": "On slide 23, Earth's tilt (obliquity) varies between about …",
+      "answer": "22.5° and 24.5°",
+      "wrong": [
+        "10° and 15°",
+        "30° and 45°",
+        "45° and 50°"
+      ],
+      "e": "The figure shows the axis tilt changing between 22.5° and 24.5°."
+    },
+    {
+      "id": "t9-mean15",
+      "q": "What is the mean surface temperature today (slide 24)?",
+      "answer": "15 °C",
+      "wrong": [
+        "5 °C",
+        "25 °C",
+        "35 °C"
+      ],
+      "e": "Slide 24: the mean temperature today is 15 °C."
+    },
+    {
+      "id": "t9-higher",
+      "q": "For most of the Phanerozoic, the temperature was … than today.",
+      "answer": "Higher",
+      "wrong": [
+        "Lower",
+        "About the same",
+        "Far below freezing"
+      ],
+      "e": "Slide 24: for most of the Phanerozoic, the temperature was higher than today."
+    },
+    {
+      "id": "t9-co2",
+      "q": "What controls long-term (millions of years) temperature changes?",
+      "answer": "The atmospheric CO₂ concentration",
+      "wrong": [
+        "The Milankovitch orbital cycles",
+        "The number of sunspots",
+        "The salinity of the oceans"
+      ],
+      "e": "Slides 25–27: atmospheric CO₂. Milankovitch explains the short glacial cycles only.",
+      "fol": true
+    },
+    {
+      "id": "t9-co2up",
+      "q": "Which process increases the atmospheric CO₂?",
+      "answer": "Volcanic eruptions at ridges, arcs and flood basalts",
+      "wrong": [
+        "Chemical weathering of silicate rocks",
+        "Burial of organic matter in swamps",
+        "Uplift of the Himalayas with monsoons"
+      ],
+      "e": "Increase: volcanic eruptions. Decrease: chemical weathering of silicates, organic matter burial.",
+      "fol": true
+    },
+    {
+      "id": "t9-co2down",
+      "q": "Which process removes CO₂ from the atmosphere?",
+      "answer": "Chemical weathering of silicates",
+      "wrong": [
+        "Volcanism at mid-ocean ridges",
+        "Eruption of flood basalts",
+        "Volcanism at island arcs"
+      ],
+      "e": "Chemical weathering of silicates and organic matter burial lower CO₂. All kinds of volcanism raise it.",
+      "fol": true
+    },
+    {
+      "id": "t9-cold300",
+      "q": "Why was it cold around 300 Ma (Carboniferous–Permian)?",
+      "answer": "Pangea assembly, low volcanism, CO₂ buried in coal swamps",
+      "wrong": [
+        "Pangea breakup and very high volcanic activity",
+        "Himalayan uplift and strong monsoons",
+        "Milankovitch cycles moving Earth away from the Sun"
+      ],
+      "e": "Slide 25: Pangea assembly, high orogens, low volcanic activity, CO₂ burial in coal swamps."
+    },
+    {
+      "id": "t9-warmK",
+      "q": "Why was the Cretaceous so warm?",
+      "answer": "Pangea broke up and volcanic activity was high",
+      "wrong": [
+        "Pangea assembled and coal swamps buried CO₂",
+        "The Himalayas rose and weathering was high",
+        "Large ice sheets reflected the sunlight"
+      ],
+      "e": "Slide 26: Pangea breakup, high volcanic activity → more CO₂."
+    },
+    {
+      "id": "t9-cenocool",
+      "q": "Which reason does slide 27 give for the Cenozoic cooling?",
+      "answer": "Himalayan uplift and monsoons boosting weathering",
+      "wrong": [
+        "Pangea breakup and very high volcanic activity",
+        "More flood basalts and faster mid-ocean ridges",
+        "More CO₂ released by new island arcs"
+      ],
+      "e": "Slide 27: Himalayan orogeny + monsoons = high chemical weathering, changes in ocean circulation, ice albedo."
+    },
+    {
+      "id": "t9-albedo",
+      "q": "What is the ice-albedo effect?",
+      "answer": "Ice reflects sunlight, so more ice means more cooling",
+      "wrong": [
+        "Ice absorbs sunlight, so more ice means more warming",
+        "Ice releases CO₂, so more ice means more warming",
+        "Ice blocks volcanoes, so more ice means less CO₂"
+      ],
+      "e": "White ice reflects sunlight: more ice → less heat absorbed → colder → even more ice."
+    },
+    {
+      "id": "t9-bmwhy",
+      "q": "Why do the rocks of the Bohemian Massif record so many different environments?",
+      "answer": "It formed at different latitudes, climates and tectonic settings",
+      "wrong": [
+        "It has stayed at the equator since the Proterozoic",
+        "It is a single Archean craton that stayed in place",
+        "It lay under the same shallow sea since the Cambrian"
+      ],
+      "e": "Slide 28: crustal units developed through multiple geological events at different latitudes, in different climates and geotectonic settings."
+    },
+    {
+      "id": "t9-bmorder",
+      "q": "Which is the right order of events in the Bohemian Massif, oldest first?",
+      "answer": "Proterozoic arc → Paleozoic seas → Variscan orogeny → Cretaceous sea",
+      "wrong": [
+        "Paleozoic seas → Proterozoic arc → Variscan orogeny → Cretaceous sea",
+        "Proterozoic arc → Variscan orogeny → Paleozoic seas → Cretaceous sea",
+        "Proterozoic arc → Paleozoic seas → Cretaceous sea → Variscan orogeny"
+      ],
+      "e": "Slide 29: Proterozoic arc, Paleozoic marine basins, Variscan collisional orogeny, intramountain tropical swamps, Cretaceous shallow sea, Cenozoic volcanoes and swamps.",
+      "fol": true
+    },
+    {
+      "id": "t9-variscanbm",
+      "q": "Which collisional orogeny built the Bohemian Massif's mountains?",
+      "answer": "Variscan",
+      "wrong": [
+        "Alpine",
+        "Himalayan",
+        "Cordilleran"
+      ],
+      "e": "Slide 29: Variscan collisional orogeny, the same Carboniferous collision that formed Pangea.",
+      "fol": true
+    },
+    {
+      "id": "t9-bmswamp",
+      "q": "Which stage of the Bohemian Massif came right after the Variscan orogeny?",
+      "answer": "Intramountain tropical swamps",
+      "wrong": [
+        "Proterozoic arc",
+        "Cretaceous shallow sea",
+        "Paleozoic marine basins"
+      ],
+      "e": "The swamps formed between the new Variscan mountains, near the equator (Late Carboniferous map)."
+    },
+    {
+      "id": "t9-bmcarb",
+      "q": "Where was the Bohemian Massif in the Late Carboniferous (slide 30)?",
+      "answer": "Near the equator, inside Pangea",
+      "wrong": [
+        "Far south, at the edge of Gondwana",
+        "Far north, close to Siberia",
+        "In the middle of the Panthalassic Ocean"
+      ],
+      "e": "The red dot sits near the equator in Pangea: tropical swamps, coal.",
+      "fol": true
+    },
+    {
+      "id": "t9-bmcamb",
+      "q": "Where was the Bohemian Massif in the Late Cambrian (slide 30)?",
+      "answer": "Far south, at the edge of Gondwana",
+      "wrong": [
+        "Near the equator, inside Pangea",
+        "Far north, close to Siberia",
+        "In northern Europe, beside the Atlantic"
+      ],
+      "e": "Late Cambrian 514 Ma: the red dot sits at the southern edge of Gondwana. It then drifted north."
+    },
+    {
+      "id": "t9-bmunits",
+      "q": "Which of these is a unit of the Bohemian Massif on the slide 28 map?",
+      "answer": "Moldanubikum",
+      "wrong": [
+        "Kaapvaal",
+        "Zagros",
+        "Iapetus"
+      ],
+      "e": "Units: Moldanubikum, Bohemikum, Saxothuringikum, Moravosilezikum, plus the platform cover. Kaapvaal is a craton, Zagros an orogen, Iapetus an old ocean."
+    },
+    {
+      "id": "t9-mxdef",
+      "q": "What is a mass extinction?",
+      "answer": "Many species dying out because of sudden catastrophic events",
+      "wrong": [
+        "One species dying out in a single region",
+        "Species crossing to a new continent on a land bridge",
+        "Species slowly replaced over hundreds of millions of years"
+      ],
+      "e": "Slide 32: species die out because of sudden catastrophic events."
+    },
+    {
+      "id": "t9-largest",
+      "q": "Which was the largest mass extinction?",
+      "answer": "End-Permian",
+      "wrong": [
+        "K-T (end-Cretaceous)",
+        "Late Devonian",
+        "End-Ordovician"
+      ],
+      "e": "Slide 32: end-Permian, the largest of them all.",
+      "fol": true
+    },
+    {
+      "id": "t9-dying",
+      "q": "\"The Great Dying\" is the nickname of …",
+      "answer": "The end-Permian extinction",
+      "wrong": [
+        "The K-T extinction",
+        "The sixth mass extinction",
+        "The end-Triassic extinction"
+      ],
+      "e": "Slides 12 and 32: the Permian-Triassic extinction, the Great Dying."
+    },
+    {
+      "id": "t9-pct",
+      "q": "How many animal species died out in the end-Permian extinction?",
+      "answer": "70–90 %",
+      "wrong": [
+        "7 %",
+        "20–30 %",
+        "40–50 %"
+      ],
+      "e": "Slide 32: 70–90 % of animal species. 7 % is the sixth extinction so far.",
+      "fol": true
+    },
+    {
+      "id": "t9-ptcause",
+      "q": "What caused the end-Permian extinction (slide 32)?",
+      "answer": "Flood basalts",
+      "wrong": [
+        "An asteroid impact",
+        "Human hunting",
+        "Milankovitch cycles"
+      ],
+      "e": "Slide 32: flood basalts. The K-T extinction was an asteroid plus flood basalts."
+    },
+    {
+      "id": "t9-kt",
+      "q": "Which group died out at the K-T boundary?",
+      "answer": "Non-avian dinosaurs",
+      "wrong": [
+        "All dinosaurs, birds included",
+        "The first mammals",
+        "The flowering plants"
+      ],
+      "e": "Slide 32: non-avian dinosaurs. Birds are the dinosaurs that survived.",
+      "fol": true
+    },
+    {
+      "id": "t9-ktcause",
+      "q": "What caused the K-T extinction (slide 32)?",
+      "answer": "An asteroid plus flood basalts",
+      "wrong": [
+        "Human hunting and habitat loss",
+        "A Pleistocene glaciation",
+        "The assembly of Pangea"
+      ],
+      "e": "Slide 32: asteroid + flood basalts.",
+      "fol": true
+    },
+    {
+      "id": "t9-ktname",
+      "q": "What does K-T stand for?",
+      "answer": "Cretaceous–Tertiary",
+      "wrong": [
+        "Carboniferous–Triassic",
+        "Cambrian–Tertiary",
+        "Cretaceous–Triassic"
+      ],
+      "e": "K (from German Kreide, chalk) = Cretaceous, T = Tertiary. Today it is often called K-Pg (Cretaceous–Paleogene)."
+    },
+    {
+      "id": "t9-sixth",
+      "q": "In which epoch is the sixth mass extinction happening?",
+      "answer": "Holocene",
+      "wrong": [
+        "Pleistocene",
+        "Pliocene",
+        "Eocene"
+      ],
+      "e": "Slide 32: Holocene."
+    },
+    {
+      "id": "t9-sixpct",
+      "q": "How many species have died out in the sixth mass extinction so far (slide 32)?",
+      "answer": "7 %",
+      "wrong": [
+        "70 %",
+        "0.7 %",
+        "25 %"
+      ],
+      "e": "Slide 32: 7 %. Don't mix it with the 70–90 % of the end-Permian."
+    },
+    {
+      "id": "t9-sixcause",
+      "q": "What causes the sixth mass extinction?",
+      "answer": "Human dominance and destruction",
+      "wrong": [
+        "Flood basalt eruptions",
+        "Milankovitch orbital cycles",
+        "An asteroid impact"
+      ],
+      "e": "Slides 32–35: human dominance and destruction, by prehistoric and modern people.",
+      "fol": true
+    },
+    {
+      "id": "t9-big5",
+      "q": "Which of these is one of the big five mass extinctions (slides 32–33)?",
+      "answer": "Late Devonian",
+      "wrong": [
+        "Late Jurassic",
+        "Middle Eocene",
+        "Early Silurian"
+      ],
+      "e": "The big five: end-Ordovician, Late Devonian, end-Permian, end-Triassic, end-Cretaceous (K-T)."
+    },
+    {
+      "id": "t9-mammals",
+      "q": "What does slide 34 show about large mammals?",
+      "answer": "They declined soon after humans reached each continent",
+      "wrong": [
+        "They declined long before humans reached each continent",
+        "They declined most in Africa, where humans evolved",
+        "They increased after humans reached each continent"
+      ],
+      "e": "Large mammal species dropped after Homo sapiens arrived in Australia, North America and Madagascar; Africa lost the least."
+    },
+    {
+      "id": "t9-legend",
+      "q": "Which of these is a province type in the USGS map legend (slide 37)?",
+      "answer": "Large igneous province",
+      "wrong": [
+        "Transform fault zone",
+        "Mantle plume zone",
+        "Glacial plain"
+      ],
+      "e": "Legend: shield, platform, orogen, basin, large igneous province, extended crust (plus oceanic crust by age)."
+    },
+    {
+      "id": "t9-oceanage",
+      "q": "On the map, where is the oceanic crust youngest (0–20 Ma)?",
+      "answer": "Along the mid-ocean ridges",
+      "wrong": [
+        "Next to the continents",
+        "Under the oldest cratons",
+        "In the deep-sea trenches"
+      ],
+      "e": "New oceanic crust forms at the ridges and gets older away from them (lecture 7)."
+    },
+    {
+      "id": "t9-craton",
+      "q": "Which of these is a craton on slide 38?",
+      "answer": "Kaapvaal",
+      "wrong": [
+        "Zagros",
+        "Mariana",
+        "Atlas"
+      ],
+      "e": "Cratons: Superior, East-European, Amazonian, Kaapvaal. Zagros and Atlas are collisional orogens; Mariana is an arc.",
+      "fol": true
+    },
+    {
+      "id": "t9-superior",
+      "q": "Where is the Superior craton?",
+      "answer": "North America",
+      "wrong": [
+        "South America",
+        "Southern Africa",
+        "Eastern Europe"
+      ],
+      "e": "Superior = North America, Amazonian = South America, Kaapvaal = southern Africa, East-European = eastern Europe."
+    },
+    {
+      "id": "t9-arc",
+      "q": "Which of these is an arc on slide 39?",
+      "answer": "Japan",
+      "wrong": [
+        "Superior",
+        "Atlas",
+        "East Pacific"
+      ],
+      "e": "Arcs: Kamchatka, Japan, Mariana, Philippines, Cordilleran."
+    },
+    {
+      "id": "t9-ridge",
+      "q": "Which of these is a ridge or rift on slide 40?",
+      "answer": "East-African rift",
+      "wrong": [
+        "Zagros",
+        "Kamchatka arc",
+        "Amazonian craton"
+      ],
+      "e": "Slide 40: Mid-Atlantic ridge, East Pacific rise, East-African rift."
+    },
+    {
+      "id": "t9-collis",
+      "q": "Which mountain belt is a collisional orogen (slide 41)?",
+      "answer": "Himalayas",
+      "wrong": [
+        "Cordilleras",
+        "Mariana",
+        "Kaapvaal"
+      ],
+      "e": "Collisional: Alps, Atlas, Zagros, Himalayas. Accretionary: Cordilleras.",
+      "fol": true
+    },
+    {
+      "id": "t9-accr",
+      "q": "Which mountain belt is an accretionary orogen (slide 41)?",
+      "answer": "Cordilleras",
+      "wrong": [
+        "Alps",
+        "Zagros",
+        "Atlas"
+      ],
+      "e": "Slide 41: the Cordilleras are accretionary. Alps, Atlas, Zagros and Himalayas are collisional.",
+      "fol": true
+    },
+    {
+      "id": "t9-alpbelt",
+      "q": "The Alps, Atlas, Zagros and Himalayas are all …",
+      "answer": "Collisional orogens",
+      "wrong": [
+        "Accretionary orogens",
+        "Volcanic island arcs",
+        "Precambrian cratons"
+      ],
+      "e": "Slide 41: collisional orogens, formed as Africa, Arabia and India pushed into Eurasia (the Alpine-Himalayan orogeny)."
+    }
+  ],
+  "vocab": [
+    {
+      "group": "Time scale",
+      "term": "Phanerozoic",
+      "meaning": "The current eon, from ~540 Ma to today. Eras: Paleozoic, Mesozoic, Cenozoic."
+    },
+    {
+      "group": "Time scale",
+      "term": "Paleozoic",
+      "meaning": "Oldest Phanerozoic era (~540–251 Ma): Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian."
+    },
+    {
+      "group": "Time scale",
+      "term": "Mesozoic",
+      "meaning": "Middle Phanerozoic era (251–65.5 Ma): Triassic, Jurassic, Cretaceous. The age of the dinosaurs."
+    },
+    {
+      "group": "Time scale",
+      "term": "Cenozoic",
+      "meaning": "Youngest era (65.5 Ma to today): Tertiary and Quaternary. The age of the mammals."
+    },
+    {
+      "group": "Time scale",
+      "term": "Tertiary",
+      "meaning": "Older period of the Cenozoic (65.5–1.8 Ma on slide 7), split into Paleogene and Neogene."
+    },
+    {
+      "group": "Time scale",
+      "term": "Quaternary",
+      "meaning": "Youngest period (from ~2 Ma): Pleistocene and Holocene. The ice ages."
+    },
+    {
+      "group": "Time scale",
+      "term": "Pleistocene",
+      "meaning": "Quaternary epoch from ~2 Ma to ~10 ka: alternating glacials and interglacials, land bridges."
+    },
+    {
+      "group": "Time scale",
+      "term": "Holocene",
+      "meaning": "The current epoch, from ~10 ka: the latest interglacial, the age of humans."
+    },
+    {
+      "group": "Time scale",
+      "term": "Paleocene",
+      "meaning": "The oldest Cenozoic epoch (from 65.5 Ma on slide 7)."
+    },
+    {
+      "group": "Time scale",
+      "term": "Carboniferous",
+      "meaning": "Paleozoic period (359–299 Ma): Pangea forms, tropical forests make coal, high O₂, age of arthropods."
+    },
+    {
+      "group": "Time scale",
+      "term": "Permian",
+      "meaning": "Last Paleozoic period (299–251 Ma): Pangea at its peak, increasingly arid, age of synapsids, ends with the Great Dying."
+    },
+    {
+      "group": "Continents and life",
+      "term": "Gondwana",
+      "meaning": "The large southern continent of the Paleozoic."
+    },
+    {
+      "group": "Continents and life",
+      "term": "Euramerica",
+      "meaning": "The large northern continent of the Ordovician to Devonian; collided with Gondwana to form Pangea."
+    },
+    {
+      "group": "Continents and life",
+      "term": "Pangea",
+      "meaning": "The supercontinent formed in the Carboniferous, at its peak in the Permian and Triassic, breaking up from the Jurassic."
+    },
+    {
+      "group": "Continents and life",
+      "term": "Panthalassic Ocean",
+      "meaning": "The huge world ocean around Pangea (on the Paleozoic maps)."
+    },
+    {
+      "group": "Continents and life",
+      "term": "Variscan-Appalachian orogeny",
+      "meaning": "The Carboniferous mountain building when Gondwana and Euramerica collided to form Pangea."
+    },
+    {
+      "group": "Continents and life",
+      "term": "Alpine orogeny",
+      "meaning": "The Cenozoic mountain building that formed the Alps and, with India hitting Asia, the Himalayas."
+    },
+    {
+      "group": "Continents and life",
+      "term": "Cambrian explosion",
+      "meaning": "The rapid diversification of (marine) life at the start of the Cambrian."
+    },
+    {
+      "group": "Continents and life",
+      "term": "Synapsids",
+      "meaning": "The animals that dominated the Permian (\"age of synapsids\")."
+    },
+    {
+      "group": "Continents and life",
+      "term": "Arthropods",
+      "meaning": "Animals such as insects and spiders; the Carboniferous is the \"age of arthropods\"."
+    },
+    {
+      "group": "Continents and life",
+      "term": "Land bridge",
+      "meaning": "Dry land joining two areas when the sea level was up to 130 m lower in Pleistocene glacials, e.g. Siberia–Alaska."
+    },
+    {
+      "group": "Climate",
+      "term": "Greenhouse world",
+      "meaning": "A warm Earth with high CO₂, little or no ice and extensive shallow seas (Jurassic, Cretaceous)."
+    },
+    {
+      "group": "Climate",
+      "term": "Icehouse world",
+      "meaning": "A cold Earth with ice sheets; the Cenozoic moved from greenhouse to icehouse."
+    },
+    {
+      "group": "Climate",
+      "term": "Glacial",
+      "meaning": "A cold period with large ice sheets and low sea level (a temperature low on the curve)."
+    },
+    {
+      "group": "Climate",
+      "term": "Interglacial",
+      "meaning": "A warm period between glacials (a temperature peak); the Holocene is one."
+    },
+    {
+      "group": "Climate",
+      "term": "Oxygen isotope ratio",
+      "meaning": "The measurement used to read past temperatures, e.g. from ice cores."
+    },
+    {
+      "group": "Climate",
+      "term": "Milankovitch cycles",
+      "meaning": "Changes in Earth's orbit (eccentricity, tilt, precession), cycles of 20–100 thousand years; drive the glacial–interglacial cycle."
+    },
+    {
+      "group": "Climate",
+      "term": "Eccentricity",
+      "meaning": "How oval Earth's orbit is; one of the Milankovitch cycles."
+    },
+    {
+      "group": "Climate",
+      "term": "Obliquity",
+      "meaning": "The tilt of Earth's axis, changing between about 22.5° and 24.5°; one of the Milankovitch cycles."
+    },
+    {
+      "group": "Climate",
+      "term": "Precession",
+      "meaning": "The slow wobble of Earth's axis (about 26,000 years); one of the Milankovitch cycles."
+    },
+    {
+      "group": "Climate",
+      "term": "Chemical weathering of silicates",
+      "meaning": "Rock weathering that takes CO₂ out of the atmosphere, so it cools the climate."
+    },
+    {
+      "group": "Climate",
+      "term": "Organic matter burial",
+      "meaning": "Burying plant material (e.g. coal swamps), which removes CO₂ and cools the climate."
+    },
+    {
+      "group": "Climate",
+      "term": "Flood basalts",
+      "meaning": "Huge outpourings of basaltic lava; they release CO₂ and are linked to the end-Permian and K-T extinctions."
+    },
+    {
+      "group": "Climate",
+      "term": "Ice albedo",
+      "meaning": "Ice reflects sunlight, so more ice means more cooling and even more ice."
+    },
+    {
+      "group": "Bohemian Massif",
+      "term": "Bohemian Massif",
+      "meaning": "The old crustal block of Czechia, built in many stages: Proterozoic arc, Paleozoic seas, Variscan orogeny, swamps, Cretaceous sea, Cenozoic volcanoes."
+    },
+    {
+      "group": "Bohemian Massif",
+      "term": "Moldanubikum",
+      "meaning": "The large southern unit of the Bohemian Massif (slide 28 map)."
+    },
+    {
+      "group": "Bohemian Massif",
+      "term": "Bohemikum",
+      "meaning": "The central-western unit of the Bohemian Massif, south-west of Prague (slide 28 map)."
+    },
+    {
+      "group": "Bohemian Massif",
+      "term": "Saxothuringikum",
+      "meaning": "The north-western unit of the Bohemian Massif, along the German border (slide 28 map)."
+    },
+    {
+      "group": "Bohemian Massif",
+      "term": "Moravosilezikum",
+      "meaning": "The eastern unit of the Bohemian Massif, near Brno (slide 28 map)."
+    },
+    {
+      "group": "Bohemian Massif",
+      "term": "Platform cover",
+      "meaning": "Platformní pokryv: younger sedimentary rocks lying on top of the older units of the Bohemian Massif."
+    },
+    {
+      "group": "Extinctions",
+      "term": "Mass extinction",
+      "meaning": "Many species dying out because of sudden catastrophic events."
+    },
+    {
+      "group": "Extinctions",
+      "term": "End-Permian extinction",
+      "meaning": "\"The Great Dying\": the largest mass extinction, 70–90 % of animal species, caused by flood basalts."
+    },
+    {
+      "group": "Extinctions",
+      "term": "K-T boundary",
+      "meaning": "The end of the Cretaceous (Cretaceous–Tertiary): non-avian dinosaurs died out; asteroid + flood basalts."
+    },
+    {
+      "group": "Extinctions",
+      "term": "Sixth mass extinction",
+      "meaning": "The Holocene extinction caused by human dominance and destruction; 7 % of species so far."
+    },
+    {
+      "group": "World provinces",
+      "term": "Geologic province",
+      "meaning": "A large region with a shared geological character: shield, platform, orogen, basin, large igneous province, extended crust."
+    },
+    {
+      "group": "World provinces",
+      "term": "Large igneous province",
+      "meaning": "A huge area covered by erupted lava, such as flood basalts."
+    },
+    {
+      "group": "World provinces",
+      "term": "Extended crust",
+      "meaning": "Continental crust that has been stretched and thinned."
+    },
+    {
+      "group": "World provinces",
+      "term": "Volcanic arc",
+      "meaning": "A chain of volcanoes above a subduction zone, e.g. Kamchatka, Japan, Mariana, Philippines, Cordilleran arc."
+    },
+    {
+      "group": "World provinces",
+      "term": "Collisional orogen",
+      "meaning": "A mountain belt formed when two continents collide: Alps, Atlas, Zagros, Himalayas."
+    },
+    {
+      "group": "World provinces",
+      "term": "Accretionary orogen",
+      "meaning": "A mountain belt built at a subduction zone by adding material to a continent's edge: the Cordilleras."
+    },
+    {
+      "group": "World provinces",
+      "term": "Kaapvaal craton",
+      "meaning": "An old, stable continental core in southern Africa."
+    },
+    {
+      "group": "World provinces",
+      "term": "Superior craton",
+      "meaning": "An old, stable continental core in North America."
+    }
+  ],
+  "confusable": [
+    [
+      "Paleozoic",
+      "Mesozoic",
+      "Cenozoic"
+    ],
+    [
+      "Tertiary",
+      "Quaternary"
+    ],
+    [
+      "Pleistocene",
+      "Holocene",
+      "Paleocene"
+    ],
+    [
+      "Gondwana",
+      "Euramerica",
+      "Pangea"
+    ],
+    [
+      "Variscan-Appalachian orogeny",
+      "Alpine orogeny"
+    ],
+    [
+      "Glacial",
+      "Interglacial"
+    ],
+    [
+      "Greenhouse world",
+      "Icehouse world"
+    ],
+    [
+      "Eccentricity",
+      "Obliquity",
+      "Precession"
+    ],
+    [
+      "Chemical weathering of silicates",
+      "Organic matter burial",
+      "Flood basalts"
+    ],
+    [
+      "Moldanubikum",
+      "Bohemikum",
+      "Saxothuringikum",
+      "Moravosilezikum"
+    ],
+    [
+      "End-Permian extinction",
+      "K-T boundary",
+      "Sixth mass extinction"
+    ],
+    [
+      "Collisional orogen",
+      "Accretionary orogen",
+      "Volcanic arc"
+    ],
+    [
+      "Synapsids",
+      "Arthropods"
+    ]
+  ],
+  "facts": [
+    [
+      1,
+      "Slide 4 lists climate change, biodiversity crises, natural resources and {landscape evolution|plate velocity|mineral hardness|ocean salinity} as reasons to study Earth's history."
+    ],
+    [
+      2,
+      "The Phanerozoic eras, oldest first, are Paleozoic, {Mesozoic|Cenozoic|Proterozoic|Archean}, Cenozoic."
+    ],
+    [
+      2,
+      "The first period of the Paleozoic is the {Cambrian|Ordovician|Silurian|Permian}."
+    ],
+    [
+      2,
+      "The last period of the Paleozoic is the {Permian|Carboniferous|Triassic|Devonian}."
+    ],
+    [
+      2,
+      "The period between the Silurian and the Carboniferous is the {Devonian|Ordovician|Permian|Jurassic}."
+    ],
+    [
+      2,
+      "The Mesozoic period between the Triassic and the Cretaceous is the {Jurassic|Permian|Tertiary|Devonian}."
+    ],
+    [
+      2,
+      "The Tertiary is split into the Paleogene and the {Neogene|Holocene|Pleistocene|Jurassic}."
+    ],
+    [
+      2,
+      "The Quaternary epochs are the Pleistocene and the {Holocene|Pliocene|Miocene|Eocene}."
+    ],
+    [
+      2,
+      "On slide 7 the Cenozoic begins at {65.5|251|146|542} Ma."
+    ],
+    [
+      3,
+      "In the Cambrian the large southern continent was {Gondwana|Pangea|Euramerica|Siberia}."
+    ],
+    [
+      3,
+      "The rapid diversification of life at the start of the Paleozoic is the {Cambrian explosion|Great Dying|Variscan orogeny|K-T boundary}."
+    ],
+    [
+      3,
+      "Plants colonized the land in the {Silurian|Cambrian|Devonian|Permian}."
+    ],
+    [
+      3,
+      "Vertebrates colonized the land in the {Devonian|Silurian|Ordovician|Triassic}."
+    ],
+    [
+      3,
+      "From the Ordovician to the Devonian the large northern continent was {Euramerica|Gondwana|Pangea|Laurasia}."
+    ],
+    [
+      4,
+      "In the Carboniferous, Gondwana collided with {Euramerica|India|Siberia|Antarctica} to form Pangea."
+    ],
+    [
+      4,
+      "The Carboniferous collision is the {Variscan-Appalachian|Alpine|Himalayan|Cordilleran} orogeny."
+    ],
+    [
+      4,
+      "Carboniferous tropical forests became {coal|limestone|salt|granite} deposits."
+    ],
+    [
+      4,
+      "The Carboniferous atmosphere had a high content of {oxygen|methane|sulphur dioxide|helium}."
+    ],
+    [
+      4,
+      "The Carboniferous is the age of {arthropods|synapsids|dinosaurs|mammals}."
+    ],
+    [
+      4,
+      "The Permian is the age of {synapsids|arthropods|dinosaurs|humans}."
+    ],
+    [
+      4,
+      "In the Permian, Pangea's interior became increasingly {arid|wet|icy|forested}."
+    ],
+    [
+      5,
+      "The first mammals and the first dinosaurs appeared in the {Triassic|Jurassic|Cretaceous|Permian}."
+    ],
+    [
+      5,
+      "The Triassic climate was hot and {dry|wet|glacial|stormy}."
+    ],
+    [
+      5,
+      "Pangea began to break up in the {Jurassic|Triassic|Permian|Tertiary}."
+    ],
+    [
+      5,
+      "The first flowering plants appeared in the {Cretaceous|Jurassic|Triassic|Carboniferous}."
+    ],
+    [
+      5,
+      "The Jurassic and Cretaceous were a warm {greenhouse|icehouse|glacial|desert} world with extensive shallow seas."
+    ],
+    [
+      6,
+      "In the Tertiary, {India|Africa|Australia|Arabia} raced north to collide with Asia and form the Himalayas."
+    ],
+    [
+      6,
+      "The Tertiary orogeny listed on slide 16 is the {Alpine|Variscan|Caledonian|Appalachian} orogeny."
+    ],
+    [
+      6,
+      "In the Tertiary the climate changed from greenhouse to {icehouse|desert|hothouse|monsoon}."
+    ],
+    [
+      7,
+      "The Pleistocene begins about {2 Ma|10 ka|65 Ma|23 Ma}."
+    ],
+    [
+      7,
+      "The Holocene begins about {10 ka|2 Ma|100 ka|1 Ma}."
+    ],
+    [
+      7,
+      "In Pleistocene glacials the sea level was up to {130|13|1,300|30} m lower than today."
+    ],
+    [
+      7,
+      "The slide 18 land bridge joined Siberia and {Alaska|Greenland|Japan|Canada's east coast}."
+    ],
+    [
+      7,
+      "The Holocene is called the age of {humans|mammals|dinosaurs|synapsids}."
+    ],
+    [
+      8,
+      "Pangea was at its peak in the Permian and the {Triassic|Jurassic|Carboniferous|Cretaceous}."
+    ],
+    [
+      9,
+      "Quaternary temperatures are measured by {oxygen|carbon|uranium|nitrogen} isotopic ratios."
+    ],
+    [
+      9,
+      "Temperature peaks on the Quaternary curve are {interglacials|glacials|extinctions|orogenies}."
+    ],
+    [
+      9,
+      "The glacial–interglacial cycle is caused by {Milankovitch cycles|flood basalts|plate collisions|asteroid impacts}."
+    ],
+    [
+      9,
+      "Milankovitch cycles last {20–100 thousand|20–100 million|2–10|200–1000} years."
+    ],
+    [
+      9,
+      "The Milankovitch cycle that describes the tilt of the axis is {obliquity|eccentricity|precession|albedo}."
+    ],
+    [
+      10,
+      "The mean surface temperature today is about {15|5|25|35} °C."
+    ],
+    [
+      10,
+      "For most of the Phanerozoic the temperature was {higher|lower|the same|far lower} than today."
+    ],
+    [
+      10,
+      "Long-term temperature follows the atmospheric {CO₂|oxygen|nitrogen|argon} concentration."
+    ],
+    [
+      10,
+      "CO₂ is added to the atmosphere by {volcanic eruptions|silicate weathering|organic burial|ice albedo}."
+    ],
+    [
+      10,
+      "CO₂ is removed by chemical weathering of {silicates|ice sheets|sea water|lava flows}."
+    ],
+    [
+      10,
+      "Around 300 Ma it was cold because of Pangea assembly and CO₂ burial in {coal swamps|shallow seas|ice sheets|volcanoes}."
+    ],
+    [
+      10,
+      "The hot Cretaceous came from Pangea breakup and high {volcanic activity|chemical weathering|ice albedo|coal burial}."
+    ],
+    [
+      10,
+      "Cenozoic cooling: the Himalayan orogeny and {monsoons|flood basalts|Pangea assembly|ridges} increased chemical weathering."
+    ],
+    [
+      11,
+      "The oldest stage of the Bohemian Massif on slide 29 is a {Proterozoic arc|Cretaceous sea|Variscan orogen|Cenozoic volcano}."
+    ],
+    [
+      11,
+      "The Bohemian Massif's mountains formed in the {Variscan|Alpine|Himalayan|Caledonian} collisional orogeny."
+    ],
+    [
+      11,
+      "In the Late Carboniferous the Bohemian Massif lay near the {equator|South Pole|North Pole|Tropic of Capricorn}."
+    ],
+    [
+      11,
+      "In the Late Cambrian the Bohemian Massif lay at the edge of {Gondwana|Siberia|Laurentia|Baltica}."
+    ],
+    [
+      11,
+      "In the Cretaceous the Bohemian Massif was covered by a shallow {sea|ice sheet|desert|lava field}."
+    ],
+    [
+      11,
+      "The large southern unit of the Bohemian Massif is the {Moldanubikum|Saxothuringikum|Moravosilezikum|Bohemikum}."
+    ],
+    [
+      12,
+      "The largest mass extinction was the {end-Permian|K-T|end-Ordovician|Late Devonian} extinction."
+    ],
+    [
+      12,
+      "In the end-Permian extinction {70–90 %|7 %|20–30 %|40–50 %} of animal species died out."
+    ],
+    [
+      12,
+      "The end-Permian extinction was caused by {flood basalts|an asteroid|humans|glaciation}."
+    ],
+    [
+      12,
+      "At the K-T boundary the {non-avian dinosaurs|first mammals|flowering plants|arthropods} died out."
+    ],
+    [
+      12,
+      "The K-T extinction was caused by an asteroid plus {flood basalts|humans|glaciers|monsoons}."
+    ],
+    [
+      12,
+      "So far {7 %|70 %|0.7 %|25 %} of species have died out in the sixth mass extinction."
+    ],
+    [
+      12,
+      "Large mammals declined least in {Africa|Australia|North America|Madagascar} after humans arrived."
+    ],
+    [
+      13,
+      "Kaapvaal is a {craton|volcanic arc|rift|collisional orogen}."
+    ],
+    [
+      13,
+      "The Mariana arc is a {volcanic arc|craton|ridge|collisional orogen}."
+    ],
+    [
+      13,
+      "The East-African rift is a {divergent|collisional|accretionary|cratonic} feature."
+    ],
+    [
+      13,
+      "The Himalayas are a {collisional|accretionary|cratonic|rift} orogen."
+    ],
+    [
+      13,
+      "The Cordilleras are an {accretionary|collisional|cratonic|rift} orogen."
+    ],
+    [
+      13,
+      "On the map the youngest oceanic crust lies along the {mid-ocean ridges|continents|trenches|cratons}."
+    ]
+  ],
+  "cards": {
+    "tab": "Period cards",
+    "h1": "The Phanerozoic, period by period",
+    "who": "Which period am I?",
+    "lede": "Tap a card to flip it. Before you flip, say the continents, the climate and the life.",
+    "labels": {
+      "c": "Continents",
+      "k": "Climate",
+      "l": "Life",
+      "e": "Big event"
+    },
+    "keys": [
+      "c",
+      "k",
+      "l",
+      "e"
+    ],
+    "items": [
+      {
+        "n": "Cambrian",
+        "grp": "Paleozoic",
+        "c": "Gondwana in the south, smaller northern continents",
+        "k": "(not on the slide)",
+        "l": "Marine-dominated",
+        "e": "Cambrian explosion, begins ~540 Ma"
+      },
+      {
+        "n": "Ordovician–Devonian",
+        "grp": "Paleozoic",
+        "c": "Gondwana (south) and Euramerica (north)",
+        "k": "(not on the slide)",
+        "l": "Plants reach land (Silurian), vertebrates (Devonian)",
+        "e": "Life starts colonizing the land"
+      },
+      {
+        "n": "Carboniferous",
+        "grp": "Paleozoic",
+        "c": "Gondwana + Euramerica collide: Pangea forms",
+        "k": "Tropical forests, high O₂",
+        "l": "Age of arthropods",
+        "e": "Variscan-Appalachian orogeny, coal deposits"
+      },
+      {
+        "n": "Permian",
+        "grp": "Paleozoic",
+        "c": "Pangea at its peak, enormous interior",
+        "k": "Increasing aridity",
+        "l": "Age of synapsids",
+        "e": "The Great Dying (70–90 % of animal species)"
+      },
+      {
+        "n": "Triassic",
+        "grp": "Mesozoic",
+        "c": "Pangea at its peak",
+        "k": "Hot and dry",
+        "l": "First mammals, first dinosaurs",
+        "e": "Starts right after the Great Dying"
+      },
+      {
+        "n": "Jurassic",
+        "grp": "Mesozoic",
+        "c": "Pangea begins to break up",
+        "k": "Warm greenhouse, shallow seas",
+        "l": "Age of the dinosaurs",
+        "e": "Breakup of Pangea starts"
+      },
+      {
+        "n": "Cretaceous",
+        "grp": "Mesozoic",
+        "c": "Pangea broke up, continents dispersing",
+        "k": "Warm greenhouse, shallow seas",
+        "l": "Dinosaurs, first flowering plants",
+        "e": "K-T mass extinction at the end"
+      },
+      {
+        "n": "Tertiary",
+        "grp": "Cenozoic",
+        "c": "Continents keep dispersing; India hits Asia",
+        "k": "From greenhouse to icehouse",
+        "l": "Age of the mammals",
+        "e": "Alpine orogeny, Himalayas"
+      },
+      {
+        "n": "Pleistocene",
+        "grp": "Cenozoic",
+        "c": "Present-day continents",
+        "k": "Glacials and interglacials alternate",
+        "l": "Age of the mammals",
+        "e": "Sea level up to 130 m lower: land bridges"
+      },
+      {
+        "n": "Holocene",
+        "grp": "Cenozoic",
+        "c": "Present-day continents",
+        "k": "The latest interglacial",
+        "l": "Age of humans",
+        "e": "Begins ~10 ka; sixth mass extinction"
+      }
+    ]
+  },
+  "names": {
+    "tab": "Key facts",
+    "h1": "Historical geology II at a glance",
+    "small": "Periods, climate, extinctions, provinces",
+    "intro": "Which facts do you need? **Must know** rows matter most for the weekly test and the exam.",
+    "tables": [
+      {
+        "title": "Periods: the one thing to know",
+        "head": [
+          "Period",
+          "Key fact",
+          "Need it?"
+        ],
+        "rows": [
+          [
+            "Cambrian",
+            "Cambrian explosion, Gondwana in the south",
+            "must"
+          ],
+          [
+            "Silurian",
+            "Plants on land",
+            "must"
+          ],
+          [
+            "Devonian",
+            "Vertebrates on land",
+            "must"
+          ],
+          [
+            "Carboniferous",
+            "Pangea forms, coal, high O₂, Variscan orogeny",
+            "must"
+          ],
+          [
+            "Permian",
+            "Pangea at peak, arid, Great Dying",
+            "must"
+          ],
+          [
+            "Triassic",
+            "Hot and dry, first mammals and dinosaurs",
+            "must"
+          ],
+          [
+            "Jurassic",
+            "Pangea begins to break up, dinosaurs",
+            "must"
+          ],
+          [
+            "Cretaceous",
+            "Greenhouse, first flowering plants, K-T",
+            "must"
+          ],
+          [
+            "Tertiary",
+            "Alpine orogeny, Himalayas, greenhouse → icehouse",
+            "must"
+          ],
+          [
+            "Pleistocene",
+            "Glacials/interglacials, sea level −130 m",
+            "must"
+          ],
+          [
+            "Holocene",
+            "From ~10 ka, age of humans",
+            "must"
+          ]
+        ]
+      },
+      {
+        "title": "Climate drivers",
+        "head": [
+          "Driver",
+          "Time scale",
+          "Effect",
+          "Need it?"
+        ],
+        "rows": [
+          [
+            "Milankovitch cycles (orbit)",
+            "20–100 thousand years",
+            "Glacial–interglacial cycle",
+            "must"
+          ],
+          [
+            "Volcanic eruptions (ridges, arcs, flood basalts)",
+            "Millions of years",
+            "More CO₂ → warmer",
+            "must"
+          ],
+          [
+            "Chemical weathering of silicates",
+            "Millions of years",
+            "Less CO₂ → cooler",
+            "must"
+          ],
+          [
+            "Organic matter burial (coal swamps)",
+            "Millions of years",
+            "Less CO₂ → cooler",
+            "must"
+          ],
+          [
+            "Ice albedo",
+            "Feedback",
+            "More ice → cooler",
+            "nice"
+          ],
+          [
+            "Oxygen isotope ratios",
+            "Method",
+            "How past temperature is measured",
+            "nice"
+          ]
+        ]
+      },
+      {
+        "title": "Mass extinctions",
+        "head": [
+          "Extinction",
+          "Facts",
+          "Need it?"
+        ],
+        "rows": [
+          [
+            "End-Permian",
+            "Largest, Great Dying, 70–90 % animal species, flood basalts",
+            "must"
+          ],
+          [
+            "K-T (Cretaceous–Tertiary)",
+            "Non-avian dinosaurs, asteroid + flood basalts",
+            "must"
+          ],
+          [
+            "Sixth (Holocene)",
+            "7 % of species, human dominance and destruction",
+            "must"
+          ],
+          [
+            "End-Ordovician, Late Devonian, End-Triassic",
+            "The other three of the big five",
+            "nice"
+          ]
+        ]
+      },
+      {
+        "title": "Bohemian Massif history",
+        "head": [
+          "Stage",
+          "Need it?"
+        ],
+        "rows": [
+          [
+            "1 Proterozoic arc",
+            "must"
+          ],
+          [
+            "2 Paleozoic marine basins",
+            "must"
+          ],
+          [
+            "3 Variscan collisional orogeny",
+            "must"
+          ],
+          [
+            "4 Intramountain tropical swamps",
+            "must"
+          ],
+          [
+            "5 Cretaceous shallow sea",
+            "must"
+          ],
+          [
+            "6 Cenozoic volcanoes and swamps",
+            "must"
+          ]
+        ]
+      },
+      {
+        "title": "World geologic provinces",
+        "head": [
+          "Type",
+          "Examples",
+          "Need it?"
+        ],
+        "rows": [
+          [
+            "Cratons",
+            "Superior, East-European, Amazonian, Kaapvaal",
+            "must"
+          ],
+          [
+            "Arcs",
+            "Kamchatka, Japan, Mariana, Philippines, Cordilleran",
+            "must"
+          ],
+          [
+            "Ridges and rifts",
+            "Mid-Atlantic ridge, East Pacific rise, East-African rift",
+            "must"
+          ],
+          [
+            "Collisional orogens",
+            "Alps, Atlas, Zagros, Himalayas",
+            "must"
+          ],
+          [
+            "Accretionary orogens",
+            "Cordilleras",
+            "must"
+          ]
+        ]
+      }
+    ]
+  },
+  "sheet": [
+    [
+      "Time scale",
+      [
+        "Era",
+        "Periods, oldest first"
+      ],
+      [
+        [
+          "Paleozoic",
+          "Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian"
+        ],
+        [
+          "Mesozoic",
+          "Triassic, Jurassic, Cretaceous"
+        ],
+        [
+          "Cenozoic",
+          "Tertiary (Paleogene, Neogene), Quaternary (Pleistocene, Holocene)"
+        ]
+      ]
+    ],
+    [
+      "Climate",
+      [
+        "Cause",
+        "Effect"
+      ],
+      [
+        [
+          "Milankovitch (orbit), 20–100 kyr",
+          "Glacials and interglacials"
+        ],
+        [
+          "Volcanism",
+          "CO₂ up, warmer"
+        ],
+        [
+          "Silicate weathering, organic burial",
+          "CO₂ down, cooler"
+        ],
+        [
+          "~300 Ma: Pangea assembly, coal swamps",
+          "Cold"
+        ],
+        [
+          "~100 Ma: Pangea breakup, volcanoes",
+          "Hot"
+        ],
+        [
+          "Cenozoic: Himalayas + monsoons, ice albedo",
+          "Cooling"
+        ]
+      ]
+    ],
+    [
+      "Extinctions",
+      [
+        "Which",
+        "Facts"
+      ],
+      [
+        [
+          "End-Permian",
+          "Largest, 70–90 %, flood basalts"
+        ],
+        [
+          "K-T",
+          "Non-avian dinosaurs, asteroid + flood basalts"
+        ],
+        [
+          "Sixth",
+          "Holocene, 7 %, humans"
+        ]
+      ]
+    ],
+    [
+      "Provinces",
+      [
+        "Type",
+        "Examples"
+      ],
+      [
+        [
+          "Cratons",
+          "Superior, East-European, Amazonian, Kaapvaal"
+        ],
+        [
+          "Arcs",
+          "Kamchatka, Japan, Mariana, Philippines, Cordilleran"
+        ],
+        [
+          "Ridges / rifts",
+          "Mid-Atlantic, East Pacific rise, East-African rift"
+        ],
+        [
+          "Collisional orogens",
+          "Alps, Atlas, Zagros, Himalayas"
+        ],
+        [
+          "Accretionary orogens",
+          "Cordilleras"
+        ]
+      ]
+    ]
+  ],
+  "explain": {
+    "Climate change": "How Earth's climate shifted through time; the rocks show it in a much longer perspective than weather records.",
+    "Biodiversity crises": "Times when many species were lost at once: the mass extinctions.",
+    "Natural resources": "Useful materials from the Earth, such as the Carboniferous coal.",
+    "Landscape evolution": "How the land surface (mountains, valleys, coasts) changed through time.",
+    "Phanerozoic evolution": "The history of continents, climate and life over the last ~540 million years.",
+    "Climate changes": "Short (Milankovitch, 20–100 kyr) and long (CO₂, millions of years) changes in Earth's temperature.",
+    "World geological provinces": "The large geological regions of the world: shields, platforms, orogens, basins, arcs, ridges.",
+    "eras": "The divisions of an eon. Phanerozoic eras: Paleozoic, Mesozoic, Cenozoic.",
+    "periods": "The divisions of an era, e.g. Cambrian, Jurassic, Quaternary.",
+    "Quaternary epochs": "Pleistocene (from ~2 Ma), then Holocene (from ~10 ka).",
+    "Cambrian": "First Paleozoic period, from ~540 Ma (542 Ma on slide 7): Gondwana in the south, Cambrian explosion, marine life.",
+    "Ordovician": "Second Paleozoic period (488 Ma on slide 7): Gondwana and Euramerica, marine-dominated life.",
+    "Silurian": "Third Paleozoic period (444 Ma on slide 7): plants colonize the land.",
+    "Devonian": "Fourth Paleozoic period (416 Ma on slide 7): vertebrates colonize the land.",
+    "Triassic": "First Mesozoic period (251 Ma on slide 7): Pangea at its peak, hot and dry, first mammals and dinosaurs.",
+    "Jurassic": "Middle Mesozoic period (200 Ma on slide 7): Pangea begins to break up, greenhouse, age of the dinosaurs.",
+    "Cretaceous": "Last Mesozoic period (146 Ma on slide 7): continents dispersing, greenhouse, first flowering plants, ends with the K-T extinction.",
+    "Eocene": "Second Cenozoic epoch (55.8 Ma on slide 7).",
+    "Oligocene": "Third Cenozoic epoch (33.9 Ma on slide 7).",
+    "Miocene": "Fourth Cenozoic epoch (23.0 Ma on slide 7), first of the Neogene.",
+    "Pliocene": "Fifth Cenozoic epoch (5.3 Ma on slide 7), just before the Pleistocene.",
+    "marine world": "Life lived almost entirely in the sea.",
+    "~540 Ma": "About 540 million years ago: the start of the Cambrian and of the Phanerozoic.",
+    "Smaller northern continents": "In the Cambrian: Laurentia, Baltica and Siberia, north of Gondwana.",
+    "Marine-dominated": "Most life lived in the sea.",
+    "gradually colonizes the land": "Life slowly moves from the sea onto land: plants (Silurian), then vertebrates (Devonian).",
+    "Plants": "Colonized the land in the Silurian.",
+    "Vertebrates": "Animals with a backbone; colonized the land in the Devonian.",
+    "coal": "Rock made from buried plant material; most famous from Carboniferous tropical forests.",
+    "Collision of Gondwana and Euramerica": "The Carboniferous collision that built Pangea (Variscan-Appalachian orogeny).",
+    "Formation of Pangea": "In the Carboniferous, when Gondwana and Euramerica collided.",
+    "Tropical forests → coal deposits": "Carboniferous swamp forests were buried and turned into coal, which also removed CO₂ from the air.",
+    "High atmospheric O₂": "The Carboniferous atmosphere was rich in oxygen.",
+    "Age of arthropods": "The Carboniferous.",
+    "Pangea at its peak": "Permian and Triassic: all continents joined in one.",
+    "Enormous continental interior": "The middle of Pangea, very far from the sea, so very dry.",
+    "Increasing aridity": "Permian: the climate became drier and drier.",
+    "Age of synapsids": "The Permian.",
+    "Permian-Triassic mass extinction": "The end-Permian extinction, \"the Great Dying\": 70–90 % of animal species.",
+    "Permian–Triassic": "The two periods when Pangea was at its peak.",
+    "the Great Dying": "The end-Permian mass extinction, the largest of all.",
+    "70–90 %": "The share of animal species that died out in the end-Permian extinction.",
+    "Pangea breaking up": "From the Jurassic onwards the supercontinent split apart.",
+    "age of the dinosaurs": "The Jurassic and Cretaceous.",
+    "Hot and dry": "The Triassic climate.",
+    "First mammals": "Appeared in the Triassic.",
+    "first dinosaurs": "Appeared in the Triassic.",
+    "Pangea begins to break up": "The Jurassic.",
+    "shallow seas": "Seas over flooded parts of the continents, typical of the Jurassic and Cretaceous greenhouse world.",
+    "continents are dispersing": "Cretaceous and Tertiary: the pieces of Pangea drift apart.",
+    "first flowering plants": "Appeared in the Cretaceous.",
+    "end-Cretaceous mass extinction": "The K-T extinction: non-avian dinosaurs died out.",
+    "Jurassic and Cretaceous": "The age of the dinosaurs.",
+    "Continents continue dispersing": "Tertiary: the continents keep moving towards today's positions.",
+    "India races north": "In the Tertiary India moved fast towards Asia and collided with it, forming the Himalayas.",
+    "Himalayas": "Collisional mountains formed when India hit Asia.",
+    "From greenhouse to icehouse": "The Tertiary cooling, from a warm Earth to one with ice sheets.",
+    "Age of the mammals": "The Tertiary and the Pleistocene.",
+    "Variscan": "The Carboniferous orogeny that built Pangea and the Bohemian Massif's mountains.",
+    "Alpine": "The Cenozoic orogeny of the Alps and Himalayas.",
+    "~2 Ma": "About 2 million years ago: the start of the Quaternary (Pleistocene).",
+    "Present-day continents": "From the Pleistocene the continents sit roughly where they are today.",
+    "Alpine-Himalayan orogeny": "The ongoing collision of Africa, Arabia and India with Eurasia.",
+    "Alternation of glacial and interglacial periods": "Pleistocene: cold ice ages and warm breaks take turns.",
+    "ice sheets": "Huge masses of ice on land; they store water and lower the sea level.",
+    "sea level is much lower": "In glacials, water stored in ice sheets lowers the sea level (up to 130 m).",
+    "130 m lower than today": "The Pleistocene sea level in the glacials.",
+    "Bering land bridge": "Dry land joining Siberia and Alaska in Pleistocene glacials.",
+    "Siberia and Alaska": "Joined by the Bering land bridge.",
+    "Southeast Asia": "Its shallow shelves (Sunda Shelf) became dry land in glacials.",
+    "Britain": "Joined to mainland Europe by dry land until the sea rose (15,000–9,000 years ago).",
+    "~10 ka": "About 10,000 years ago: the start of the Holocene.",
+    "interglacial period": "A warm period between glacials; we live in one.",
+    "Age of humans": "The Holocene.",
+    "Earth's orbit": "Earth's path around the Sun; its slow changes are the Milankovitch cycles.",
+    "Temperature peaks": "Interglacials.",
+    "Temperature downs": "Glacials.",
+    "oxygen isotopic ratios": "The way past temperatures are measured, e.g. in ice cores.",
+    "ice volume": "How much ice is on Earth; it rises when the temperature falls.",
+    "Changes in Earth's orbit": "The Milankovitch cycles: eccentricity, tilt, precession.",
+    "20–100 thousand years": "The length of the Milankovitch cycles.",
+    "22.5° and 24.5°": "The range of Earth's axial tilt (obliquity).",
+    "26,000 years": "About how long one precession wobble takes.",
+    "Milankovitch": "Milankovitch cycles: orbital changes behind the glacial–interglacial cycle.",
+    "CO₂": "Carbon dioxide, the greenhouse gas that controls long-term temperature.",
+    "CO₂ in the atmosphere": "More CO₂ = warmer, less CO₂ = cooler, over millions of years.",
+    "Large changes": "Slide 24: the Phanerozoic temperature changed a lot.",
+    "mean temperature today is 15 °C": "Slide 24.",
+    "higher than today": "For most of the Phanerozoic the temperature was above today's 15 °C.",
+    "Volcanic eruptions": "Release CO₂: mid-ocean ridges, arcs and flood basalts.",
+    "ridges": "Mid-ocean ridges, where new ocean floor forms and volcanoes release CO₂.",
+    "arcs": "Chains of volcanoes above subduction zones.",
+    "~300 Ma": "Carboniferous–Permian: a cold time.",
+    "Pangea assembly": "Continents joining into Pangea: fewer volcanoes, cooler climate.",
+    "low volcanic activity": "Less CO₂ added, so a cooler climate.",
+    "CO₂ burial in coal swamps": "Plants took up CO₂ and were buried as coal, so the air lost CO₂.",
+    "~100 Ma": "The Cretaceous: a hot time.",
+    "Pangea breakup": "Continents splitting: new ridges and many volcanoes, more CO₂, warmer.",
+    "high volcanic activity": "More CO₂ added, so a warmer climate.",
+    "Himalayan orogeny + monsoons": "High mountains and heavy rain speed up chemical weathering, which removes CO₂.",
+    "ocean circulation": "How ocean currents move heat around the planet; its changes helped the Cenozoic cooling.",
+    "Albedo": "How much sunlight a surface reflects. Ice has a high albedo.",
+    "many geological events": "The Bohemian Massif was built in several stages over hundreds of millions of years.",
+    "different latitudes": "The Bohemian Massif moved from the far south (Cambrian) to the equator (Carboniferous) to the north.",
+    "different climate": "Each position gave a different climate, e.g. tropical swamps near the equator.",
+    "different geotectonic setting": "An arc, marine basins, a collision zone, a shallow sea, volcanoes.",
+    "Platformní pokryv": "Czech for platform cover: younger sedimentary rocks on top of the old units.",
+    "Proterozoic arc": "Stage 1 of the Bohemian Massif: a volcanic arc in the Proterozoic.",
+    "Paleozoic marine basins": "Stage 2: seas in which Paleozoic sediments were laid down.",
+    "Variscan collisional orogeny": "Stage 3: the Carboniferous collision that built mountains.",
+    "Intramountain tropical swamps": "Stage 4: swamps between the Variscan mountains, near the equator (coal).",
+    "Cretaceous shallow sea": "Stage 5: a shallow sea covered part of the massif.",
+    "Cenozoic volcanoes and swamps": "Stage 6: Cenozoic volcanism and swamps.",
+    "equator": "Where the Bohemian Massif lay in the Late Carboniferous.",
+    "die out because of sudden catastrophic events": "The slide's definition of a mass extinction.",
+    "End-Ordovician": "The first of the big five mass extinctions.",
+    "Late Devonian": "The second of the big five mass extinctions.",
+    "End-Permian": "The largest mass extinction, the Great Dying.",
+    "End-Triassic": "The fourth of the big five mass extinctions.",
+    "End-Cretaceous": "The K-T extinction, the fifth of the big five.",
+    "K-T": "Cretaceous–Tertiary: the extinction of the non-avian dinosaurs.",
+    "Largest of them all": "The end-Permian extinction.",
+    "Non-avian dinosaurs": "All dinosaurs except birds; they died out at the K-T boundary.",
+    "Non-avian": "Not birds. Birds are the dinosaurs that survived.",
+    "asteroid + flood basalts": "The causes of the K-T extinction on slide 32.",
+    "7 %": "The share of species lost so far in the sixth mass extinction.",
+    "human dominance and destruction": "The cause of the sixth mass extinction.",
+    "K-Pg": "Cretaceous–Paleogene, today's name for the K-T boundary.",
+    "prehistoric people": "Early humans, linked to the loss of large mammals on each continent.",
+    "modern people": "Today's humans; extinctions rise with the human population.",
+    "declined soon after humans arrived": "Slide 34: large mammal species dropped after Homo sapiens reached Australia, North America and Madagascar.",
+    "bison skulls": "Slide 35: a pile of bison skulls from 19th-century hunting.",
+    "extinctions rise together with the human population": "Slide 35 graph, from 1800 to today.",
+    "oceanic crust": "Crust under the oceans, coloured by age on the map.",
+    "0–20 Ma": "The youngest oceanic crust, along the ridges.",
+    "20–65 Ma": "Middle-aged oceanic crust on the map.",
+    "> 65 Ma": "The oldest oceanic crust on the map, far from the ridges.",
+    "Superior": "A craton in North America.",
+    "East-European": "A craton in eastern Europe.",
+    "Amazonian": "A craton in South America.",
+    "Kaapvaal": "A craton in southern Africa.",
+    "Arcs": "Volcano chains above subduction zones: Kamchatka, Japan, Mariana, Philippines, Cordilleran.",
+    "Kamchatka": "A volcanic arc in far-eastern Russia.",
+    "Japan": "A volcanic arc in the western Pacific.",
+    "Mariana": "A volcanic arc in the western Pacific.",
+    "Philippines": "A volcanic arc in Southeast Asia.",
+    "Cordilleran": "The arc along the west coast of the Americas.",
+    "Cordilleran arc": "The volcanic arc along the west coast of the Americas.",
+    "Ridges and rifts": "Divergent boundaries: Mid-Atlantic ridge, East Pacific rise, East-African rift.",
+    "Mid-Atlantic ridge": "The spreading ridge down the middle of the Atlantic.",
+    "East Pacific rise": "The spreading ridge in the eastern Pacific.",
+    "East-African rift": "A continental rift where Africa is splitting apart.",
+    "Alps": "A collisional orogen in Europe.",
+    "Atlas": "A collisional orogen in north-west Africa.",
+    "Zagros": "A collisional orogen in Iran.",
+    "Cordilleras": "The mountain belt along western America, an accretionary orogen.",
+    "subduction zones": "Where one plate sinks beneath another (lecture 7).",
+    "two continents collide": "How collisional orogens form.",
+    "divergent": "Plates moving apart.",
+    "end-Permian": "The largest mass extinction.",
+    "sixth": "The sixth mass extinction, happening now in the Holocene.",
+    "collisional": "Collisional orogen: two continents collide (Alps, Himalayas).",
+    "accretionary": "Accretionary orogen: material added at a subduction zone (Cordilleras).",
+    "time scale": "The geological time scale: eons, eras, periods, epochs.",
+    "world's geologic provinces": "The large geological regions of the world map.",
+    "why the climate changed": "Milankovitch cycles in the short term, CO₂ in the long term."
+  },
+  "activities": [
+    {
+      "step": "The geological time scale",
+      "type": "arrange",
+      "title": "Phanerozoic periods: oldest at the top",
+      "items": [
+        "Cambrian",
+        "Ordovician",
+        "Silurian",
+        "Devonian",
+        "Carboniferous",
+        "Permian",
+        "Triassic",
+        "Jurassic",
+        "Cretaceous",
+        "Tertiary",
+        "Quaternary"
+      ],
+      "done": "Camels Often Sit Down Carefully, Perhaps Their Joints Creak, then Tertiary and Quaternary."
+    },
+    {
+      "step": "The geological time scale",
+      "type": "arrange",
+      "title": "Cenozoic epochs: oldest at the top",
+      "items": [
+        "Paleocene",
+        "Eocene",
+        "Oligocene",
+        "Miocene",
+        "Pliocene",
+        "Pleistocene",
+        "Holocene"
+      ],
+      "done": "Put Eggs On My Plate Please, Honey."
+    },
+    {
+      "step": "The geological time scale",
+      "type": "arrange",
+      "title": "Eons and eras: oldest at the top",
+      "items": [
+        "Hadean",
+        "Archean",
+        "Proterozoic",
+        "Paleozoic",
+        "Mesozoic",
+        "Cenozoic"
+      ]
+    },
+    {
+      "step": "Putting the Phanerozoic",
+      "type": "arrange",
+      "title": "The Pangea story: first at the top",
+      "items": [
+        "Gondwana in the south, smaller continents in the north",
+        "Gondwana in the south, Euramerica in the north",
+        "Gondwana and Euramerica collide: Pangea forms",
+        "Pangea at its peak, huge dry interior",
+        "Pangea begins to break up",
+        "Continents dispersing, India races north",
+        "Present-day continents"
+      ]
+    },
+    {
+      "step": "Putting the Phanerozoic",
+      "type": "sort",
+      "title": "Which era?",
+      "groups": [
+        "Paleozoic",
+        "Mesozoic",
+        "Cenozoic"
+      ],
+      "items": [
+        [
+          "Cambrian explosion",
+          0
+        ],
+        [
+          "Plants colonize the land",
+          0
+        ],
+        [
+          "Vertebrates colonize the land",
+          0
+        ],
+        [
+          "Coal forests and high O₂",
+          0
+        ],
+        [
+          "The Great Dying",
+          0
+        ],
+        [
+          "Age of synapsids",
+          0
+        ],
+        [
+          "First mammals and first dinosaurs",
+          1
+        ],
+        [
+          "Pangea begins to break up",
+          1
+        ],
+        [
+          "First flowering plants",
+          1
+        ],
+        [
+          "Age of the dinosaurs",
+          1
+        ],
+        [
+          "Alpine orogeny",
+          2
+        ],
+        [
+          "India collides with Asia",
+          2
+        ],
+        [
+          "Glacials and interglacials alternate",
+          2
+        ],
+        [
+          "Age of humans",
+          2
+        ]
+      ]
+    },
+    {
+      "step": "Putting the Phanerozoic",
+      "type": "match",
+      "title": "Match the \"age of\"",
+      "pairs": [
+        [
+          "Carboniferous",
+          "Arthropods"
+        ],
+        [
+          "Permian",
+          "Synapsids"
+        ],
+        [
+          "Jurassic and Cretaceous",
+          "Dinosaurs"
+        ],
+        [
+          "Tertiary and Pleistocene",
+          "Mammals"
+        ],
+        [
+          "Holocene",
+          "Humans"
+        ]
+      ]
+    },
+    {
+      "step": "Quaternary",
+      "type": "match",
+      "title": "Match the Quaternary fact",
+      "pairs": [
+        [
+          "Pleistocene begins",
+          "~2 Ma"
+        ],
+        [
+          "Holocene begins",
+          "~10 ka"
+        ],
+        [
+          "Sea level in glacials",
+          "Up to 130 m lower"
+        ],
+        [
+          "Bering land bridge",
+          "Siberia–Alaska"
+        ]
+      ]
+    },
+    {
+      "step": "Short-term climate",
+      "type": "match",
+      "title": "Milankovitch: what changes?",
+      "pairs": [
+        [
+          "Eccentricity",
+          "Shape of the orbit"
+        ],
+        [
+          "Obliquity",
+          "Tilt of the axis (22.5–24.5°)"
+        ],
+        [
+          "Precession",
+          "Wobble of the axis (~26,000 years)"
+        ]
+      ]
+    },
+    {
+      "step": "Long-term climate",
+      "type": "sort",
+      "title": "Warmer, cooler or short-term?",
+      "groups": [
+        "Adds CO₂: warmer",
+        "Removes CO₂ or cools",
+        "Short-term orbital cycle"
+      ],
+      "items": [
+        [
+          "Volcanism at mid-ocean ridges",
+          0
+        ],
+        [
+          "Volcanism at arcs",
+          0
+        ],
+        [
+          "Flood basalts",
+          0
+        ],
+        [
+          "Pangea breakup with high volcanism",
+          0
+        ],
+        [
+          "Chemical weathering of silicates",
+          1
+        ],
+        [
+          "Organic matter burial in coal swamps",
+          1
+        ],
+        [
+          "Himalayan uplift and monsoons",
+          1
+        ],
+        [
+          "Growing ice reflecting sunlight",
+          1
+        ],
+        [
+          "Pangea assembly with low volcanism",
+          1
+        ],
+        [
+          "Change in orbit shape (eccentricity)",
+          2
+        ],
+        [
+          "Change in axis tilt (obliquity)",
+          2
+        ],
+        [
+          "Wobble of the axis (precession)",
+          2
+        ]
+      ]
+    },
+    {
+      "step": "Long-term climate",
+      "type": "explain",
+      "title": "Explain it: climate change",
+      "cards": [
+        {
+          "id": "t9-x-co2",
+          "q": "What controls Earth's temperature over millions of years?",
+          "points": [
+            {
+              "t": "Atmospheric CO₂ concentration",
+              "k": [
+                [
+                  "co"
+                ],
+                [
+                  "carbon",
+                  "dioxide"
+                ]
+              ]
+            },
+            {
+              "t": "Volcanic eruptions add CO₂ (ridges, arcs, flood basalts)",
+              "k": [
+                [
+                  "volcan"
+                ],
+                [
+                  "erupt"
+                ],
+                [
+                  "basalt"
+                ]
+              ]
+            },
+            {
+              "t": "Chemical weathering of silicates removes CO₂",
+              "k": [
+                [
+                  "weathering"
+                ],
+                [
+                  "silicate"
+                ]
+              ]
+            },
+            {
+              "t": "Burial of organic matter removes CO₂",
+              "k": [
+                [
+                  "burial"
+                ],
+                [
+                  "buried"
+                ],
+                [
+                  "organic"
+                ],
+                [
+                  "coal"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t9-x-milank",
+          "q": "Explain the glacial–interglacial cycles.",
+          "points": [
+            {
+              "t": "Cold glacials and warm interglacials alternate",
+              "k": [
+                [
+                  "glacial"
+                ],
+                [
+                  "ice",
+                  "age"
+                ]
+              ]
+            },
+            {
+              "t": "Caused by Milankovitch cycles",
+              "k": [
+                [
+                  "milankovitch"
+                ]
+              ]
+            },
+            {
+              "t": "Changes in Earth's orbit (eccentricity, tilt, precession)",
+              "k": [
+                [
+                  "orbit"
+                ],
+                [
+                  "eccentric"
+                ],
+                [
+                  "tilt"
+                ],
+                [
+                  "obliquity"
+                ],
+                [
+                  "precession"
+                ]
+              ]
+            },
+            {
+              "t": "Cycles of 20–100 thousand years",
+              "k": [
+                [
+                  "100"
+                ],
+                [
+                  "thousand"
+                ],
+                [
+                  "20"
+                ]
+              ]
+            },
+            {
+              "t": "Measured with oxygen isotope ratios",
+              "k": [
+                [
+                  "oxygen"
+                ],
+                [
+                  "isotop"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t9-x-three",
+          "q": "Why was it cold at ~300 Ma, hot at ~100 Ma, and why did the Cenozoic cool?",
+          "points": [
+            {
+              "t": "300 Ma: Pangea assembly, low volcanism, CO₂ buried in coal swamps",
+              "k": [
+                [
+                  "assembl"
+                ],
+                [
+                  "coal"
+                ],
+                [
+                  "low",
+                  "volcan"
+                ],
+                [
+                  "pangea",
+                  "form"
+                ]
+              ]
+            },
+            {
+              "t": "100 Ma: Pangea breakup and high volcanic activity",
+              "k": [
+                [
+                  "breakup"
+                ],
+                [
+                  "break",
+                  "up"
+                ],
+                [
+                  "high",
+                  "volcan"
+                ]
+              ]
+            },
+            {
+              "t": "Cenozoic: Himalayas and monsoons raised chemical weathering",
+              "k": [
+                [
+                  "himalaya"
+                ],
+                [
+                  "monsoon"
+                ],
+                [
+                  "weathering"
+                ]
+              ]
+            },
+            {
+              "t": "Also ocean circulation changes and ice albedo",
+              "k": [
+                [
+                  "albedo"
+                ],
+                [
+                  "ocean",
+                  "circulation"
+                ],
+                [
+                  "ice",
+                  "reflect"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "step": "The Bohemian Massif",
+      "type": "arrange",
+      "title": "Bohemian Massif history: oldest at the top",
+      "items": [
+        "Proterozoic arc",
+        "Paleozoic marine basins",
+        "Variscan collisional orogeny",
+        "Intramountain tropical swamps",
+        "Cretaceous shallow sea",
+        "Cenozoic volcanoes and swamps"
+      ],
+      "done": "From a Proterozoic arc to Cenozoic volcanoes: the plate drifted from the south, across the equator, to the north."
+    },
+    {
+      "step": "The Bohemian Massif",
+      "type": "match",
+      "title": "Where was the Bohemian Massif?",
+      "pairs": [
+        [
+          "Late Cambrian (514 Ma)",
+          "Far south, at Gondwana's edge"
+        ],
+        [
+          "Late Carboniferous (306 Ma)",
+          "Near the equator, inside Pangea"
+        ],
+        [
+          "Late Cretaceous (94 Ma)",
+          "Northern latitudes, shallow sea"
+        ],
+        [
+          "Middle Eocene (50.2 Ma)",
+          "Northern latitudes, volcanoes and swamps"
+        ]
+      ]
+    },
+    {
+      "step": "The Bohemian Massif",
+      "type": "explain",
+      "title": "Explain it: the Bohemian Massif",
+      "cards": [
+        {
+          "id": "t9-x-bm",
+          "q": "Tell the story of the Bohemian Massif, oldest first.",
+          "points": [
+            {
+              "t": "Proterozoic arc",
+              "k": [
+                [
+                  "proterozoic"
+                ],
+                [
+                  "arc"
+                ]
+              ]
+            },
+            {
+              "t": "Paleozoic marine basins",
+              "k": [
+                [
+                  "marine"
+                ],
+                [
+                  "basin"
+                ],
+                [
+                  "paleozoic",
+                  "sea"
+                ]
+              ]
+            },
+            {
+              "t": "Variscan collisional orogeny",
+              "k": [
+                [
+                  "variscan"
+                ]
+              ]
+            },
+            {
+              "t": "Intramountain tropical swamps",
+              "k": [
+                [
+                  "swamp"
+                ],
+                [
+                  "tropical"
+                ]
+              ]
+            },
+            {
+              "t": "Cretaceous shallow sea",
+              "k": [
+                [
+                  "cretaceous"
+                ],
+                [
+                  "shallow"
+                ]
+              ]
+            },
+            {
+              "t": "Cenozoic volcanoes",
+              "k": [
+                [
+                  "volcan"
+                ],
+                [
+                  "cenozoic"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "step": "Mass extinctions",
+      "type": "arrange",
+      "title": "The big five: oldest at the top",
+      "items": [
+        "End-Ordovician",
+        "Late Devonian",
+        "End-Permian",
+        "End-Triassic",
+        "End-Cretaceous (K-T)"
+      ]
+    },
+    {
+      "step": "Mass extinctions",
+      "type": "sort",
+      "title": "Which extinction?",
+      "groups": [
+        "End-Permian",
+        "K-T",
+        "Sixth (Holocene)"
+      ],
+      "items": [
+        [
+          "The largest of them all",
+          0
+        ],
+        [
+          "\"The Great Dying\"",
+          0
+        ],
+        [
+          "70–90 % of animal species",
+          0
+        ],
+        [
+          "Flood basalts alone on the slide",
+          0
+        ],
+        [
+          "Non-avian dinosaurs died out",
+          1
+        ],
+        [
+          "Asteroid plus flood basalts",
+          1
+        ],
+        [
+          "End of the Mesozoic",
+          1
+        ],
+        [
+          "7 % of species so far",
+          2
+        ],
+        [
+          "Human dominance and destruction",
+          2
+        ],
+        [
+          "Large mammals vanish after humans arrive",
+          2
+        ],
+        [
+          "A pile of bison skulls",
+          2
+        ]
+      ]
+    },
+    {
+      "step": "Mass extinctions",
+      "type": "explain",
+      "title": "Explain it: mass extinctions",
+      "cards": [
+        {
+          "id": "t9-x-ext",
+          "q": "Compare the end-Permian, K-T and sixth mass extinctions.",
+          "points": [
+            {
+              "t": "End-Permian: the largest, the Great Dying",
+              "k": [
+                [
+                  "largest"
+                ],
+                [
+                  "great",
+                  "dying"
+                ],
+                [
+                  "biggest"
+                ]
+              ]
+            },
+            {
+              "t": "End-Permian: 70–90 % of animal species, flood basalts",
+              "k": [
+                [
+                  "70"
+                ],
+                [
+                  "90"
+                ],
+                [
+                  "basalt"
+                ]
+              ]
+            },
+            {
+              "t": "K-T: non-avian dinosaurs died out",
+              "k": [
+                [
+                  "dinosaur"
+                ]
+              ]
+            },
+            {
+              "t": "K-T: asteroid plus flood basalts",
+              "k": [
+                [
+                  "asteroid"
+                ],
+                [
+                  "meteor"
+                ],
+                [
+                  "impact"
+                ]
+              ]
+            },
+            {
+              "t": "Sixth: Holocene, 7 % of species, caused by humans",
+              "k": [
+                [
+                  "human"
+                ],
+                [
+                  "people"
+                ],
+                [
+                  "7"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "step": "World geologic provinces",
+      "type": "sort",
+      "title": "Sort the provinces",
+      "groups": [
+        "Craton",
+        "Arc",
+        "Ridge or rift",
+        "Collisional orogen",
+        "Accretionary orogen"
+      ],
+      "items": [
+        [
+          "Superior",
+          0
+        ],
+        [
+          "East-European",
+          0
+        ],
+        [
+          "Amazonian",
+          0
+        ],
+        [
+          "Kaapvaal",
+          0
+        ],
+        [
+          "Kamchatka",
+          1
+        ],
+        [
+          "Japan",
+          1
+        ],
+        [
+          "Mariana",
+          1
+        ],
+        [
+          "Philippines",
+          1
+        ],
+        [
+          "Cordilleran arc",
+          1
+        ],
+        [
+          "Mid-Atlantic ridge",
+          2
+        ],
+        [
+          "East Pacific rise",
+          2
+        ],
+        [
+          "East-African rift",
+          2
+        ],
+        [
+          "Alps",
+          3
+        ],
+        [
+          "Atlas",
+          3
+        ],
+        [
+          "Zagros",
+          3
+        ],
+        [
+          "Himalayas",
+          3
+        ],
+        [
+          "Cordilleras (mountain belt)",
+          4
+        ]
+      ]
+    },
+    {
+      "step": "World geologic provinces",
+      "type": "match",
+      "title": "Which continent is the craton in?",
+      "pairs": [
+        [
+          "Superior",
+          "North America"
+        ],
+        [
+          "Amazonian",
+          "South America"
+        ],
+        [
+          "Kaapvaal",
+          "Southern Africa"
+        ],
+        [
+          "East-European",
+          "Eastern Europe"
+        ]
+      ]
+    }
+  ],
+  "extra": {
+    "text": "### What else is on the maps\n\n:::skip Don't memorise\nExtra detail from the slide maps, for curiosity. It is not a test topic.\n:::\n\n| Map | Names you can spot |\n|---|---|\n| Late Cambrian 514 Ma | **Panthalassic Ocean** (the world ocean), **Iapetus Ocean**, Laurentia, Baltica, Siberia, Gondwana |\n| Early Devonian 390 Ma | Euramerica, **Rheic Ocean** between Euramerica and Gondwana, Caledonide mountains |\n| Late Carboniferous 306 Ma | Pangea, **Paleo-Tethys** sea, Appalachian and Variscan mountains |\n| Late Permian 255 Ma | Pangea, Paleo-Tethys and **Tethys** oceans |\n| Early Jurassic 195 Ma | The **Central Atlantic** starts to open |\n| Late Cretaceous 94 Ma | North and South Atlantic, Tethys Ocean |\n| Middle Eocene 50.2 Ma | India close to Asia, the Atlantic widening |\n\n### More land bridges (slide 19)\n\n- **Southeast Asia**: the **Sunda Shelf** (Malaysia, Sumatra, Java, Borneo) and the **Sahul Shelf** (Australia, New Guinea) were dry land. People and animals migrated along them. **Wallace's line** marks the deep water that stayed sea between the two.\n- **Britain**: six maps from 15,000 to 9,000 years ago show the land between Britain and mainland Europe shrinking as the sea rose.\n\n### Slide 7 numbers versus today's chart\n\n| Boundary | Slide 7 | Today's chart |\n|---|---|---|\n| Start of the Cambrian | 542 Ma | ~539 Ma |\n| Start of the Triassic | 251 Ma | ~252 Ma |\n| Start of the Cenozoic | 65.5 Ma | ~66 Ma |\n| Start of the Quaternary | 1.8 Ma | 2.58 Ma |\n| Start of the Holocene | 10,000 years | 11,700 years |\n",
+    "questions": []
+  }
+}
