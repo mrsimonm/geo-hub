@@ -646,10 +646,10 @@ function stepDrill(art,n){
     var inp=$(".hcin",area);inp.focus({preventScroll:true});
   }
   function hcCheck(){var inp=$(".hcin",area);if(!inp||inp.disabled||!inp.value.trim())return;var v=H.deck[0],r=hcRead(inp.value,v[1]),fb=$(".fb",area);inp.disabled=true;$("[data-hcok]",area).disabled=true;fb.hidden=false;
-    /* only a perfectly spelled answer counts: a typo restarts the round too (after the spelling practice) */
-    var hb=combo(3,r===2);if(r===2){H.deck.shift();fx(fb,"pop");fb.className="fb good";fb.innerHTML="<b>✓ Correct!</b>"+hb;clear(H.m,v,H.deck.length)}
-    else{H.again=true;fx($(".typein",area),"shake");fb.className="fb bad";fb.innerHTML="<b>✗ "+(r===1?"Spelling mistake. It's ":"It's ")+esc(v[1])+".</b> Wrong word: the round starts again from the beginning."}
-    fb.innerHTML+='<div style="margin-top:8px"><button class="btn" data-hcnext>'+(r===2?"Next →":"↺ Start again")+'</button></div>';$("[data-hcnext]",area).focus({preventScroll:true});if(r===1)spellLock(v[1],function(){var b=$("[data-hcnext]",area);if(b)b.focus({preventScroll:true})})}
+    /* a spelling slip counts: practise it in the window, then carry on. Only a wrong word restarts. */
+    var hb=combo(3,!!r);if(r){H.deck.shift();fx(fb,"pop");fb.className="fb good";fb.innerHTML="<b>✓ "+(r===1?"Yes! Spelled: "+esc(v[1]):"Correct!")+"</b>"+hb;clear(H.m,v,H.deck.length)}
+    else{H.again=true;fx($(".typein",area),"shake");fb.className="fb bad";fb.innerHTML="<b>✗ It's "+esc(v[1])+".</b> Wrong word: the round starts again from the beginning."}
+    fb.innerHTML+='<div style="margin-top:8px"><button class="btn" data-hcnext>'+(r?"Next →":"↺ Start again")+'</button></div>';$("[data-hcnext]",area).focus({preventScroll:true});if(r===1)spellLock(v[1],function(){var b=$("[data-hcnext]",area);if(b)b.focus({preventScroll:true})})}
   d.addEventListener("click",function(e){
     var sm=e.target.closest("[data-sm]");if(sm){open(sm.getAttribute("data-sm"));return}
     var mk=e.target.closest("[data-mck]");if(mk){mcPick(+mk.getAttribute("data-mck"));return}
