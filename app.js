@@ -603,6 +603,7 @@ function stepDrill(art,n){
     return extra?' <span class="combo">🔥 '+streak+' in a row · +1 XP</span>':'';
   }
   function mcDraw(){
+    if(C.again)C={deck:spread(WORDS.mc.slice())};
     if(!C.deck.length){doneBox("mc");return}
     var v=C.deck[0];
     var own=terms.some(function(x){return x[1]===v[1]});
@@ -611,15 +612,16 @@ function stepDrill(art,n){
     if(!own)others=shuffle(others);
     else if(others.length<3)others=others.concat(shuffle(earlier.filter(function(x){return x[2]!==v[2]&&!topic.VCON.some(function(g){return g.indexOf(x[1])>=0&&g.indexOf(v[1])>=0})})).slice(0,3-others.length));
     C.opts=shuffle([v].concat(shuffle(others).slice(0,3)));C.answered=false;
-    area.innerHTML='<p style="font-size:.88rem;color:var(--mute)">Read the meaning, tap the word. <b>'+C.deck.length+'</b> left.</p><p class="qtext">'+esc(v[2])+'</p><div class="opts">'+C.opts.map(function(o,k){return '<button class="opt" data-mck="'+k+'">'+esc(o[1])+'</button>'}).join("")+'</div><div class="fb" hidden></div>';
+    area.innerHTML='<p style="font-size:.88rem;color:var(--mute)">Read the meaning, tap the word. <b>'+C.deck.length+'</b> left. One mistake starts over.</p><p class="qtext">'+esc(v[2])+'</p><div class="opts">'+C.opts.map(function(o,k){return '<button class="opt" data-mck="'+k+'">'+esc(o[1])+'</button>'}).join("")+'</div><div class="fb" hidden></div>';
   }
   function mcPick(k){
     if(C.answered)return;C.answered=true;
     var v=C.deck.shift(),ok=C.opts[k][1]===v[1];
     $$(".opt",area).forEach(function(x,i){x.disabled=true;if(C.opts[i][1]===v[1])x.classList.add("ok");else if(i===k)x.classList.add("no")});
-    var bonus=combo(5,ok);if(ok){clear("mc",v,C.deck.length)}else C.deck.splice(Math.min(C.deck.length,2+Math.floor(Math.random()*3)),0,v);
+    var bonus=combo(5,ok);/* one mistake restarts the round: forget the words already ticked off */
+    if(ok){clear("mc",v,C.deck.length)}else{C.again=true;if(!passed("mc")){WORDS.mc.forEach(function(w){delete S.games[w.k]});save()}}
     var fb=$(".fb",area);fx(fb,ok?"pop":"shake");fb.hidden=false;fb.className="fb "+(ok?"good":"bad");
-    fb.innerHTML=(ok?"<b>Yes.</b>"+bonus+" ":"<b>No, it's "+esc(v[1])+".</b> It comes back soon. ")+"<b>"+esc(v[1])+"</b>: "+esc(v[2])+'<div style="margin-top:8px"><button class="btn" data-mcnext>Next →</button></div>';
+    fb.innerHTML=(ok?"<b>Yes.</b>"+bonus+" ":"<b>No, it's "+esc(v[1])+".</b> One mistake: the round starts again. ")+"<b>"+esc(v[1])+"</b>: "+esc(v[2])+'<div style="margin-top:8px"><button class="btn" data-mcnext>'+(ok?"Next →":"↺ Start again")+'</button></div>';
   }
   function fc(){tabs("fc");F={deck:shuffle(terms.slice()),flip:false,known:0,rev:F?F.rev:false};fcDraw()}
   function fcDraw(){
@@ -637,9 +639,10 @@ function stepDrill(art,n){
     var inp=$(".hcin",area);inp.focus({preventScroll:true});
   }
   function hcCheck(){var inp=$(".hcin",area);if(!inp||inp.disabled||!inp.value.trim())return;var v=H.deck[0],r=mTypedOk(inp.value,v[1]),fb=$(".fb",area);inp.disabled=true;$("[data-hcok]",area).disabled=true;fb.hidden=false;
-    var hb=combo(3,!!r);if(r){H.deck.shift();fx(fb,"pop");fb.className="fb good";fb.innerHTML="<b>✓ "+(r===1?"Yes! Spelled: "+esc(v[1]):"Correct!")+"</b>"+hb;clear(H.m,v,H.deck.length)}
-    else{H.again=true;fx($(".typein",area),"shake");fb.className="fb bad";fb.innerHTML="<b>✗ It's "+esc(v[1])+".</b> One mistake: the round starts again from the beginning."}
-    fb.innerHTML+='<div style="margin-top:8px"><button class="btn" data-hcnext>'+(r?"Next →":"↺ Start again")+'</button></div>';$("[data-hcnext]",area).focus({preventScroll:true});if(r===1)spellLock(v[1],function(){var b=$("[data-hcnext]",area);if(b)b.focus({preventScroll:true})})}
+    /* only a perfectly spelled answer counts: a typo restarts the round too (after the spelling practice) */
+    var hb=combo(3,r===2);if(r===2){H.deck.shift();fx(fb,"pop");fb.className="fb good";fb.innerHTML="<b>✓ Correct!</b>"+hb;clear(H.m,v,H.deck.length)}
+    else{H.again=true;fx($(".typein",area),"shake");fb.className="fb bad";fb.innerHTML="<b>✗ "+(r===1?"Spelling mistake. It's ":"It's ")+esc(v[1])+".</b> One mistake: the round starts again from the beginning."}
+    fb.innerHTML+='<div style="margin-top:8px"><button class="btn" data-hcnext>'+(r===2?"Next →":"↺ Start again")+'</button></div>';$("[data-hcnext]",area).focus({preventScroll:true});if(r===1)spellLock(v[1],function(){var b=$("[data-hcnext]",area);if(b)b.focus({preventScroll:true})})}
   d.addEventListener("click",function(e){
     var sm=e.target.closest("[data-sm]");if(sm){open(sm.getAttribute("data-sm"));return}
     var mk=e.target.closest("[data-mck]");if(mk){mcPick(+mk.getAttribute("data-mck"));return}
