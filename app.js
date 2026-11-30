@@ -23,11 +23,24 @@ function keepDrills(mine,theirs){
   Object.keys(mine||{}).forEach(function(k){if(/^drill\|[^|]+\|\d+\|(mc|hc|all)$/.test(k)&&mine[k])out[k]=mine[k]});
   return out;
 }
+/* a cloud copy can be older than this screen: keep every step and bit already reached here,
+   and keep the step that is open on screen, or the lesson buttons stop working */
+function keepLearn(mine,theirs){
+  var out=Object.assign({},theirs||{});
+  Object.keys(mine||{}).forEach(function(id){
+    var a=mine[id],b=out[id];if(!isObj(a))return;if(!isObj(b)){out[id]=a;return}
+    b=out[id]=Object.assign({},b);
+    b.done=Object.assign({},isObj(b.done)?b.done:{});Object.keys(isObj(a.done)?a.done:{}).forEach(function(k){if(a.done[k])b.done[k]=true});
+    b.bites=Object.assign({},isObj(b.bites)?b.bites:{});Object.keys(isObj(a.bites)?a.bites:{}).forEach(function(k){b.bites[k]=Math.max(+b.bites[k]||0,+a.bites[k]||0)});
+    if(CUR&&CUR.id===id&&!el("v-learn").hidden)b.step=a.step;
+  });
+  return out;
+}
 GEO._setState=function(next){
   if(!isObj(next))return;
   /* a cloud copy can be older than this screen: never let it re-lock a quick drill round already cleared here */
   var kept=keepDrills(S.games,next.games);
-  S=Object.assign(fresh(),next);S.games=kept;
+  var learnKept=keepLearn(S.tp,next.tp);S=Object.assign(fresh(),next);S.tp=learnKept;S.games=kept;
   save(true);hud();badge();if(window.CAT)CAT.refresh();
   if(!el("v-home").hidden)renderHome();
   else if(CUR&&!el("v-start").hidden)progress();
@@ -844,7 +857,7 @@ function makeBites(art){
   art.insertBefore(frag,tail||null);
   if(tail)tail.classList.add("steptail");
 }
-function curStepN(){return tp(CUR.id).step}
+function curStepN(){var st=tp(CUR.id),v=el("v-learn");if(v&&!v.hidden&&steps.length){var k=steps.findIndex(function(a){return !a.hidden});if(k>=0&&k!==st.step){st.step=k;save()}}return st.step}
 function drawBites(n,scroll){
   var art=steps[n];if(!art)return;var st=tp(CUR.id),bites=$$(".bite",art),N=bites.length,full=S.full;
   var r=full?N:Math.max(1,Math.min(N,+st.bites[n]||1));
