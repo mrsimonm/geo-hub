@@ -200,7 +200,11 @@ Slide 16: play the **Geological time – events** quiz and the **Geological time
 
 ## Dividing geological time | 3 min
 
-Know the four **eons**, oldest first: **Hadean → Archean → Proterozoic → Phanerozoic**.
+An **eon** is the biggest chunk of geological time. First just meet the four names; each one is explained in the next steps.
+
+Oldest to youngest: Hadean → Archean → Proterozoic → Phanerozoic (the one we live in).
+
+How to read the ages: **Ga** = billion years ago, **Ma** = million years ago. So "2500–540 Ma" means from 2500 million to 540 million years ago.
 
 {{q:t8-holo}}
 
