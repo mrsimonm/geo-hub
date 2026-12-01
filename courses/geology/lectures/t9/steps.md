@@ -14,43 +14,113 @@ Slide 4 asks **"Why bother?"** with historical and regional geology. Four answer
 ### What this lecture covers (slide 5)
 
 1. Last lecture recap: the geological time scale
-2. **Phanerozoic evolution**, period by period (in **Extra material**: not tested)
+2. **Phanerozoic evolution**: the time scale in order (next three steps). The period-by-period story is in **Extra material** (not tested)
 3. **Climate changes**
 4. **Mass extinctions**
 5. **World geological provinces**
 
 {{q:t9-why}}
 
-## The four eons (slide 7) | 5 min
+## Eons and eras (slide 7) | 5 min
+
+:::teach Teacher said (email, 1 Dec)
+From the time-scale chart you need, **each in order**: the **eons**, the **eras**, the **periods**, and the epochs of the **Quaternary only** (Pleistocene, Holocene). Of the dates, only the few listed on the slides (lecture 8, slide 21). Test questions can look like "write the 4 eons in order" or "which period follows the Silurian?".
+:::
 
 :::idea The idea
-Slide 7 recaps the geological time scale from lecture 8. From it you only need the **four eons, in order**. The eras, periods and epochs on the same chart are in **Extra material**.
+The chart is a set of boxes inside boxes: **eon → era → period → epoch**, from the biggest to the smallest. Read it **from the bottom up**: the oldest is at the bottom, like rock layers (superposition, lecture 8). These three steps build it one level at a time.
 :::
 
-| Eon | Time (slide 7) | In one line |
-|---|---|---|
-| **Phanerozoic** | ~540 Ma → today | "Visible life": the eon we live in, the one this lecture is about |
-| **Proterozoic** | 2500 → ~540 Ma | First complex cells and multicellular life, oxygen rises |
-| **Archean** | 4000 → 2500 Ma | First continental crust and first microbes |
-| **Hadean** | 4560 → 4000 Ma | The newborn Earth |
+### The four eons, oldest first
 
-Read the chart **from the bottom up**: the oldest is at the bottom, like rock layers (superposition, lecture 8).
+| Eon | In one line |
+|---|---|
+| **Hadean** | The newborn Earth |
+| **Archean** | First continental crust and first microbes |
+| **Proterozoic** | First complex cells and multicellular life, oxygen rises |
+| **Phanerozoic** | "Visible life": the eon we live in |
 
 :::ana Memory trick
-Oldest first: **H**ot **A**nd **P**rimitive → **P**lanet with life we can see. **H**adean, **A**rchean, **P**roterozoic, **P**hanerozoic.
+**H · A · P · P**: it spells **HAPP**(y). Hadean, Archean, Proterozoic, Phanerozoic.
 :::
+
+### The three eras of the Phanerozoic, oldest first
+
+Only the Phanerozoic is split into eras on the chart.
+
+| Era | The name means (memory aid) |
+|---|---|
+| **Paleozoic** | "old life" |
+| **Mesozoic** | "middle life": the dinosaurs |
+| **Cenozoic** | "new life": the mammals, then us |
 
 :::trap Exam trap
-**Proterozoic** and **Phanerozoic** both start with P and end in -zoic. The **Pro**terozoic comes first (older); the **Phan**erozoic is ours. And **Paleozoic** is not an eon at all: it is an era inside the Phanerozoic.
-:::
-
-:::skip Don't memorise
-The eras, periods and epochs (Paleozoic, Cambrian, Jurassic, Pleistocene…) and their dates are not tested; they are in **Extra material**. Later steps still use a few of these names as **labels** from the slides, such as "end-Permian extinction". Learn the label, not where it sits on the chart.
+**Paleozoic** is an **era**, not an eon. And **Proterozoic** (an eon, older) is not **Phanerozoic** (the eon we live in): **Pro** comes first.
 :::
 
 {{q:t9-eons}}
 {{q:t9-oldeon}}
 {{q:t9-ourceon}}
+{{q:t9-eras}}
+{{q:t9-eraof}}
+
+## The periods (slide 7) | 6 min
+
+:::idea The idea
+Each era is split into **periods**. There are eleven, and the test can ask about **neighbours**: which one comes before or after another.
+:::
+
+| Era | Periods, oldest first |
+|---|---|
+| **Paleozoic** | **Cambrian**, **Ordovician**, **Silurian**, **Devonian**, **Carboniferous**, **Permian** |
+| **Mesozoic** | **Triassic**, **Jurassic**, **Cretaceous** |
+| **Cenozoic** | **Tertiary**, **Quaternary** |
+
+:::ana Memory trick
+**C**amels **O**ften **S**it **D**own **C**arefully, **P**erhaps **T**heir **J**oints **C**reak. The sentence runs straight from the Paleozoic into the Mesozoic. Then just count: **Tertiary** = third, **Quaternary** = fourth.
+:::
+
+:::trap Exam trap
+The neighbours across an era border are easy to miss. After the **Permian** (last of the Paleozoic) comes the **Triassic** (first of the Mesozoic). After the **Cretaceous** comes the **Tertiary**: that border is the **K-T** of the mass extinctions step.
+:::
+
+{{q:t9-paleoper}}
+{{q:t9-mesoper}}
+{{q:t9-firstper}}
+{{q:t9-aftersil}}
+{{q:t9-beforetri}}
+{{q:t9-aftercret}}
+
+## Quaternary epochs and the key dates | 4 min
+
+:::idea The idea
+Only the youngest period, the **Quaternary**, is split into epochs you need: the **Pleistocene** (the ice ages), then the **Holocene** (today).
+:::
+
+| Epoch, oldest first | Begins | What it is |
+|---|---|---|
+| **Pleistocene** | **~2 Ma** | The ice ages: glacials and interglacials |
+| **Holocene** | **~10 ka** | The last interglacial: today |
+
+### The dates to know (lecture 8, slide 21)
+
+| Event | When |
+|---|---|
+| Age of the Earth | **~4.6 Ga** |
+| First life | **> 3.5 Ga** |
+| Beginning of the Phanerozoic | **~540 Ma** |
+| Beginning of the Quaternary | **~2 Ma** |
+| Beginning of the Holocene | **~10 ka** |
+
+**Ga** = billions of years ago, **Ma** = millions, **ka** = thousands.
+
+:::skip Don't memorise
+The other numbers on the slide 7 chart, the parts of the Tertiary (Paleogene, Neogene) and of the Carboniferous (Mississippian, Pennsylvanian), and the other Cenozoic epochs (Paleocene to Pliocene). They are in **Extra material**.
+:::
+
+{{q:t9-quatep}}
+{{q:t9-pleist}}
+{{q:t9-holo}}
 {{q:t9-phanstart}}
 
 ## Short-term climate: glacials and Milankovitch | 8 min
@@ -214,7 +284,7 @@ A **mass extinction** is when many species **die out because of sudden catastrop
 - End-Triassic
 - **End-Cretaceous** (**K-T**)
 
-The names are period labels from the slides. You need the two in bold (next table); the order of all five is in **Extra material**.
+Each one is named after a period, so they come in the period order you learned: Ordovician, Devonian, Permian, Triassic, Cretaceous. The facts you need are about the two in bold (next table).
 
 ### The three on slide 32
 
