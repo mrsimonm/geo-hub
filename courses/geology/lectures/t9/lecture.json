@@ -4,18 +4,18 @@
   "title": "Historical & regional geology II",
   "short": "Historical geology II",
   "sub": "Lecture 9 · 30 Nov · weekly test at the next lecture + final exam",
-  "blurb": "The time scale in order (eons, eras, periods, Quaternary epochs), short and long-term climate change, the Bohemian Massif, mass extinctions and the world's geologic provinces. The period-by-period story is extra.",
+  "blurb": "Short and long-term climate change, the Bohemian Massif, mass extinctions and the world's geologic provinces. The period-by-period story is extra; the time scale is in Memorisation.",
   "h1": "Historical and regional geology II, one step at a time",
-  "lede": "First the **time scale in order**: eons, eras, periods and the two Quaternary epochs. Then **why the climate changed**, how the **Bohemian Massif** was built, the **mass extinctions** and the **world's geologic provinces**. The Phanerozoic story **period by period** (slides 9–20) is in **Extra material**.",
+  "lede": "**Why the climate changed** (short Milankovitch cycles, long CO₂ changes), how the **Bohemian Massif** was built, the **mass extinctions** and the **world's geologic provinces**. The Phanerozoic story **period by period** (slides 9–20) is in **Extra material**. The time scale itself (eons, eras, periods) is learned in the Study Hub's **Memorisation** page.",
   "six": [
-    "Time scale, oldest first: eons **Hadean → Archean → Proterozoic → Phanerozoic**; eras **Paleozoic → Mesozoic → Cenozoic**; periods **Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian, Triassic, Jurassic, Cretaceous, Tertiary, Quaternary**; Quaternary epochs **Pleistocene (~2 Ma) → Holocene (~10 ka)**.",
+    "Why study Earth's history (slide 4): **climate change** in geological perspective, **biodiversity crises** (mass extinctions), **natural resources** (e.g. coal), **landscape evolution**.",
     "**Pangea**: assembled ~300 Ma (Variscan orogeny), broke up from ~200 Ma.",
     "**Short** climate cycles (20–100 kyr, glacial/interglacial) = **Milankovitch** (orbit). **Long** changes = **CO₂**: volcanoes add it, silicate weathering and burial remove it.",
     "**~300 Ma cold** (Pangea assembly, coal swamps), **~100 Ma hot** (Pangea breakup, volcanoes), **cooling since** (Himalayas + monsoons, ice albedo).",
     "Mass extinctions: **end-Permian** (largest, 70–90 %, flood basalts), **K-T** (non-avian dinosaurs, asteroid + flood basalts), **sixth** (now, 7 %, humans).",
     "Provinces: cratons (Superior, Kaapvaal…), arcs (Japan, Mariana…), ridges/rifts (Mid-Atlantic, East-African), **collisional** orogens (Alps, Himalayas) vs **accretionary** (Cordilleras)."
   ],
-  "must": "eons, eras, periods and the Quaternary epochs, in order",
+  "must": "short vs long climate drivers, the mass extinctions and the province types",
   "next": "Monday 7 Dec",
   "mockNote": "Questions come from the lecture 9 slides only (there is no recording of this lecture yet).",
   "foot": "Source: lecture 9 slides \"Historical and regional geology II\" (Mgr. Václav Santolík, PhD, CZU). No class recording was available, so nothing here is marked \"recording\". Dates follow the slides; grey notes give today's chart values where the slides round them, and fix the slides' spelling (Quaternary, Cretaceous, Cenozoic).",
@@ -30,180 +30,6 @@
         "Mapping the ocean floor with sonar"
       ],
       "e": "Slide 4: climate change in geological perspective, biodiversity crises, natural resources, landscape evolution."
-    },
-    {
-      "id": "t9-eons",
-      "q": "What is the order of the four eons, oldest first?",
-      "answer": "Hadean → Archean → Proterozoic → Phanerozoic",
-      "wrong": [
-        "Archean → Hadean → Proterozoic → Phanerozoic",
-        "Hadean → Proterozoic → Archean → Phanerozoic",
-        "Hadean → Archean → Phanerozoic → Proterozoic"
-      ],
-      "e": "H · A · P · P, it spells HAPP(y): Hadean, Archean, Proterozoic, Phanerozoic.",
-      "fol": true
-    },
-    {
-      "id": "t9-oldeon",
-      "q": "Which is the oldest eon?",
-      "answer": "Hadean",
-      "wrong": [
-        "Archean",
-        "Proterozoic",
-        "Paleozoic"
-      ],
-      "e": "The Hadean starts with the Earth itself, ~4.6 Ga. Paleozoic is an era, not an eon."
-    },
-    {
-      "id": "t9-ourceon",
-      "q": "Which eon do we live in?",
-      "answer": "Phanerozoic",
-      "wrong": [
-        "Proterozoic",
-        "Paleozoic",
-        "Archean"
-      ],
-      "e": "The Phanerozoic runs from ~540 Ma to today. Paleozoic is an era, not an eon."
-    },
-    {
-      "id": "t9-eras",
-      "q": "What is the order of the Phanerozoic eras, oldest first?",
-      "answer": "Paleozoic → Mesozoic → Cenozoic",
-      "wrong": [
-        "Mesozoic → Paleozoic → Cenozoic",
-        "Cenozoic → Mesozoic → Paleozoic",
-        "Paleozoic → Cenozoic → Mesozoic"
-      ],
-      "e": "Paleo = old life, meso = middle life, ceno = new life.",
-      "fol": true
-    },
-    {
-      "id": "t9-eraof",
-      "q": "Which era is the Jurassic in?",
-      "answer": "Mesozoic",
-      "wrong": [
-        "Paleozoic",
-        "Cenozoic",
-        "Proterozoic"
-      ],
-      "e": "Mesozoic = Triassic, Jurassic, Cretaceous (Their Joints Creak). Proterozoic is an eon."
-    },
-    {
-      "id": "t9-paleoper",
-      "q": "Which list gives the Paleozoic periods in order, oldest first?",
-      "answer": "Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian",
-      "wrong": [
-        "Cambrian, Silurian, Ordovician, Devonian, Carboniferous, Permian",
-        "Ordovician, Cambrian, Silurian, Devonian, Permian, Carboniferous",
-        "Cambrian, Ordovician, Devonian, Silurian, Carboniferous, Permian"
-      ],
-      "e": "Camels Often Sit Down Carefully, Perhaps…",
-      "fol": true
-    },
-    {
-      "id": "t9-mesoper",
-      "q": "The Mesozoic periods, oldest first, are …",
-      "answer": "Triassic, Jurassic, Cretaceous",
-      "wrong": [
-        "Jurassic, Triassic, Cretaceous",
-        "Cretaceous, Jurassic, Triassic",
-        "Triassic, Cretaceous, Jurassic"
-      ],
-      "e": "…Their Joints Creak: Triassic, Jurassic, Cretaceous.",
-      "fol": true
-    },
-    {
-      "id": "t9-firstper",
-      "q": "Which is the first (oldest) period of the Phanerozoic?",
-      "answer": "Cambrian",
-      "wrong": [
-        "Ordovician",
-        "Silurian",
-        "Triassic"
-      ],
-      "e": "Cambrian, ~540 Ma, the start of the Phanerozoic: the C of Camels."
-    },
-    {
-      "id": "t9-aftersil",
-      "q": "Which period follows the Silurian?",
-      "answer": "Devonian",
-      "wrong": [
-        "Ordovician",
-        "Carboniferous",
-        "Permian"
-      ],
-      "e": "Camels Often Sit Down: Ordovician, Silurian, Devonian. The Ordovician comes before.",
-      "fol": true
-    },
-    {
-      "id": "t9-beforetri",
-      "q": "Which period comes just before the Triassic?",
-      "answer": "Permian",
-      "wrong": [
-        "Jurassic",
-        "Carboniferous",
-        "Cambrian"
-      ],
-      "e": "…Carefully, Perhaps, Their: Carboniferous, Permian, Triassic. The Permian ends the Paleozoic.",
-      "fol": true
-    },
-    {
-      "id": "t9-aftercret",
-      "q": "Which period follows the Cretaceous?",
-      "answer": "Tertiary",
-      "wrong": [
-        "Jurassic",
-        "Quaternary",
-        "Triassic"
-      ],
-      "e": "Cretaceous → Tertiary: the K-T border, the end of the dinosaurs. The Quaternary comes after the Tertiary."
-    },
-    {
-      "id": "t9-quatep",
-      "q": "What are the two epochs of the Quaternary, oldest first?",
-      "answer": "Pleistocene, Holocene",
-      "wrong": [
-        "Holocene, Pleistocene",
-        "Pliocene, Pleistocene",
-        "Miocene, Pliocene"
-      ],
-      "e": "Pleistocene (ice ages, from ~2 Ma), then Holocene (from ~10 ka, today).",
-      "fol": true
-    },
-    {
-      "id": "t9-pleist",
-      "q": "When does the Pleistocene begin?",
-      "answer": "About 2 Ma",
-      "wrong": [
-        "About 10 ka",
-        "About 65 Ma",
-        "About 23 Ma"
-      ],
-      "e": "~2 Ma, the start of the Quaternary (lecture 8, slide 21; slide 17). 10 ka is the Holocene.",
-      "fol": true
-    },
-    {
-      "id": "t9-holo",
-      "q": "When does the Holocene begin?",
-      "answer": "About 10 ka",
-      "wrong": [
-        "About 2 Ma",
-        "About 100 ka",
-        "About 1 ka"
-      ],
-      "e": "~10 ka = 10,000 years ago (lecture 8, slide 21). ~2 Ma is the Pleistocene.",
-      "fol": true
-    },
-    {
-      "id": "t9-phanstart",
-      "q": "When did the Phanerozoic begin?",
-      "answer": "About 540 Ma",
-      "wrong": [
-        "About 2500 Ma",
-        "About 4000 Ma",
-        "About 65 Ma"
-      ],
-      "e": "2500 Ma is the start of the Proterozoic, 4000 Ma the Archean."
     },
     {
       "id": "t9-isotope",
@@ -675,106 +501,6 @@
   ],
   "vocab": [
     {
-      "group": "Time scale",
-      "term": "Hadean",
-      "meaning": "The oldest eon, ~4.6–4 Ga: the newborn Earth."
-    },
-    {
-      "group": "Time scale",
-      "term": "Archean",
-      "meaning": "The second eon, 4–2.5 Ga: first continental crust and first microbes."
-    },
-    {
-      "group": "Time scale",
-      "term": "Proterozoic",
-      "meaning": "The third eon, 2500–~540 Ma: first complex cells and multicellular life, oxygen rises."
-    },
-    {
-      "group": "Time scale",
-      "term": "Phanerozoic",
-      "meaning": "The eon we live in, from ~540 Ma to today (\"visible life\"). The youngest of the four eons."
-    },
-    {
-      "group": "Time scale",
-      "term": "Paleozoic",
-      "meaning": "The first (oldest) era of the Phanerozoic: Cambrian to Permian. \"Old life\"."
-    },
-    {
-      "group": "Time scale",
-      "term": "Mesozoic",
-      "meaning": "The middle era of the Phanerozoic: Triassic, Jurassic, Cretaceous. The dinosaurs."
-    },
-    {
-      "group": "Time scale",
-      "term": "Cenozoic",
-      "meaning": "The youngest era: Tertiary and Quaternary. The mammals, then us."
-    },
-    {
-      "group": "Time scale",
-      "term": "Cambrian",
-      "meaning": "The first period of the Paleozoic (and of the Phanerozoic), from ~540 Ma."
-    },
-    {
-      "group": "Time scale",
-      "term": "Ordovician",
-      "meaning": "The second Paleozoic period, between the Cambrian and the Silurian."
-    },
-    {
-      "group": "Time scale",
-      "term": "Silurian",
-      "meaning": "The third Paleozoic period, between the Ordovician and the Devonian."
-    },
-    {
-      "group": "Time scale",
-      "term": "Devonian",
-      "meaning": "The fourth Paleozoic period, between the Silurian and the Carboniferous."
-    },
-    {
-      "group": "Time scale",
-      "term": "Carboniferous",
-      "meaning": "The fifth Paleozoic period, between the Devonian and the Permian. The coal swamps."
-    },
-    {
-      "group": "Time scale",
-      "term": "Permian",
-      "meaning": "The last Paleozoic period; it ends with the largest mass extinction. The Triassic follows."
-    },
-    {
-      "group": "Time scale",
-      "term": "Triassic",
-      "meaning": "The first Mesozoic period, right after the Permian."
-    },
-    {
-      "group": "Time scale",
-      "term": "Jurassic",
-      "meaning": "The middle Mesozoic period, between the Triassic and the Cretaceous."
-    },
-    {
-      "group": "Time scale",
-      "term": "Cretaceous",
-      "meaning": "The last Mesozoic period; it ends at the K-T boundary. The Tertiary follows."
-    },
-    {
-      "group": "Time scale",
-      "term": "Tertiary",
-      "meaning": "The first Cenozoic period, after the Cretaceous. \"Third\"."
-    },
-    {
-      "group": "Time scale",
-      "term": "Quaternary",
-      "meaning": "The youngest period, from ~2 Ma: the Pleistocene and the Holocene. \"Fourth\"."
-    },
-    {
-      "group": "Time scale",
-      "term": "Pleistocene",
-      "meaning": "The first Quaternary epoch, from ~2 Ma: the ice ages."
-    },
-    {
-      "group": "Time scale",
-      "term": "Holocene",
-      "meaning": "The second Quaternary epoch, from ~10 ka: today."
-    },
-    {
       "group": "Continents and life",
       "term": "Gondwana",
       "meaning": "The large southern continent; it collided with Euramerica to build Pangea (~300 Ma)."
@@ -937,12 +663,6 @@
   ],
   "confusable": [
     [
-      "Hadean",
-      "Archean",
-      "Proterozoic",
-      "Phanerozoic"
-    ],
-    [
       "Glacial",
       "Interglacial"
     ],
@@ -971,30 +691,6 @@
       "Collisional orogen",
       "Accretionary orogen",
       "Volcanic arc"
-    ],
-    [
-      "Paleozoic",
-      "Mesozoic",
-      "Cenozoic",
-      "Proterozoic"
-    ],
-    [
-      "Ordovician",
-      "Silurian",
-      "Devonian"
-    ],
-    [
-      "Carboniferous",
-      "Permian",
-      "Triassic"
-    ],
-    [
-      "Tertiary",
-      "Quaternary"
-    ],
-    [
-      "Pleistocene",
-      "Holocene"
     ]
   ],
   "facts": [
@@ -1004,253 +700,139 @@
     ],
     [
       2,
-      "The eons, oldest first, are Hadean, Archean, {Proterozoic|Phanerozoic|Paleozoic|Cenozoic}, Phanerozoic."
-    ],
-    [
-      2,
-      "The oldest eon is the {Hadean|Archean|Proterozoic|Paleozoic}."
-    ],
-    [
-      2,
-      "We live in the {Phanerozoic|Proterozoic|Archean|Hadean} eon."
-    ],
-    [
-      2,
-      "The Phanerozoic began about {540|2500|4000|65} million years ago."
-    ],
-    [
-      2,
-      "The Phanerozoic eras, oldest first, are Paleozoic, {Mesozoic|Cenozoic|Proterozoic|Archean}, Cenozoic."
-    ],
-    [
-      2,
-      "Paleozoic means {old life|middle life|new life|visible life} (a memory aid, not from the slides)."
-    ],
-    [
-      2,
-      "The Jurassic belongs to the {Mesozoic|Paleozoic|Cenozoic|Proterozoic} era."
-    ],
-    [
-      3,
-      "The first period of the Phanerozoic is the {Cambrian|Ordovician|Silurian|Triassic}."
-    ],
-    [
-      3,
-      "The period after the Silurian is the {Devonian|Ordovician|Carboniferous|Permian}."
-    ],
-    [
-      3,
-      "The period after the Ordovician is the {Silurian|Devonian|Cambrian|Permian}."
-    ],
-    [
-      3,
-      "The last period of the Paleozoic is the {Permian|Carboniferous|Triassic|Devonian}."
-    ],
-    [
-      3,
-      "The Mesozoic periods are Triassic, {Jurassic|Cretaceous|Permian|Tertiary}, Cretaceous."
-    ],
-    [
-      3,
-      "The period after the Cretaceous is the {Tertiary|Quaternary|Jurassic|Triassic}."
-    ],
-    [
-      4,
-      "The Quaternary epochs, oldest first, are {Pleistocene|Holocene|Pliocene|Miocene} and Holocene."
-    ],
-    [
-      4,
-      "The Holocene began about {10 ka|2 Ma|100 ka|65 Ma}."
-    ],
-    [
-      4,
-      "The Quaternary began about {2 Ma|10 ka|65 Ma|540 Ma}."
-    ],
-    [
-      5,
       "Ice-age temperatures are measured by {oxygen|carbon|uranium|nitrogen} isotopic ratios."
     ],
     [
-      5,
+      2,
       "Temperature peaks on the ice-age curve are {interglacials|glacials|extinctions|orogenies}."
     ],
     [
-      5,
+      2,
       "The glacial–interglacial cycle is caused by {Milankovitch cycles|flood basalts|plate collisions|asteroid impacts}."
     ],
     [
-      5,
+      2,
       "Milankovitch cycles last {20–100 thousand|20–100 million|2–10|200–1000} years."
     ],
     [
-      5,
+      2,
       "The Milankovitch cycle that describes the tilt of the axis is {obliquity|eccentricity|precession|albedo}."
     ],
     [
-      6,
+      3,
       "The mean surface temperature today is about {15|5|25|35} °C."
     ],
     [
-      6,
+      3,
       "For most of the Phanerozoic the temperature was {higher|lower|the same|far lower} than today."
     ],
     [
-      6,
+      3,
       "Long-term temperature follows the atmospheric {CO₂|oxygen|nitrogen|argon} concentration."
     ],
     [
-      6,
+      3,
       "CO₂ is added to the atmosphere by {volcanic eruptions|silicate weathering|organic burial|ice albedo}."
     ],
     [
-      6,
+      3,
       "CO₂ is removed by chemical weathering of {silicates|ice sheets|sea water|lava flows}."
     ],
     [
-      6,
+      3,
       "Around 300 Ma it was cold because of Pangea assembly and CO₂ burial in {coal swamps|shallow seas|ice sheets|volcanoes}."
     ],
     [
-      6,
+      3,
       "The heat around 100 Ma came from Pangea breakup and high {volcanic activity|chemical weathering|ice albedo|coal burial}."
     ],
     [
-      6,
+      3,
       "Cooling over the last ~65 Ma: the Himalayan orogeny and {monsoons|flood basalts|Pangea assembly|ridges} increased chemical weathering."
     ],
     [
-      7,
+      4,
       "The oldest stage of the Bohemian Massif on slide 29 is a {Proterozoic arc|Cretaceous sea|Variscan orogen|Cenozoic volcano}."
     ],
     [
-      7,
+      4,
       "The Bohemian Massif's mountains formed in the {Variscan|Alpine|Himalayan|Caledonian} collisional orogeny."
     ],
     [
-      7,
+      4,
       "On the 306 Ma map the Bohemian Massif lies near the {equator|South Pole|North Pole|Tropic of Capricorn}."
     ],
     [
-      7,
+      4,
       "On the 514 Ma map the Bohemian Massif lies at the edge of {Gondwana|Siberia|Laurentia|Baltica}."
     ],
     [
-      7,
+      4,
       "In the Cretaceous the Bohemian Massif was covered by a shallow {sea|ice sheet|desert|lava field}."
     ],
     [
-      7,
+      4,
       "The large southern unit of the Bohemian Massif is the {Moldanubikum|Saxothuringikum|Moravosilezikum|Bohemikum}."
     ],
     [
-      8,
+      5,
       "The largest mass extinction was the {end-Permian|K-T|end-Ordovician|Late Devonian} extinction."
     ],
     [
-      8,
+      5,
       "In the end-Permian extinction {70–90 %|7 %|20–30 %|40–50 %} of animal species died out."
     ],
     [
-      8,
+      5,
       "The end-Permian extinction was caused by {flood basalts|an asteroid|humans|glaciation}."
     ],
     [
-      8,
+      5,
       "At the K-T boundary the {non-avian dinosaurs|first mammals|flowering plants|arthropods} died out."
     ],
     [
-      8,
+      5,
       "The K-T extinction was caused by an asteroid plus {flood basalts|humans|glaciers|monsoons}."
     ],
     [
-      8,
+      5,
       "So far {7 %|70 %|0.7 %|25 %} of species have died out in the sixth mass extinction."
     ],
     [
-      8,
+      5,
       "Large mammals declined least in {Africa|Australia|North America|Madagascar} after humans arrived."
     ],
     [
-      9,
+      6,
       "Kaapvaal is a {craton|volcanic arc|rift|collisional orogen}."
     ],
     [
-      9,
+      6,
       "The Mariana arc is a {volcanic arc|craton|ridge|collisional orogen}."
     ],
     [
-      9,
+      6,
       "The East-African rift is a {divergent|collisional|accretionary|cratonic} feature."
     ],
     [
-      9,
+      6,
       "The Himalayas are a {collisional|accretionary|cratonic|rift} orogen."
     ],
     [
-      9,
+      6,
       "The Cordilleras are an {accretionary|collisional|cratonic|rift} orogen."
     ],
     [
-      9,
+      6,
       "On the map the youngest oceanic crust lies along the {mid-ocean ridges|continents|trenches|cratons}."
     ]
   ],
   "names": {
     "tab": "Key facts",
     "h1": "Historical geology II at a glance",
-    "small": "Eons, climate, extinctions, provinces",
+    "small": "Climate, Bohemian Massif, extinctions, provinces",
     "intro": "Which facts do you need? **Must know** rows matter most for the weekly test and the exam.",
     "tables": [
-      {
-        "title": "The time scale",
-        "head": [
-          "Level",
-          "Oldest first",
-          "Need it?"
-        ],
-        "rows": [
-          [
-            "Eons",
-            "Hadean, Archean, Proterozoic, Phanerozoic",
-            "must"
-          ],
-          [
-            "Eras (Phanerozoic)",
-            "Paleozoic, Mesozoic, Cenozoic",
-            "must"
-          ],
-          [
-            "Paleozoic periods",
-            "Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian",
-            "must"
-          ],
-          [
-            "Mesozoic periods",
-            "Triassic, Jurassic, Cretaceous",
-            "must"
-          ],
-          [
-            "Cenozoic periods",
-            "Tertiary, Quaternary",
-            "must"
-          ],
-          [
-            "Quaternary epochs",
-            "Pleistocene (~2 Ma), Holocene (~10 ka)",
-            "must"
-          ],
-          [
-            "Dates",
-            "Only lecture 8, slide 21: ~4.6 Ga, > 3.5 Ga, ~540 Ma, ~2 Ma, ~10 ka",
-            "must"
-          ],
-          [
-            "Other numbers on slide 7, Paleogene/Neogene, older Cenozoic epochs",
-            "In Extra material",
-            "skip"
-          ]
-        ]
-      },
       {
         "title": "Climate drivers",
         "head": [
@@ -1399,39 +981,6 @@
     ]
   },
   "sheet": [
-    [
-      "Time scale",
-      [
-        "Level",
-        "Oldest first"
-      ],
-      [
-        [
-          "Eons",
-          "Hadean, Archean, Proterozoic, Phanerozoic"
-        ],
-        [
-          "Eras (Phanerozoic)",
-          "Paleozoic, Mesozoic, Cenozoic"
-        ],
-        [
-          "Paleozoic periods",
-          "Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian"
-        ],
-        [
-          "Mesozoic periods",
-          "Triassic, Jurassic, Cretaceous"
-        ],
-        [
-          "Cenozoic periods",
-          "Tertiary, Quaternary"
-        ],
-        [
-          "Quaternary epochs",
-          "Pleistocene (~2 Ma), Holocene (~10 ka)"
-        ]
-      ]
-    ],
     [
       "Climate",
       [
@@ -1685,96 +1234,6 @@
     "why the climate changed": "Milankovitch cycles in the short term, CO₂ in the long term."
   },
   "activities": [
-    {
-      "step": "Eons and eras",
-      "type": "arrange",
-      "title": "The four eons: oldest at the top",
-      "items": [
-        "Hadean",
-        "Archean",
-        "Proterozoic",
-        "Phanerozoic"
-      ],
-      "done": "H · A · P · P: HAPP(y)."
-    },
-    {
-      "step": "Eons and eras",
-      "type": "arrange",
-      "title": "The three eras: oldest at the top",
-      "items": [
-        "Paleozoic",
-        "Mesozoic",
-        "Cenozoic"
-      ],
-      "done": "Old life → middle life → new life."
-    },
-    {
-      "step": "The periods",
-      "type": "arrange",
-      "title": "Phanerozoic periods: oldest at the top",
-      "items": [
-        "Cambrian",
-        "Ordovician",
-        "Silurian",
-        "Devonian",
-        "Carboniferous",
-        "Permian",
-        "Triassic",
-        "Jurassic",
-        "Cretaceous",
-        "Tertiary",
-        "Quaternary"
-      ],
-      "done": "Camels Often Sit Down Carefully, Perhaps Their Joints Creak, then Tertiary (third) and Quaternary (fourth)."
-    },
-    {
-      "step": "The periods",
-      "type": "sort",
-      "title": "Which era is each period in?",
-      "groups": [
-        "Paleozoic",
-        "Mesozoic",
-        "Cenozoic"
-      ],
-      "items": [
-        [
-          "Cambrian",
-          0
-        ],
-        [
-          "Silurian",
-          0
-        ],
-        [
-          "Carboniferous",
-          0
-        ],
-        [
-          "Permian",
-          0
-        ],
-        [
-          "Triassic",
-          1
-        ],
-        [
-          "Jurassic",
-          1
-        ],
-        [
-          "Cretaceous",
-          1
-        ],
-        [
-          "Tertiary",
-          2
-        ],
-        [
-          "Quaternary",
-          2
-        ]
-      ]
-    },
     {
       "step": "Short-term climate",
       "type": "match",
@@ -2421,63 +1880,8 @@
     }
   ],
   "extra": {
-    "text": ":::skip Not tested\nThe **order** of the eons, eras, periods and Quaternary epochs is in Learn (steps 2–4). Here is the rest of the slide 7 chart (its numbers, the parts of the Tertiary and Carboniferous, the older Cenozoic epochs) and the period-by-period story of slides 9–20. It helps the rest make sense, but it is not in Learn, the tests, Review or Mastery.\n:::\n\n### The full time scale (slide 7)\n\nThe whole chart on slide 7 with its numbers. The order is in Learn; of the numbers you only need the slide 21 ones (Learn step 4).\n\n| Eon | Era | Period | Begins (Ma, slide 7) |\n|---|---|---|---|\n| **Phanerozoic** | **Cenozoic** | **Quaternary** (Pleistocene, Holocene) | 1.8 |\n| | | **Tertiary** (Paleogene + Neogene) | 65.5 |\n| | **Mesozoic** | **Cretaceous** | 146 |\n| | | **Jurassic** | 200 |\n| | | **Triassic** | 251 |\n| | **Paleozoic** | **Permian** | 299 |\n| | | **Carboniferous** (Mississippian, Pennsylvanian) | 359 |\n| | | **Devonian** | 416 |\n| | | **Silurian** | 444 |\n| | | **Ordovician** | 488 |\n| | | **Cambrian** | 542 |\n| Proterozoic | | | 2500 |\n| Archean | | | 4000 |\n| Hadean | | | 4560 |\n\nRead the table **from the bottom up**: the oldest is at the bottom, like rock layers (superposition, lecture 8).\n\n**The Cenozoic epochs**\n\n| Period | Epochs, oldest first |\n|---|---|\n| Paleogene | **Paleocene** (65.5), **Eocene** (55.8), **Oligocene** (33.9) |\n| Neogene | **Miocene** (23.0), **Pliocene** (5.3) |\n| **Quaternary** | **Pleistocene** (1.8), **Holocene** (0.01 = 10,000 years) |\n\n:::ana Memory trick\nPaleozoic and Mesozoic periods: **C**amels **O**ften **S**it **D**own **C**arefully, **P**erhaps **T**heir **J**oints **C**reak. Then the Cenozoic: **T**ertiary, **Q**uaternary.\nCenozoic epochs: **P**ut **E**ggs **O**n **M**y **P**late **P**lease, **H**oney (Paleocene, Eocene, Oligocene, Miocene, Pliocene, Pleistocene, Holocene).\n:::\n\n:::trap Exam trap\n**Paleocene**, **Pliocene** and **Pleistocene** sound alike. Paleo- = old (the first Cenozoic epoch). Plio- and Pleisto- are the last two before the Holocene, and Pleistocene is the ice-age one.\n:::\n\n:::skip Don't memorise\nThe exact numbers on slide 7 are older values. Today's chart gives about 539 Ma for the Cambrian, 252 Ma for the Triassic, 66 Ma for the Paleogene, 2.58 Ma for the Quaternary and 11,700 years for the Holocene. Use the slide's rounded values in the test: ~540 Ma, ~250 Ma, ~65 Ma, ~2 Ma, ~10 ka.\n:::\n\n### Paleozoic I: Cambrian to Devonian\n\n:::idea The idea\nThe early Paleozoic is a **marine world**. A big southern continent, **Gondwana**, faces smaller northern continents. Life explodes in the sea, then slowly moves onto land.\n:::\n\n**Cambrian (slide 9, map: Late Cambrian 514 Ma)**\n\n- Begins **~540 Ma**\n- Large southern continent: **Gondwana**\n- **Smaller northern continents** (on the map: Laurentia, Baltica, Siberia)\n- **Cambrian explosion**: a rapid diversification of life\n- **Marine-dominated** life\n\n**Ordovician, Silurian, Devonian (slide 10, map: Early Devonian 390 Ma)**\n\n- Large southern continent: **Gondwana**\n- Large northern continent: **Euramerica**\n- Life is still marine-dominated, but **gradually colonizes the land**:\n  - **Plants** in the **Silurian**\n  - **Vertebrates** in the **Devonian**\n\n:::trap Exam trap\n**Plants first, then animals with backbones.** Silurian = plants on land, Devonian = vertebrates on land. Follow the order of the periods: Ordovician, **S**ilurian (plants), **D**evonian (vertebrates).\n:::\n\n:::ana Analogy\nPlants had to go first: animals moving onto land need something to eat there.\n:::\n\n### Paleozoic II: Carboniferous and Permian\n\n:::idea The idea\nGondwana and Euramerica collide and build **Pangea**. Huge tropical forests become **coal**. Then Pangea dries out, and the Paleozoic ends with the biggest extinction of all.\n:::\n\n**Carboniferous (slide 11, map: Late Carboniferous 306 Ma)**\n\n- **Collision of Gondwana and Euramerica**\n- **Variscan-Appalachian orogeny** (mountain building)\n- **Formation of Pangea**\n- **Tropical forests → coal deposits**\n- **High atmospheric O₂**\n- **Age of arthropods**\n\n**Permian (slide 12, map: Late Permian 255 Ma)**\n\n- **Pangea at its peak**\n- **Enormous continental interior**\n- **Increasing aridity** (drier and drier)\n- **Age of synapsids**\n- **Permian-Triassic mass extinction**, \"**the Great Dying**\": **70–90 %** of animal species died out\n\n:::ana Analogy\nAn enormous continent is like a huge country with no coast: rain from the sea never reaches the middle, so the interior turns into desert.\n:::\n\n:::skip Don't memorise\nSynapsids are the group of animals that later gave rise to mammals. \"Carbon-iferous\" literally means \"coal-bearing\".\n:::\n\n### Mesozoic: Triassic, Jurassic, Cretaceous\n\n:::idea The idea\nThe Mesozoic is the story of **Pangea breaking up** and the **age of the dinosaurs**, in a warm greenhouse world with shallow seas. It ends with the K-T extinction.\n:::\n\n| Period | Continents | Climate | Life |\n|---|---|---|---|\n| **Triassic** (slide 13) | Pangea at its peak, enormous continental interior | **Hot and dry** | **First mammals**, **first dinosaurs** |\n| **Jurassic** (slide 14) | **Pangea begins to break up** | Warm **greenhouse world**, extensive **shallow seas** | **Age of the dinosaurs** |\n| **Cretaceous** (slide 15) | Pangea broke up, **continents are dispersing** | Warm greenhouse world, extensive shallow seas | Age of the dinosaurs, **first flowering plants**; ends with the **end-Cretaceous mass extinction (K-T boundary)** |\n\n:::trap Exam trap\n**First** dinosaurs = **Triassic**. **Age of** the dinosaurs = **Jurassic and Cretaceous**. And the first mammals appeared in the Triassic too, at the same time as the first dinosaurs, not after them.\n:::\n\n:::ana Analogy\nPangea breaking up is like a cracker snapping: first a crack (Jurassic, the Central Atlantic opens on the map), then the pieces drift apart (Cretaceous, North and South Atlantic).\n:::\n\n### Cenozoic: the Tertiary\n\n:::idea The idea\nIn the Tertiary the continents keep drifting towards today's positions, new mountain belts rise (Alps, Himalayas) and the Earth starts to **cool**.\n:::\n\nSlide 16 (map: Middle Eocene 50.2 Ma):\n\n- **Continents continue dispersing**\n- **Alpine orogeny**\n- **India races north** to collide with Asia and form the **Himalayas**\n- **From greenhouse to icehouse**\n- **Age of the mammals**\n\n:::trap Exam trap\nTwo different orogenies, two different eras. **Variscan** = Paleozoic (Carboniferous, building Pangea). **Alpine** = Cenozoic (Tertiary, today's Alps and Himalayas).\n:::\n\n### Quaternary: ice ages, land bridges, Holocene\n\n:::idea The idea\nThe Quaternary is the time of ice ages. Glacials and interglacials alternate. When ice sheets grow, the sea level drops and **land bridges** appear.\n:::\n\n**Pleistocene (slide 17, map: Last Glacial Maximum 18,000 years ago)**\n\n- Begins **~2 Ma**\n- **Present-day continents**\n- **Alpine-Himalayan orogeny** goes on\n- **Alternation of glacial and interglacial periods**\n- Age of the mammals\n- Water is stored in the **ice sheets**, so the **sea level is much lower**\n\n**Pleistocene land bridges (slides 18–19)**\n\n- Water was stored in ice, so the sea level was up to **130 m lower than today**\n- Slide 18: the **Bering land bridge** joined **Siberia and Alaska**\n- Slide 19: the shallow shelves of **Southeast Asia** (Sunda Shelf) became dry land, used as migration routes; **Britain** was joined to mainland Europe and was cut off as the sea rose (15,000 to 9,000 years ago)\n\n:::skip Don't memorise\nSlide 18 says the water was stored in \"icebergs\". It means the big **ice sheets** on land (as slide 17 says); icebergs float and do not lower the sea level. Answer \"ice sheets\" in the test.\n:::\n\n**Holocene (slide 20, map: Modern World)**\n\n- Begins **~10 ka** (10,000 years ago)\n- The latest **interglacial period** (we live in it)\n- Present-day continents, Alpine-Himalayan orogeny goes on\n- **Age of humans**\n\n:::skip Don't memorise\nSlide 20 says \"last interglacial period\", meaning the most recent one, the one we live in. In scientific papers \"the Last Interglacial\" is a different, older warm period (about 125,000 years ago).\n:::\n\n### Putting the Phanerozoic together\n\n:::idea The idea\nNow see all the periods side by side. For each one know **the continents, the climate, the life and the big event**.\n:::\n\n| Period | Continents | Climate | Life (\"age of\") | Big event |\n|---|---|---|---|---|\n| Cambrian | Gondwana + small northern continents | | Marine life | Cambrian explosion |\n| Ordovician–Devonian | Gondwana + Euramerica | | Plants (Silurian) and vertebrates (Devonian) reach land | |\n| Carboniferous | Pangea forms | Tropical forests, high O₂ | Arthropods | Variscan-Appalachian orogeny, coal |\n| Permian | Pangea at its peak | Increasingly arid | Synapsids | The Great Dying |\n| Triassic | Pangea at its peak | Hot and dry | First mammals, first dinosaurs | |\n| Jurassic | Pangea begins to break up | Greenhouse, shallow seas | Dinosaurs | |\n| Cretaceous | Continents dispersing | Greenhouse, shallow seas | Dinosaurs, first flowering plants | K-T extinction |\n| Tertiary | Continents dispersing | Greenhouse → icehouse | Mammals | Alpine orogeny, Himalayas |\n| Pleistocene | Present-day continents | Glacials and interglacials | Mammals | Land bridges |\n| Holocene | Present-day continents | Interglacial | Humans | Sixth mass extinction |\n\n:::ana Memory trick\nThe \"age of\" ladder: **A**rthropods (Carboniferous) → **S**ynapsids (Permian) → **D**inosaurs (Jurassic, Cretaceous) → **M**ammals (Tertiary, Pleistocene) → **H**umans (Holocene). \"**A** **S**mall **D**og **M**eets **H**umans.\"\n:::\n\n### What else is on the maps\n\n:::skip Don't memorise\nExtra detail from the slide maps, for curiosity. It is not a test topic.\n:::\n\n| Map | Names you can spot |\n|---|---|\n| Late Cambrian 514 Ma | **Panthalassic Ocean** (the world ocean), **Iapetus Ocean**, Laurentia, Baltica, Siberia, Gondwana |\n| Early Devonian 390 Ma | Euramerica, **Rheic Ocean** between Euramerica and Gondwana, Caledonide mountains |\n| Late Carboniferous 306 Ma | Pangea, **Paleo-Tethys** sea, Appalachian and Variscan mountains |\n| Late Permian 255 Ma | Pangea, Paleo-Tethys and **Tethys** oceans |\n| Early Jurassic 195 Ma | The **Central Atlantic** starts to open |\n| Late Cretaceous 94 Ma | North and South Atlantic, Tethys Ocean |\n| Middle Eocene 50.2 Ma | India close to Asia, the Atlantic widening |\n\n### More land bridges (slide 19)\n\n- **Southeast Asia**: the **Sunda Shelf** (Malaysia, Sumatra, Java, Borneo) and the **Sahul Shelf** (Australia, New Guinea) were dry land. People and animals migrated along them. **Wallace's line** marks the deep water that stayed sea between the two.\n- **Britain**: six maps from 15,000 to 9,000 years ago show the land between Britain and mainland Europe shrinking as the sea rose.\n\n### Slide 7 numbers versus today's chart\n\n| Boundary | Slide 7 | Today's chart |\n|---|---|---|\n| Start of the Cambrian | 542 Ma | ~539 Ma |\n| Start of the Triassic | 251 Ma | ~252 Ma |\n| Start of the Cenozoic | 65.5 Ma | ~66 Ma |\n| Start of the Quaternary | 1.8 Ma | 2.58 Ma |\n| Start of the Holocene | 10,000 years | 11,700 years |\n",
+    "text": ":::skip Not tested\nThe period-by-period story of slides 9–20. It helps the rest make sense, but it is not in Learn, the tests, Review or Mastery.\n:::\n\n### Paleozoic I: Cambrian to Devonian\n\n:::idea The idea\nThe early Paleozoic is a **marine world**. A big southern continent, **Gondwana**, faces smaller northern continents. Life explodes in the sea, then slowly moves onto land.\n:::\n\n**Cambrian (slide 9, map: Late Cambrian 514 Ma)**\n\n- Begins **~540 Ma**\n- Large southern continent: **Gondwana**\n- **Smaller northern continents** (on the map: Laurentia, Baltica, Siberia)\n- **Cambrian explosion**: a rapid diversification of life\n- **Marine-dominated** life\n\n**Ordovician, Silurian, Devonian (slide 10, map: Early Devonian 390 Ma)**\n\n- Large southern continent: **Gondwana**\n- Large northern continent: **Euramerica**\n- Life is still marine-dominated, but **gradually colonizes the land**:\n  - **Plants** in the **Silurian**\n  - **Vertebrates** in the **Devonian**\n\n:::trap Exam trap\n**Plants first, then animals with backbones.** Silurian = plants on land, Devonian = vertebrates on land. Follow the order of the periods: Ordovician, **S**ilurian (plants), **D**evonian (vertebrates).\n:::\n\n:::ana Analogy\nPlants had to go first: animals moving onto land need something to eat there.\n:::\n\n### Paleozoic II: Carboniferous and Permian\n\n:::idea The idea\nGondwana and Euramerica collide and build **Pangea**. Huge tropical forests become **coal**. Then Pangea dries out, and the Paleozoic ends with the biggest extinction of all.\n:::\n\n**Carboniferous (slide 11, map: Late Carboniferous 306 Ma)**\n\n- **Collision of Gondwana and Euramerica**\n- **Variscan-Appalachian orogeny** (mountain building)\n- **Formation of Pangea**\n- **Tropical forests → coal deposits**\n- **High atmospheric O₂**\n- **Age of arthropods**\n\n**Permian (slide 12, map: Late Permian 255 Ma)**\n\n- **Pangea at its peak**\n- **Enormous continental interior**\n- **Increasing aridity** (drier and drier)\n- **Age of synapsids**\n- **Permian-Triassic mass extinction**, \"**the Great Dying**\": **70–90 %** of animal species died out\n\n:::ana Analogy\nAn enormous continent is like a huge country with no coast: rain from the sea never reaches the middle, so the interior turns into desert.\n:::\n\n:::skip Don't memorise\nSynapsids are the group of animals that later gave rise to mammals. \"Carbon-iferous\" literally means \"coal-bearing\".\n:::\n\n### Mesozoic: Triassic, Jurassic, Cretaceous\n\n:::idea The idea\nThe Mesozoic is the story of **Pangea breaking up** and the **age of the dinosaurs**, in a warm greenhouse world with shallow seas. It ends with the K-T extinction.\n:::\n\n| Period | Continents | Climate | Life |\n|---|---|---|---|\n| **Triassic** (slide 13) | Pangea at its peak, enormous continental interior | **Hot and dry** | **First mammals**, **first dinosaurs** |\n| **Jurassic** (slide 14) | **Pangea begins to break up** | Warm **greenhouse world**, extensive **shallow seas** | **Age of the dinosaurs** |\n| **Cretaceous** (slide 15) | Pangea broke up, **continents are dispersing** | Warm greenhouse world, extensive shallow seas | Age of the dinosaurs, **first flowering plants**; ends with the **end-Cretaceous mass extinction (K-T boundary)** |\n\n:::trap Exam trap\n**First** dinosaurs = **Triassic**. **Age of** the dinosaurs = **Jurassic and Cretaceous**. And the first mammals appeared in the Triassic too, at the same time as the first dinosaurs, not after them.\n:::\n\n:::ana Analogy\nPangea breaking up is like a cracker snapping: first a crack (Jurassic, the Central Atlantic opens on the map), then the pieces drift apart (Cretaceous, North and South Atlantic).\n:::\n\n### Cenozoic: the Tertiary\n\n:::idea The idea\nIn the Tertiary the continents keep drifting towards today's positions, new mountain belts rise (Alps, Himalayas) and the Earth starts to **cool**.\n:::\n\nSlide 16 (map: Middle Eocene 50.2 Ma):\n\n- **Continents continue dispersing**\n- **Alpine orogeny**\n- **India races north** to collide with Asia and form the **Himalayas**\n- **From greenhouse to icehouse**\n- **Age of the mammals**\n\n:::trap Exam trap\nTwo different orogenies, two different eras. **Variscan** = Paleozoic (Carboniferous, building Pangea). **Alpine** = Cenozoic (Tertiary, today's Alps and Himalayas).\n:::\n\n### Quaternary: ice ages, land bridges, Holocene\n\n:::idea The idea\nThe Quaternary is the time of ice ages. Glacials and interglacials alternate. When ice sheets grow, the sea level drops and **land bridges** appear.\n:::\n\n**Pleistocene (slide 17, map: Last Glacial Maximum 18,000 years ago)**\n\n- Begins **~2 Ma**\n- **Present-day continents**\n- **Alpine-Himalayan orogeny** goes on\n- **Alternation of glacial and interglacial periods**\n- Age of the mammals\n- Water is stored in the **ice sheets**, so the **sea level is much lower**\n\n**Pleistocene land bridges (slides 18–19)**\n\n- Water was stored in ice, so the sea level was up to **130 m lower than today**\n- Slide 18: the **Bering land bridge** joined **Siberia and Alaska**\n- Slide 19: the shallow shelves of **Southeast Asia** (Sunda Shelf) became dry land, used as migration routes; **Britain** was joined to mainland Europe and was cut off as the sea rose (15,000 to 9,000 years ago)\n\n:::skip Don't memorise\nSlide 18 says the water was stored in \"icebergs\". It means the big **ice sheets** on land (as slide 17 says); icebergs float and do not lower the sea level. Answer \"ice sheets\" in the test.\n:::\n\n**Holocene (slide 20, map: Modern World)**\n\n- Begins **~10 ka** (10,000 years ago)\n- The latest **interglacial period** (we live in it)\n- Present-day continents, Alpine-Himalayan orogeny goes on\n- **Age of humans**\n\n:::skip Don't memorise\nSlide 20 says \"last interglacial period\", meaning the most recent one, the one we live in. In scientific papers \"the Last Interglacial\" is a different, older warm period (about 125,000 years ago).\n:::\n\n### Putting the Phanerozoic together\n\n:::idea The idea\nNow see all the periods side by side. For each one know **the continents, the climate, the life and the big event**.\n:::\n\n| Period | Continents | Climate | Life (\"age of\") | Big event |\n|---|---|---|---|---|\n| Cambrian | Gondwana + small northern continents | | Marine life | Cambrian explosion |\n| Ordovician–Devonian | Gondwana + Euramerica | | Plants (Silurian) and vertebrates (Devonian) reach land | |\n| Carboniferous | Pangea forms | Tropical forests, high O₂ | Arthropods | Variscan-Appalachian orogeny, coal |\n| Permian | Pangea at its peak | Increasingly arid | Synapsids | The Great Dying |\n| Triassic | Pangea at its peak | Hot and dry | First mammals, first dinosaurs | |\n| Jurassic | Pangea begins to break up | Greenhouse, shallow seas | Dinosaurs | |\n| Cretaceous | Continents dispersing | Greenhouse, shallow seas | Dinosaurs, first flowering plants | K-T extinction |\n| Tertiary | Continents dispersing | Greenhouse → icehouse | Mammals | Alpine orogeny, Himalayas |\n| Pleistocene | Present-day continents | Glacials and interglacials | Mammals | Land bridges |\n| Holocene | Present-day continents | Interglacial | Humans | Sixth mass extinction |\n\n:::ana Memory trick\nThe \"age of\" ladder: **A**rthropods (Carboniferous) → **S**ynapsids (Permian) → **D**inosaurs (Jurassic, Cretaceous) → **M**ammals (Tertiary, Pleistocene) → **H**umans (Holocene). \"**A** **S**mall **D**og **M**eets **H**umans.\"\n:::\n\n### What else is on the maps\n\n:::skip Don't memorise\nExtra detail from the slide maps, for curiosity. It is not a test topic.\n:::\n\n| Map | Names you can spot |\n|---|---|\n| Late Cambrian 514 Ma | **Panthalassic Ocean** (the world ocean), **Iapetus Ocean**, Laurentia, Baltica, Siberia, Gondwana |\n| Early Devonian 390 Ma | Euramerica, **Rheic Ocean** between Euramerica and Gondwana, Caledonide mountains |\n| Late Carboniferous 306 Ma | Pangea, **Paleo-Tethys** sea, Appalachian and Variscan mountains |\n| Late Permian 255 Ma | Pangea, Paleo-Tethys and **Tethys** oceans |\n| Early Jurassic 195 Ma | The **Central Atlantic** starts to open |\n| Late Cretaceous 94 Ma | North and South Atlantic, Tethys Ocean |\n| Middle Eocene 50.2 Ma | India close to Asia, the Atlantic widening |\n\n### More land bridges (slide 19)\n\n- **Southeast Asia**: the **Sunda Shelf** (Malaysia, Sumatra, Java, Borneo) and the **Sahul Shelf** (Australia, New Guinea) were dry land. People and animals migrated along them. **Wallace's line** marks the deep water that stayed sea between the two.\n- **Britain**: six maps from 15,000 to 9,000 years ago show the land between Britain and mainland Europe shrinking as the sea rose.\n",
     "questions": [
-      {
-        "id": "t9-tertiary",
-        "q": "On the slide 7 chart, the Tertiary is split into which two parts?",
-        "answer": "Paleogene and Neogene",
-        "wrong": [
-          "Pleistocene and Holocene",
-          "Triassic and Jurassic",
-          "Mississippian and Pennsylvanian"
-        ],
-        "e": "Tertiary = Paleogene + Neogene. Pleistocene + Holocene = Quaternary; Mississippian + Pennsylvanian = Carboniferous."
-      },
-      {
-        "id": "t9-carbsplit",
-        "q": "Which period does the chart split into the Mississippian and the Pennsylvanian?",
-        "answer": "Carboniferous",
-        "wrong": [
-          "Devonian",
-          "Permian",
-          "Cretaceous"
-        ],
-        "e": "The Carboniferous: Mississippian (older), Pennsylvanian (younger)."
-      },
-      {
-        "id": "t9-cenoep",
-        "q": "Which is the oldest epoch of the Cenozoic?",
-        "answer": "Paleocene",
-        "wrong": [
-          "Eocene",
-          "Pliocene",
-          "Pleistocene"
-        ],
-        "e": "Paleocene, Eocene, Oligocene, Miocene, Pliocene, Pleistocene, Holocene. Paleo = old."
-      },
-      {
-        "id": "t9-k65",
-        "q": "On slide 7, when does the Cenozoic (Paleocene) begin?",
-        "answer": "65.5 Ma",
-        "wrong": [
-          "251 Ma",
-          "146 Ma",
-          "23.0 Ma"
-        ],
-        "e": "65.5 Ma, the K-T boundary. 251 Ma starts the Mesozoic, 146 Ma the Cretaceous, 23 Ma the Miocene."
-      },
-      {
-        "id": "t9-251",
-        "q": "On slide 7, when does the Mesozoic (Triassic) begin?",
-        "answer": "251 Ma",
-        "wrong": [
-          "299 Ma",
-          "542 Ma",
-          "65.5 Ma"
-        ],
-        "e": "251 Ma, right after the end-Permian extinction. 542 Ma starts the Paleozoic, 65.5 Ma the Cenozoic."
-      },
       {
         "id": "t9-camb",
         "q": "Which large continent lay in the south during the Cambrian?",
@@ -2835,21 +2239,6 @@
     ],
     "activities": [
       {
-        "step": "The geological time scale",
-        "type": "arrange",
-        "title": "Cenozoic epochs: oldest at the top",
-        "items": [
-          "Paleocene",
-          "Eocene",
-          "Oligocene",
-          "Miocene",
-          "Pliocene",
-          "Pleistocene",
-          "Holocene"
-        ],
-        "done": "Put Eggs On My Plate Please, Honey."
-      },
-      {
         "step": "Putting the Phanerozoic",
         "type": "arrange",
         "title": "The Pangea story: first at the top",
@@ -2861,74 +2250,6 @@
           "Pangea begins to break up",
           "Continents dispersing, India races north",
           "Present-day continents"
-        ]
-      },
-      {
-        "step": "Putting the Phanerozoic",
-        "type": "sort",
-        "title": "Which era?",
-        "groups": [
-          "Paleozoic",
-          "Mesozoic",
-          "Cenozoic"
-        ],
-        "items": [
-          [
-            "Cambrian explosion",
-            0
-          ],
-          [
-            "Plants colonize the land",
-            0
-          ],
-          [
-            "Vertebrates colonize the land",
-            0
-          ],
-          [
-            "Coal forests and high O₂",
-            0
-          ],
-          [
-            "The Great Dying",
-            0
-          ],
-          [
-            "Age of synapsids",
-            0
-          ],
-          [
-            "First mammals and first dinosaurs",
-            1
-          ],
-          [
-            "Pangea begins to break up",
-            1
-          ],
-          [
-            "First flowering plants",
-            1
-          ],
-          [
-            "Age of the dinosaurs",
-            1
-          ],
-          [
-            "Alpine orogeny",
-            2
-          ],
-          [
-            "India collides with Asia",
-            2
-          ],
-          [
-            "Glacials and interglacials alternate",
-            2
-          ],
-          [
-            "Age of humans",
-            2
-          ]
         ]
       },
       {
