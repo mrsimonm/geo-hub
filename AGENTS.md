@@ -11,6 +11,7 @@ A static, no-build study site for geology (CZU ZOX101E). It is published as a Cl
 New lectures are DATA, not code: a folder `courses/<course>/lectures/tN/` with `lecture.json` + `steps.md`, listed in that course's `course.json`. Read `AUTHORING.md` for the format and `PROMPT.md` for the generation prompt. After any change run `node tools/validate.js` and fix every ERROR. Do not hand-write new `topics/tN.js` files. `lib/lecture-lib.js` turns the data into the engine's topic object (shared by the app and the validator).
 
 ## Rules
+- Every word in questions, options, feedback, drills and flashcards must have a tap explanation (`vocab`, `explain` or `lib/words.js`), and an explanation never gives the answer away. `node tools/validate.js` fails otherwise; see AUTHORING.md.
 - No build step, no npm, no frameworks. Plain HTML, CSS and JS.
 - Script paths stay relative (`app.js`, `topics/t1.js`). Do not turn them into modules or bundle them.
 - External libraries only from cdnjs.cloudflare.com with a pinned version. Google Fonts is already used.
