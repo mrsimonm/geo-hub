@@ -1175,12 +1175,16 @@ function typeGame(box){
     var v=deck[i];hintN=0;
     box.innerHTML='<h2>Type it</h2><div class="qhead"><span>Word '+(i+1)+' of '+deck.length+'</span><span class="chip">'+esc(v[0])+'</span></div><div class="bar"><i style="width:'+(i/deck.length*100)+'%"></i></div><p class="qtext">'+esc(v[2])+'</p><div class="typein"><input id="tyin" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type the term…" aria-label="Your answer"><button class="btn" id="tyok">Check</button></div><div class="row" style="margin-top:8px"><button class="ghost" id="tyhint">Hint: show a letter</button><button class="ghost" id="tyskip">I don\'t know</button></div><p class="hint" id="tyh"></p><div class="fb" hidden></div>';
     var inp=el("tyin");inp.focus();
-    function fin(ok,typo){var fb=$(".fb",box);fb.hidden=false;fb.className="fb "+(ok?"good":"bad");
-      fb.innerHTML=(ok?"<b>✓ Yes!</b> "+(typo?"(spelled <b>"+esc(v[1])+"</b>) ":""):"<b>✗ It's "+esc(v[1])+".</b> ")+'<div style="margin-top:8px"><button class="btn" id="tynext">Next</button></div>';
+    function fin(ok,typo,word){word=word||v[1];var fb=$(".fb",box);fb.hidden=false;fb.className="fb "+(ok?"good":"bad");
+      fb.innerHTML=(ok?"<b>✓ Yes!</b> "+(typo?"(spelled <b>"+esc(word)+"</b>) ":"")+(word!==v[1]?esc(word)+" and "+esc(v[1])+" share this definition. ":""):"<b>✗ It's "+esc(v[1])+".</b> ")+'<div style="margin-top:8px"><button class="btn" id="tynext">Next</button></div>';
       if(ok){score++;xp(hintN?2:4)}else{again.push(v)}fx($(".typein",box),ok?"pop":"shake");
-      inp.disabled=true;el("tyok").disabled=true;el("tyhint").disabled=true;el("tyskip").disabled=true;var nb=el("tynext");nb.focus();nb.onclick=function(){i++;draw()};if(typo)spellLock(v[1],function(){nb.focus()})}
-    function check(){var a=normT(inp.value);if(!a)return;var vs=variants(v[1]),exact=vs.indexOf(a)>=0,close=!exact&&vs.some(function(x){return lev(a,x)<=Math.max(1,Math.floor(x.length/6))});
-      if(exact||close)fin(true,close);else{fx(inp,"shake");el("tyh").textContent="Not quite. Try again, or use a hint."}}
+      inp.disabled=true;el("tyok").disabled=true;el("tyhint").disabled=true;el("tyskip").disabled=true;var nb=el("tynext");nb.focus();nb.onclick=function(){i++;draw()};if(typo)spellLock(word,function(){nb.focus()})}
+    function check(){var a=normT(inp.value);if(!a)return;var hit=null,hitClose=false,w,k,vs,exact,close;
+      /* the term itself first, then any term that shares its definition */
+      var words=[v[1]].concat(twinTerms(v[1]));
+      for(k=0;k<words.length&&!hit;k++){w=words[k];vs=variants(w);exact=vs.indexOf(a)>=0;close=!exact&&vs.some(function(x){return lev(a,x)<=Math.max(1,Math.floor(x.length/6))});
+        if(exact||close){hit=w;hitClose=close}}
+      if(hit)fin(true,hitClose,hit);else{fx(inp,"shake");el("tyh").textContent="Not quite. Try again, or use a hint."}}
     el("tyok").onclick=check;inp.onkeydown=function(e){if(e.key==="Enter")check()};
     el("tyhint").onclick=function(){hintN++;var w=v[1];el("tyh").textContent="Starts with: "+w.slice(0,hintN)+"… ("+w.replace(/\s/g,"").length+" letters)";inp.focus()};
     el("tyskip").onclick=function(){fin(false)};
@@ -1242,7 +1246,11 @@ function mTask(it,star){
   T.fb=full;T.right=it.ans;return T;
 }
 function mNorm(s){return normT(String(s).replace(/[–—-]/g," ").replace(/\bto\b/g," ")).replace(/\s+/g," ").trim()}
-function mTypedOk(a,want){a=mNorm(a);if(!a)return 0;var vs=variants(want).map(mNorm).concat([mNorm(want)]);if(vs.indexOf(a)>=0)return 2;
+/* Terms that share one definition (Hematite / Magnetite, Amphibole / Biotite): typing either one is right. */
+function twinTerms(term){var out=[];if(typeof CUR==="undefined"||!CUR||!CUR.VOC)return out;
+  CUR.VOC.forEach(function(e){if(e[1]!==term)return;CUR.VOC.forEach(function(x){if(x!==e&&x[2]===e[2]&&x[1]!==term&&out.indexOf(x[1])<0)out.push(x[1])})});return out}
+function mTypedOk(a,want){a=mNorm(a);if(!a)return 0;var vs=variants(want).map(mNorm).concat([mNorm(want)]);
+  twinTerms(want).forEach(function(t){vs=vs.concat(variants(t).map(mNorm),[mNorm(t)])});if(vs.indexOf(a)>=0)return 2;
   if(/\d/.test(want))return 0;return vs.some(function(x){return lev(a,x)<=(x.length<=6?1:2)})?1:0}
 
 /* Hardcore: only a wrong word restarts the round. A bigger spelling slip is still the same word,
