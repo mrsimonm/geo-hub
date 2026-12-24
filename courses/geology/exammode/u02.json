@@ -1,0 +1,806 @@
+{
+ "id": "u02",
+ "title": "Igneous rocks",
+ "big": "Rock that was once melted. What the magma is made of and where it cools decide how the rock looks.",
+ "words": {
+  "behaves": "How something acts.",
+  "collapsed": "Fell in or fell down.",
+  "cooler": "Less hot.",
+  "coolest": "The least hot.",
+  "diagonal": "Slanting, going from one corner towards the opposite one.",
+  "hardened": "Became hard.",
+  "knight": "A soldier in armour from the Middle Ages.",
+  "piled": "Lying in a heap.",
+  "sandwich": "Two slices of bread with something in the middle.",
+  "stickier": "Thicker and slower to flow.",
+  "stickiest": "The thickest and slowest to flow."
+ },
+ "art": {
+  "bodies": "<svg viewBox='0 0 360 230'><path d='M0 40 L28 40 C52 40 52 30 80 30 C108 30 108 40 132 40 L360 40 L360 230 L0 230 Z' fill='var(--soft)' stroke='var(--line)' stroke-width='1.5'/><path d='M0 65 L28 65 C52 65 52 45 80 45 C108 45 108 65 132 65 L360 65 L360 230 L0 230 Z' fill='var(--teach-soft)' stroke='var(--line)' stroke-width='1.5'/><path d='M0 90 L28 90 C52 90 52 63 80 63 C108 63 108 90 132 90 L360 90 L360 230 L0 230 Z' fill='var(--soft)' stroke='var(--line)' stroke-width='1.5'/><path d='M0 115 L360 115 L360 230 L0 230 Z' fill='var(--teach-soft)' stroke='var(--line)' stroke-width='1.5'/><path d='M0 140 L360 140 L360 230 L0 230 Z' fill='var(--card)' stroke='var(--line)' stroke-width='1.5'/><path d='M176 180 L212 48 L223 48 L189 180 Z' fill='var(--trap)' stroke='var(--trap)' stroke-width='1.5'/><path d='M28 115 C52 115 52 88 80 88 C108 88 108 115 132 115 Z' fill='var(--trap)' stroke='var(--trap)' stroke-width='1.5'/><path d='M248 109 L346 109 L346 120 L248 120 Z' fill='var(--trap)' stroke='var(--trap)' stroke-width='1.5'/><path d='M50 230 C56 186 100 172 160 174 C225 166 290 182 306 230 Z' fill='var(--trap)' stroke='var(--trap)' stroke-width='1.5'/><path d='M0 40 L28 40 C52 40 52 30 80 30 C108 30 108 40 132 40 L360 40' fill='none' stroke='var(--ink)' stroke-width='2.5'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "What magma is like",
+   "src": "L3 slides 4-9",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Melted, but not only liquid",
+     "b": "Magma is melted rock below the surface. It has three parts.",
+     "pts": [
+      [
+       "Liquid",
+       "thick, like very stiff honey"
+      ],
+      [
+       "Solid",
+       "crystals and bits of nearby rock"
+      ],
+      [
+       "Gas",
+       "bubbles that form when pressure drops. They cause eruptions."
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "When the {pressure} on magma drops, bubbles of {gas} form, and they can cause an {eruption}.",
+     "extra": [
+      "crystals",
+      "honey"
+     ],
+     "why": "Think of opening a can of soda."
+    },
+    {
+     "t": "learn",
+     "h": "Four magma types",
+     "b": "<b>Silica</b> (SiO₂) is the main ingredient of magma. From most silica to least: <b>felsic</b>, <b>intermediate</b>, <b>mafic</b>, <b>ultramafic</b>.<br>Trick: <b>fel</b>sic has <b>fel</b>dspar and <b>si</b>lica."
+    },
+    {
+     "t": "order",
+     "q": "Order the magmas. Most silica first.",
+     "items": [
+      "Felsic",
+      "Intermediate",
+      "Mafic",
+      "Ultramafic"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Sticky or runny",
+     "b": "Sticky magma is called <b>viscous</b>.",
+     "pts": [
+      [
+       "Felsic",
+       "much silica: cooler, light, very viscous, explosive"
+      ],
+      [
+       "Mafic",
+       "little silica: hotter, heavy, runny, flows out gently"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which magma behaves like this?",
+     "bins": [
+      "Felsic",
+      "Mafic"
+     ],
+     "items": [
+      [
+       "Very viscous",
+       0
+      ],
+      [
+       "Runny",
+       1
+      ],
+      [
+       "Explosive",
+       0
+      ],
+      [
+       "Flows out gently",
+       1
+      ],
+      [
+       "Cooler",
+       0
+      ],
+      [
+       "Hotter",
+       1
+      ]
+     ],
+     "why": "More silica makes magma stickier, cooler, lighter and more explosive."
+    },
+    {
+     "t": "lie",
+     "q": "Two are true. Find the false one.",
+     "true": [
+      "Felsic magma is stickier than mafic magma.",
+      "Mafic magma is heavier than felsic magma."
+     ],
+     "lie": "The hottest magma is the stickiest.",
+     "why": "It is the other way round. Felsic magma is the coolest and the stickiest."
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Slow or fast",
+   "src": "L3 slides 11-17",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Where did it cool?",
+     "pts": [
+      [
+       "Plutonic (intrusive)",
+       "cooled slowly underground, so the crystals grew big"
+      ],
+      [
+       "Volcanic (extrusive)",
+       "cooled fast at the surface, so the crystals stayed tiny"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Plutonic or volcanic?",
+     "bins": [
+      "Plutonic",
+      "Volcanic"
+     ],
+     "items": [
+      [
+       "Intrusive",
+       0
+      ],
+      [
+       "Extrusive",
+       1
+      ],
+      [
+       "Cooled slowly",
+       0
+      ],
+      [
+       "Cooled fast",
+       1
+      ],
+      [
+       "Big crystals",
+       0
+      ],
+      [
+       "Tiny crystals",
+       1
+      ],
+      [
+       "Hardened underground",
+       0
+      ],
+      [
+       "Erupted at the surface",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Texture means crystal size",
+     "pts": [
+      [
+       "Phaneritic",
+       "coarse, you can see the crystals"
+      ],
+      [
+       "Aphanitic",
+       "fine, crystals too small to see"
+      ],
+      [
+       "Porphyritic",
+       "larger crystals floating in a fine mass"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the texture to what you see.",
+     "pairs": [
+      [
+       "Phaneritic",
+       "All crystals big enough to see"
+      ],
+      [
+       "Aphanitic",
+       "Crystals too small to see"
+      ],
+      [
+       "Porphyritic",
+       "Larger crystals in a fine mass"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three volcanic textures",
+     "pts": [
+      [
+       "Glassy",
+       "no crystals at all, cooled too fast"
+      ],
+      [
+       "Vesicular",
+       "full of holes left by gas bubbles"
+      ],
+      [
+       "Pyroclastic",
+       "clastic texture: sharp pieces thrown out by a volcano"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the texture to what you see.",
+     "pairs": [
+      [
+       "Glassy",
+       "No crystals at all"
+      ],
+      [
+       "Vesicular",
+       "Holes from gas bubbles"
+      ],
+      [
+       "Pyroclastic",
+       "Sharp pieces thrown out by a volcano"
+      ],
+      [
+       "Porphyritic",
+       "Larger crystals in a fine mass"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Rock twins",
+   "src": "L3 slides 19 and 44-53, L3 steps 8-9",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Same magma, two rocks",
+     "b": "Each plutonic rock has a volcanic twin with the same chemistry. Only the cooling differs.",
+     "pts": [
+      [
+       "Granite",
+       "twin: rhyolite"
+      ],
+      [
+       "Diorite",
+       "twin: andesite"
+      ],
+      [
+       "Gabbro",
+       "twin: basalt"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match each plutonic rock to its volcanic twin.",
+     "pairs": [
+      [
+       "Granite",
+       "Rhyolite"
+      ],
+      [
+       "Diorite",
+       "Andesite"
+      ],
+      [
+       "Gabbro",
+       "Basalt"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Light to dark",
+     "b": "Less silica means a darker rock.",
+     "pts": [
+      [
+       "Felsic, light",
+       "granite and rhyolite"
+      ],
+      [
+       "Intermediate, grey",
+       "diorite and andesite"
+      ],
+      [
+       "Mafic, dark",
+       "gabbro and basalt"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Sort the rocks by their magma.",
+     "bins": [
+      "Felsic",
+      "Intermediate",
+      "Mafic"
+     ],
+     "items": [
+      [
+       "Granite",
+       0
+      ],
+      [
+       "Basalt",
+       2
+      ],
+      [
+       "Andesite",
+       1
+      ],
+      [
+       "Rhyolite",
+       0
+      ],
+      [
+       "Gabbro",
+       2
+      ],
+      [
+       "Diorite",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The full plutonic row",
+     "b": "Two more join the row. <b>Granodiorite</b> sits next to granite. <b>Peridotite</b> has the least silica of all.<br>Trick: <b>G</b>reat <b>G</b>rannies <b>D</b>rink <b>G</b>reen <b>P</b>otions."
+    },
+    {
+     "t": "order",
+     "q": "Order the plutonic rocks. Most silica first.",
+     "items": [
+      "Granite",
+      "Granodiorite",
+      "Diorite",
+      "Gabbro",
+      "Peridotite"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three special rocks",
+     "pts": [
+      [
+       "Peridotite",
+       "green from the mineral olivine, the rock of the Earth's mantle"
+      ],
+      [
+       "Obsidian",
+       "made only of volcanic glass"
+      ],
+      [
+       "Pegmatite",
+       "plutonic, with huge crystals"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the special rock.",
+     "pairs": [
+      [
+       "Peridotite",
+       "Green rock of the mantle"
+      ],
+      [
+       "Obsidian",
+       "Only volcanic glass"
+      ],
+      [
+       "Pegmatite",
+       "Huge crystals"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Magma stuck underground",
+   "src": "L3 slides 28-35",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Two flat sheets",
+     "b": "Magma can harden between or across rock layers.",
+     "pts": [
+      [
+       "Sill",
+       "lies between the layers: <b>concordant</b>"
+      ],
+      [
+       "Dike",
+       "cuts across the layers: <b>discordant</b>"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "A sill lies {between} the layers, so it is {concordant}. A dike cuts {across} them, so it is {discordant}.",
+     "extra": [
+      "above"
+     ],
+     "why": "Sill is like a sandwich filling. Dike is a diagonal crack."
+    },
+    {
+     "t": "learn",
+     "h": "Two big bodies",
+     "pts": [
+      [
+       "Batholith",
+       "a huge mass deep in the crust, often granite"
+      ],
+      [
+       "Laccolith",
+       "concordant. Pushes the layers up like a mushroom cap, with a flat base"
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Find the four bodies. Magma is the strong colour.",
+     "art": "bodies",
+     "spots": [
+      [
+       "Laccolith",
+       22.2,
+       45
+      ],
+      [
+       "Dike",
+       57.5,
+       38
+      ],
+      [
+       "Sill",
+       82.5,
+       49.8
+      ],
+      [
+       "Batholith",
+       49,
+       89
+      ]
+     ],
+     "why": "The sill follows the layers. The dike cuts them. The laccolith bends them up. The batholith is the huge one below."
+    },
+    {
+     "t": "learn",
+     "h": "Two more names",
+     "pts": [
+      [
+       "Stock",
+       "like a batholith but smaller. Discordant"
+      ],
+      [
+       "Lopolith",
+       "a big bowl with a sunken middle. Concordant"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Follows the layers or cuts them?",
+     "bins": [
+      "Concordant",
+      "Discordant"
+     ],
+     "items": [
+      [
+       "Sill",
+       0
+      ],
+      [
+       "Dike",
+       1
+      ],
+      [
+       "Laccolith",
+       0
+      ],
+      [
+       "Stock",
+       1
+      ],
+      [
+       "Lopolith",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "title": "Volcanoes and what they throw",
+   "src": "L3 slides 16-17 and 36-43",
+   "items": [
+    {
+     "t": "learn",
+     "h": "The lava makes the shape",
+     "pts": [
+      [
+       "Shield volcano",
+       "runny basalt: wide with gentle slopes"
+      ],
+      [
+       "Stratovolcano",
+       "steep, built from layers of lava and ash, often andesite"
+      ],
+      [
+       "Lava dome",
+       "very sticky lava piles up, often rhyolite"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the volcano to its clue.",
+     "pairs": [
+      [
+       "Shield volcano",
+       "Runny lava, gentle slopes"
+      ],
+      [
+       "Stratovolcano",
+       "Layers of lava and ash"
+      ],
+      [
+       "Lava dome",
+       "Very sticky lava piled up"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "A hill and a hole",
+     "pts": [
+      [
+       "Cinder cone",
+       "a steep hill of loose pieces thrown out by the volcano"
+      ],
+      [
+       "Caldera",
+       "a big hollow. The magma left and the ground collapsed"
+      ]
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "Two are true. Find the false one.",
+     "true": [
+      "A cinder cone is a hill of loose pieces.",
+      "A shield volcano has gentle slopes."
+     ],
+     "lie": "A caldera is a steep hill of sticky lava.",
+     "why": "A caldera is a big hollow, left when the ground collapsed."
+    },
+    {
+     "t": "learn",
+     "h": "Two lava shapes",
+     "pts": [
+      [
+       "Pillow lava",
+       "round lumps. The lava erupted under water"
+      ],
+      [
+       "Columnar jointing",
+       "many-sided columns. The rock shrank while it cooled"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "Pillow lava tells you it erupted under {water}. Columns form because the rock {shrinks} while it cools.",
+     "extra": [
+      "sand",
+      "grows"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Pieces by size",
+     "pts": [
+      [
+       "Ash",
+       "under 2 mm, makes the rock tuff"
+      ],
+      [
+       "Lapilli",
+       "2 to 64 mm, makes lapillistone"
+      ],
+      [
+       "Blocks and bombs",
+       "over 64 mm, make volcanic breccia or agglomerate"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "Ash is smaller than {2} mm and makes the rock {tuff}. Blocks and bombs are larger than {64} mm.",
+     "extra": [
+      "100",
+      "basalt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "sort",
+     "q": "Felsic or mafic?",
+     "bins": [
+      "Felsic",
+      "Mafic"
+     ],
+     "items": [
+      [
+       "Granite",
+       0
+      ],
+      [
+       "Basalt",
+       1
+      ],
+      [
+       "Very viscous",
+       0
+      ],
+      [
+       "Runny",
+       1
+      ],
+      [
+       "Rhyolite",
+       0
+      ],
+      [
+       "Gabbro",
+       1
+      ],
+      [
+       "Much silica",
+       0
+      ],
+      [
+       "Little silica",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What is the volcanic twin of gabbro?",
+     "a": "Basalt",
+     "hint": "Dark and mafic"
+    },
+    {
+     "t": "type",
+     "q": "Which flat body cuts across the layers?",
+     "a": "Dike",
+     "alt": [
+      "dyke",
+      "dikes",
+      "dykes"
+     ],
+     "hint": "It is discordant"
+    },
+    {
+     "t": "label",
+     "q": "Name the four bodies again.",
+     "art": "bodies",
+     "spots": [
+      [
+       "Laccolith",
+       22.2,
+       45
+      ],
+      [
+       "Dike",
+       57.5,
+       38
+      ],
+      [
+       "Sill",
+       82.5,
+       49.8
+      ],
+      [
+       "Batholith",
+       49,
+       89
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the texture to its clue.",
+     "pairs": [
+      [
+       "Phaneritic",
+       "Slow cooling, crystals you can see"
+      ],
+      [
+       "Aphanitic",
+       "Fast cooling, crystals too small to see"
+      ],
+      [
+       "Glassy",
+       "No crystals at all"
+      ],
+      [
+       "Vesicular",
+       "Holes from gas bubbles"
+      ]
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Volcanic pieces. Smallest first.",
+     "items": [
+      "Ash",
+      "Lapilli",
+      "Blocks and bombs"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which volcano type is wide with gentle slopes and runny basalt?",
+     "a": "Shield volcano",
+     "alt": [
+      "shield",
+      "shield volcanoes"
+     ],
+     "hint": "Named after something a knight carries"
+    },
+    {
+     "t": "pick",
+     "q": "Which magma is the most explosive?",
+     "a": "Felsic",
+     "w": [
+      "Mafic",
+      "Ultramafic"
+     ],
+     "why": "It is sticky and full of gas."
+    },
+    {
+     "t": "type",
+     "q": "What is another word for intrusive rock, cooled slowly underground?",
+     "a": "Plutonic",
+     "alt": [
+      "plutonic rock"
+     ],
+     "hint": "The opposite of volcanic"
+    }
+   ]
+  }
+ ]
+}

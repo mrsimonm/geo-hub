@@ -1,0 +1,732 @@
+{
+ "id": "u04",
+ "title": "Metamorphic rocks",
+ "big": "A solid rock gets heated or squeezed and turns into a new rock without melting.",
+ "words": {
+  "bread": "Food baked from flour and water.",
+  "climb": "Go up step by step.",
+  "diver": "A person who swims under water.",
+  "dough": "Soft mix of flour and water before baking.",
+  "hands": "The parts of your body you hold things with.",
+  "oven": "The hot box in a kitchen for baking.",
+  "pressing": "Pushing hard.",
+  "shine": "A soft light you see on a smooth surface.",
+  "sponge": "A soft thing full of holes, used for washing.",
+  "unchanged": "Still the same as before."
+ },
+ "art": {
+  "aureole": "<svg viewBox='0 0 320 210'><rect x='4' y='14' width='312' height='192' rx='8' fill='var(--soft)' stroke='var(--line)' stroke-width='2'/><path d='M4 48 L316 48' stroke='var(--line)' stroke-width='2'/><path d='M4 82 L316 82' stroke='var(--line)' stroke-width='2'/><path d='M4 116 L316 116' stroke='var(--line)' stroke-width='2'/><path d='M4 150 L316 150' stroke='var(--line)' stroke-width='2'/><path d='M4 184 L316 184' stroke='var(--line)' stroke-width='2'/><path d='M70 206 C70 110 105 62 160 62 C215 62 250 110 250 206 Z' fill='var(--teach-soft)' stroke='var(--teach)' stroke-width='2' stroke-dasharray='5 4'/><path d='M108 206 C108 150 128 112 160 112 C192 112 212 150 212 206 Z' fill='var(--trap)' stroke='var(--trap)' stroke-width='2'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "What changes a rock",
+   "src": "L5 slides 2-8",
+   "items": [
+    {
+     "t": "learn",
+     "h": "The three key things",
+     "b": "The teacher asks for these three. Think of baking bread.",
+     "pts": [
+      [
+       "Protolith",
+       "the original rock: the dough"
+      ],
+      [
+       "Temperature",
+       "the heat: the oven"
+      ],
+      [
+       "Pressure",
+       "the squeeze: your hands pressing"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the bread to the rock.",
+     "pairs": [
+      [
+       "The dough",
+       "Protolith"
+      ],
+      [
+       "The oven",
+       "Temperature"
+      ],
+      [
+       "Your hands pressing",
+       "Pressure"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three kinds of push",
+     "pts": [
+      [
+       "Lithostatic",
+       "the same from every side, like a diver deep in water"
+      ],
+      [
+       "Directed",
+       "stronger from one direction, like a sponge between two hands"
+      ],
+      [
+       "Shear",
+       "sliding sideways, like a deck of cards"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the push to its picture.",
+     "pairs": [
+      [
+       "Lithostatic pressure",
+       "A diver deep in water"
+      ],
+      [
+       "Directed pressure",
+       "A sponge squeezed between two hands"
+      ],
+      [
+       "Shear stress",
+       "A deck of cards sliding sideways"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Where pressure comes from",
+     "pts": [
+      [
+       "Burial",
+       "new layers pile up on top. Gives lithostatic pressure"
+      ],
+      [
+       "Tectonics",
+       "moving plates drag rock deeper. Also gives directed pressure and shear"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "{Burial} means new layers pile up on top. With {tectonics}, moving plates drag the rock deeper and add {directed} pressure too.",
+     "extra": [
+      "Weathering",
+      "cooling"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Where the heat comes from",
+   "src": "L5 slides 9-17",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Deeper is hotter",
+     "b": "Every kilometre down, it gets about 25 to 30 °C hotter. This is the <b>geothermal gradient</b>."
+    },
+    {
+     "t": "fill",
+     "q": "One {kilometre} deeper it is about {25 to 30} °C hotter.",
+     "extra": [
+      "metre",
+      "2 to 3"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Baked by magma",
+     "b": "Hot magma heats the rock around it. The baked zone is called the contact <b>aureole</b>. Here there is heat but no directed pressure."
+    },
+    {
+     "t": "label",
+     "q": "Find the three zones around the magma.",
+     "art": "aureole",
+     "spots": [
+      [
+       "Magma",
+       50,
+       79
+      ],
+      [
+       "Aureole",
+       50,
+       41
+      ],
+      [
+       "Unchanged rock",
+       11,
+       31
+      ]
+     ],
+     "why": "The aureole is the ring of rock right next to the magma."
+    },
+    {
+     "t": "learn",
+     "h": "How strongly was it changed?",
+     "b": "That is the <b>grade</b>: low, medium or high. You read it from the <b>minerals</b> in the rock."
+    },
+    {
+     "t": "lie",
+     "q": "Find the false one.",
+     "true": [
+      "Grade tells how strongly a rock was changed.",
+      "Grade is read from the minerals in the rock."
+     ],
+     "lie": "Grade tells how old a rock is.",
+     "why": "Grade is about heat and pressure, not about age."
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "The mud ladder",
+   "src": "L5 slides 19-22, 27-28 and 45-48",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Mud gets cooked",
+     "b": "The more heat and pressure, the higher the grade.",
+     "pts": [
+      [
+       "Slate",
+       "low grade, splits into flat sheets"
+      ],
+      [
+       "Phyllite",
+       "a bit more, silky shine"
+      ],
+      [
+       "Schist",
+       "medium grade, wavy, often with red garnet crystals"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the rock to its look.",
+     "pairs": [
+      [
+       "Slate",
+       "Splits into flat sheets"
+      ],
+      [
+       "Phyllite",
+       "Silky shine"
+      ],
+      [
+       "Schist",
+       "Wavy, often with garnets"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The top of the ladder",
+     "pts": [
+      [
+       "Gneiss",
+       "high grade, light and dark bands"
+      ],
+      [
+       "Migmatite",
+       "so hot that it partly melted"
+      ]
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Climb the ladder. Lowest grade first.",
+     "items": [
+      "Slate",
+      "Phyllite",
+      "Schist",
+      "Gneiss",
+      "Migmatite"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The bottom of the ladder",
+     "b": "First comes <b>mudstone</b>, then <b>shale</b>. Both are still sedimentary. <b>Slate</b> is the first metamorphic rock.<br>Trick: <b>M</b>y <b>S</b>ister <b>S</b>ings <b>P</b>op <b>S</b>ongs <b>G</b>reat <b>M</b>orning."
+    },
+    {
+     "t": "sort",
+     "q": "Already metamorphic or not yet?",
+     "bins": [
+      "Still sedimentary",
+      "Metamorphic"
+     ],
+     "items": [
+      [
+       "Shale",
+       0
+      ],
+      [
+       "Slate",
+       1
+      ],
+      [
+       "Mudstone",
+       0
+      ],
+      [
+       "Schist",
+       1
+      ],
+      [
+       "Gneiss",
+       1
+      ],
+      [
+       "Phyllite",
+       1
+      ]
+     ],
+     "why": "Shale and slate look alike as words. Only slate is metamorphic."
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Layers and parents",
+   "src": "L5 slides 19-24, 29-30, 39-41 and 49-52",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Layered or not",
+     "pts": [
+      [
+       "Foliated",
+       "directed pressure lined up the minerals, so it looks layered: slate, schist, gneiss"
+      ],
+      [
+       "Non-foliated",
+       "no layers: hornfels, marble, quartzite"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Foliated or non-foliated?",
+     "bins": [
+      "Foliated",
+      "Non-foliated"
+     ],
+     "items": [
+      [
+       "Slate",
+       0
+      ],
+      [
+       "Marble",
+       1
+      ],
+      [
+       "Gneiss",
+       0
+      ],
+      [
+       "Hornfels",
+       1
+      ],
+      [
+       "Schist",
+       0
+      ],
+      [
+       "Quartzite",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Why no layers?",
+     "pts": [
+      [
+       "Hornfels",
+       "baked next to magma, no directed pressure"
+      ],
+      [
+       "Marble and quartzite",
+       "no flat sheet minerals that could line up"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "What was missing?",
+     "bins": [
+      "No directed pressure",
+      "No sheet minerals"
+     ],
+     "items": [
+      [
+       "Hornfels",
+       0
+      ],
+      [
+       "Marble",
+       1
+      ],
+      [
+       "Quartzite",
+       1
+      ],
+      [
+       "Baked next to magma",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Sedimentary parents",
+     "pts": [
+      [
+       "Sandstone",
+       "becomes quartzite"
+      ],
+      [
+       "Limestone",
+       "becomes marble"
+      ],
+      [
+       "Mudstone",
+       "becomes slate, and at high grade <b>paragneiss</b>"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the parent rock to its metamorphic rock.",
+     "pairs": [
+      [
+       "Sandstone",
+       "Quartzite"
+      ],
+      [
+       "Limestone",
+       "Marble"
+      ],
+      [
+       "Mudstone",
+       "Slate"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Igneous parents",
+     "pts": [
+      [
+       "Granite",
+       "becomes <b>orthogneiss</b>"
+      ],
+      [
+       "Basalt",
+       "becomes greenschist"
+      ],
+      [
+       "Peridotite",
+       "becomes serpentinite"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the parent rock. There are two gneisses.",
+     "pairs": [
+      [
+       "Granite",
+       "Orthogneiss"
+      ],
+      [
+       "Mudstone",
+       "Paragneiss"
+      ],
+      [
+       "Basalt",
+       "Greenschist"
+      ],
+      [
+       "Peridotite",
+       "Serpentinite"
+      ]
+     ],
+     "why": "Ortho has an igneous parent, para a sedimentary one."
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "title": "Three places, three rock sets",
+   "src": "L5 slides 32-38",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Where does it happen?",
+     "pts": [
+      [
+       "Contact",
+       "next to hot magma: low pressure, much heat"
+      ],
+      [
+       "Regional",
+       "in growing mountain belts: medium pressure and heat"
+      ],
+      [
+       "Subduction",
+       "one plate dives under another: high pressure, little heat"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which setting is it?",
+     "bins": [
+      "Contact",
+      "Regional",
+      "Subduction"
+     ],
+     "items": [
+      [
+       "Next to hot magma",
+       0
+      ],
+      [
+       "A growing mountain belt",
+       1
+      ],
+      [
+       "A plate dives under another",
+       2
+      ],
+      [
+       "Low pressure, much heat",
+       0
+      ],
+      [
+       "High pressure, little heat",
+       2
+      ],
+      [
+       "Medium pressure and heat",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Why is the diving plate cool?",
+     "b": "It dives fast. The pressure rises quickly, but the cold plate has no time to heat up."
+    },
+    {
+     "t": "fill",
+     "q": "The plate dives {fast}. The {pressure} rises quickly, but the plate stays {cold}.",
+     "extra": [
+      "slowly",
+      "hot"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Facies: the set that fits the place",
+     "b": "A <b>facies</b> is a set of minerals that shows a certain pressure and temperature.",
+     "pts": [
+      [
+       "Contact",
+       "hornfels"
+      ],
+      [
+       "Regional",
+       "greenschist, then amphibolite, then granulite"
+      ],
+      [
+       "Subduction",
+       "blueschist, then eclogite"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which setting makes it?",
+     "bins": [
+      "Contact",
+      "Regional",
+      "Subduction"
+     ],
+     "items": [
+      [
+       "Hornfels",
+       0
+      ],
+      [
+       "Greenschist",
+       1
+      ],
+      [
+       "Blueschist",
+       2
+      ],
+      [
+       "Amphibolite",
+       1
+      ],
+      [
+       "Eclogite",
+       2
+      ],
+      [
+       "Granulite",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "order",
+     "q": "The whole mud ladder. Start with the mud.",
+     "items": [
+      "Mudstone",
+      "Shale",
+      "Slate",
+      "Phyllite",
+      "Schist",
+      "Gneiss",
+      "Migmatite"
+     ],
+     "why": "My Sister Sings Pop Songs Great Morning."
+    },
+    {
+     "t": "type",
+     "q": "What is the original rock called, before it was changed?",
+     "a": "Protolith",
+     "alt": [
+      "protoliths",
+      "parent rock"
+     ],
+     "hint": "It is the dough in the bread picture"
+    },
+    {
+     "t": "sort",
+     "q": "Foliated or non-foliated?",
+     "bins": [
+      "Foliated",
+      "Non-foliated"
+     ],
+     "items": [
+      [
+       "Hornfels",
+       1
+      ],
+      [
+       "Schist",
+       0
+      ],
+      [
+       "Marble",
+       1
+      ],
+      [
+       "Slate",
+       0
+      ],
+      [
+       "Quartzite",
+       1
+      ],
+      [
+       "Gneiss",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Limestone is heated and squeezed. Which rock forms?",
+     "a": "Marble",
+     "hint": "It has no layers"
+    },
+    {
+     "t": "type",
+     "q": "What is the baked zone around magma called?",
+     "a": "Aureole",
+     "alt": [
+      "contact aureole",
+      "aureola"
+     ],
+     "hint": "Hornfels forms there"
+    },
+    {
+     "t": "label",
+     "q": "Find the three zones around the magma again.",
+     "art": "aureole",
+     "spots": [
+      [
+       "Magma",
+       50,
+       79
+      ],
+      [
+       "Aureole",
+       50,
+       41
+      ],
+      [
+       "Unchanged rock",
+       11,
+       31
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the setting to its facies.",
+     "pairs": [
+      [
+       "Contact",
+       "Hornfels"
+      ],
+      [
+       "Regional",
+       "Greenschist"
+      ],
+      [
+       "Subduction",
+       "Blueschist"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which metamorphic rock forms from sandstone?",
+     "a": "Quartzite",
+     "hint": "Named after its main mineral"
+    },
+    {
+     "t": "lie",
+     "q": "Find the false one.",
+     "true": [
+      "Orthogneiss has an igneous parent.",
+      "Shale is still a sedimentary rock."
+     ],
+     "lie": "Greenschist forms from mud.",
+     "why": "Greenschist forms from basalt, even though its name has schist in it."
+    }
+   ]
+  }
+ ]
+}

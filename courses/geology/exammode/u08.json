@@ -1,0 +1,523 @@
+{
+ "id": "u08",
+ "title": "Plates",
+ "big": "The outer shell of the Earth is broken into moving plates. Most of the action is at their edges.",
+ "words": {
+  "centimetres": "100 of them make one metre.",
+  "crash": "When two things move into each other.",
+  "crashed": "Moved into each other.",
+  "plume": "Something that rises in a column, like smoke.",
+  "slid": "Moved along a surface."
+ },
+ "art": {
+  "plates": "<svg viewBox='0 0 320 150'><rect x='6' y='45' width='46' height='14' fill='var(--ana-soft)' stroke='var(--ink)' stroke-width='1.5'/><polygon points='52,45 64,50 98,118 84,122 52,59' fill='var(--ana-soft)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><polygon points='58,38 100,38 100,66 74,66' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><line x1='10' y1='28' x2='27' y2='28' stroke='var(--trap)' stroke-width='3.5'/><polygon points='36,28 27,34 27,22' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/><line x1='98' y1='24' x2='81' y2='24' stroke='var(--trap)' stroke-width='3.5'/><polygon points='72,24 81,18 81,30' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/><rect x='118' y='36' width='38' height='84' fill='var(--ana-soft)' stroke='var(--ink)' stroke-width='1.5'/><rect x='158' y='36' width='38' height='84' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='1.5'/><line x1='137' y1='95' x2='137' y2='64' stroke='var(--trap)' stroke-width='3.5'/><polygon points='137,55 143,64 131,64' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/><line x1='177' y1='60' x2='177' y2='91' stroke='var(--trap)' stroke-width='3.5'/><polygon points='177,100 171,91 183,91' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/><polygon points='255,112 263,60 271,112' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/><rect x='216' y='46' width='42' height='16' fill='var(--ana-soft)' stroke='var(--ink)' stroke-width='1.5'/><rect x='268' y='46' width='42' height='16' fill='var(--ana-soft)' stroke='var(--ink)' stroke-width='1.5'/><line x1='246' y1='30' x2='229' y2='30' stroke='var(--trap)' stroke-width='3.5'/><polygon points='220,30 229,24 229,36' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/><line x1='280' y1='30' x2='297' y2='30' stroke='var(--trap)' stroke-width='3.5'/><polygon points='306,30 297,36 297,24' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/></svg>",
+  "subduct": "<svg viewBox='0 0 320 200'><rect x='0' y='70' width='320' height='130' fill='var(--trap-soft)' stroke='var(--trap-soft)' stroke-width='0'/><rect x='0' y='56' width='150' height='20' fill='var(--acc-soft)' stroke='var(--acc-soft)' stroke-width='0'/><polygon points='150,60 176,46 200,42 218,18 232,18 250,42 320,44 320,104 196,104' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><line x1='225' y1='20' x2='225' y2='104' stroke='var(--trap)' stroke-width='4'/><line x1='225' y1='104' x2='216' y2='122' stroke='var(--trap)' stroke-width='4'/><polygon points='0,76 150,76 178,92 262,186 240,198 162,110 142,98 0,98' fill='var(--ana-soft)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><line x1='35' y1='46' x2='66' y2='46' stroke='var(--trap)' stroke-width='3.5'/><polygon points='75,46 66,52 66,40' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "Moving plates",
+   "src": "L7 slides 26 to 29",
+   "items": [
+    {
+     "t": "learn",
+     "h": "A broken shell",
+     "b": "The rigid lithosphere is broken into <b>plates</b>. They float on the plastic asthenosphere. They move a few centimetres a year, about as fast as your fingernails grow. We measure it with GPS."
+    },
+    {
+     "t": "fill",
+     "q": "Plates are pieces of the {lithosphere}. They float on the {asthenosphere} and move a few {centimetres} a year.",
+     "extra": [
+      "kilometres",
+      "inner core"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The engine",
+     "b": "The mantle turns like a slow pot of soup. Rock heated near the core gets lighter and <b>rises</b>. Near the surface it cools and <b>sinks</b>. This loop is called <b>convection</b>."
+    },
+    {
+     "t": "order",
+     "q": "Start next to the core. What happens to the rock?",
+     "items": [
+      "It is heated near the core",
+      "It gets lighter",
+      "It rises",
+      "It cools near the surface",
+      "It sinks again"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three kinds of plate edge",
+     "b": "A <b>plate boundary</b> is the edge between two plates.",
+     "pts": [
+      [
+       "Divergent",
+       "plates move apart (tension)"
+      ],
+      [
+       "Convergent",
+       "plates move together (compression)"
+      ],
+      [
+       "Transform",
+       "plates slide past each other (shear)"
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Which plate boundary is it? The middle picture is seen from above.",
+     "art": "plates",
+     "spots": [
+      [
+       "Convergent",
+       16,
+       90
+      ],
+      [
+       "Transform",
+       49,
+       10
+      ],
+      [
+       "Divergent",
+       82,
+       90
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the boundary with its stress.",
+     "pairs": [
+      [
+       "Divergent",
+       "Tension"
+      ],
+      [
+       "Convergent",
+       "Compression"
+      ],
+      [
+       "Transform",
+       "Shear"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Apart, sideways or on its own",
+   "src": "L7 slides 30, 31 and 38, and the teacher on hotspots",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Plates move apart",
+     "b": "The mantle melts below. This gives basalt and gabbro.",
+     "pts": [
+      [
+       "On a continent",
+       "a <b>rift valley</b>: East Africa, Eger Rift in Czechia"
+      ],
+      [
+       "In the ocean",
+       "a <b>mid-ocean ridge</b> with new crust: Atlantic, East Pacific"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Where are the plates moving apart?",
+     "bins": [
+      "On a continent",
+      "In the ocean"
+     ],
+     "items": [
+      [
+       "Rift valley",
+       0
+      ],
+      [
+       "Mid-ocean ridge",
+       1
+      ],
+      [
+       "Eger, Czechia",
+       0
+      ],
+      [
+       "New oceanic crust",
+       1
+      ],
+      [
+       "East Africa",
+       0
+      ],
+      [
+       "East Pacific",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Plates slide past",
+     "b": "A <b>transform</b> boundary has <b>strike-slip faults</b> and strong <b>earthquakes</b>. There is almost no magma. Example: the San Andreas Fault in California."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false for a transform boundary.",
+     "true": [
+      "It has earthquakes",
+      "It has strike-slip faults"
+     ],
+     "lie": "It has many volcanoes",
+     "why": "Almost no magma rises at a transform boundary."
+    },
+    {
+     "t": "learn",
+     "h": "Volcanoes far from any boundary",
+     "b": "A <b>hotspot</b> lies in the middle of a plate. A <b>mantle plume</b> brings hot rock up from deep in the mantle. Example: Hawaii."
+    },
+    {
+     "t": "match",
+     "q": "Match the place with its type.",
+     "pairs": [
+      [
+       "Hawaii",
+       "Hotspot"
+      ],
+      [
+       "San Andreas Fault",
+       "Transform boundary"
+      ],
+      [
+       "Middle of the Atlantic",
+       "Divergent boundary in the ocean"
+      ],
+      [
+       "East Africa",
+       "Rift on a continent"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Plates that crash",
+   "src": "L7 slides 32 to 37",
+   "items": [
+    {
+     "t": "learn",
+     "h": "The heavy plate sinks",
+     "b": "An oceanic plate is denser (heavier) than a continental plate. When they meet, the oceanic plate slides down into the mantle. This is <b>subduction</b>."
+    },
+    {
+     "t": "fill",
+     "q": "When ocean meets continent, the {oceanic} plate sinks because it is {denser}. This is called {subduction}.",
+     "extra": [
+      "continental",
+      "lighter"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three crashes, three results",
+     "pts": [
+      [
+       "Ocean + ocean",
+       "an <b>island arc</b>: a chain of volcanic islands"
+      ],
+      [
+       "Ocean + continent",
+       "a <b>continental arc</b>: volcanoes on land, like the Andes"
+      ],
+      [
+       "Continent + continent",
+       "a <b>mountain belt</b>, like the Himalayas"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "What forms?",
+     "pairs": [
+      [
+       "Ocean + ocean",
+       "Island arc"
+      ],
+      [
+       "Ocean + continent",
+       "Continental arc, like the Andes"
+      ],
+      [
+       "Continent + continent",
+       "Mountain belt, like the Himalayas"
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Ocean meets continent. Find the parts.",
+     "art": "subduct",
+     "spots": [
+      [
+       "Oceanic plate",
+       22,
+       43
+      ],
+      [
+       "Continental plate",
+       76,
+       37
+      ],
+      [
+       "Volcano",
+       70,
+       11
+      ],
+      [
+       "Mantle",
+       22,
+       75
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The subduction factory",
+     "b": "Three things happen above and in the sinking plate.",
+     "pts": [
+      [
+       "Magma",
+       "mostly <b>andesite</b> volcanoes, big plutons below"
+      ],
+      [
+       "Metamorphism",
+       "high pressure makes blueschist and eclogite"
+      ],
+      [
+       "Earthquakes",
+       "they follow the sinking plate"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Subduction, or a crash of two continents?",
+     "bins": [
+      "Subduction",
+      "Two continents crash"
+     ],
+     "items": [
+      [
+       "Andesite volcanoes",
+       0
+      ],
+      [
+       "The Himalayas",
+       1
+      ],
+      [
+       "Island arc",
+       0
+      ],
+      [
+       "Continent + continent",
+       1
+      ],
+      [
+       "The Andes",
+       0
+      ],
+      [
+       "Blueschist and eclogite",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "The life of an ocean",
+   "src": "L7 slide 40",
+   "items": [
+    {
+     "t": "learn",
+     "h": "An ocean opens",
+     "b": "The <b>Wilson cycle</b> is the opening and closing of oceans, again and again. First it opens.",
+     "pts": [
+      [
+       "East Africa",
+       "a rift: the continent splits"
+      ],
+      [
+       "Red Sea",
+       "a young, narrow ocean"
+      ],
+      [
+       "Atlantic",
+       "a wide ocean with a ridge"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "How old is this ocean?",
+     "pairs": [
+      [
+       "East Africa",
+       "Only a rift, no ocean yet"
+      ],
+      [
+       "Red Sea",
+       "Young and narrow"
+      ],
+      [
+       "Atlantic",
+       "Wide, with a ridge"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "An ocean closes",
+     "b": "Later <b>subduction</b> starts and the ocean shrinks. In the end two continents <b>collide</b> and mountains rise. Then a new rift can open. One cycle takes hundreds of millions of years."
+    },
+    {
+     "t": "order",
+     "q": "Start with a continent that splits.",
+     "items": [
+      "Rift in a continent",
+      "Young, narrow ocean",
+      "Wide ocean",
+      "Subduction shrinks the ocean",
+      "Two continents collide"
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "The Wilson cycle is the opening and {closing} of {oceans}. It takes hundreds of {millions} of years.",
+     "extra": [
+      "volcanoes",
+      "thousands"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "label",
+     "q": "Which plate boundary is it? The middle picture is seen from above.",
+     "art": "plates",
+     "spots": [
+      [
+       "Convergent",
+       16,
+       90
+      ],
+      [
+       "Transform",
+       49,
+       10
+      ],
+      [
+       "Divergent",
+       82,
+       90
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "An oceanic plate slides down into the mantle. What is this called?",
+     "a": "Subduction"
+    },
+    {
+     "t": "match",
+     "q": "What do you find there?",
+     "pairs": [
+      [
+       "Divergent boundary in the ocean",
+       "Mid-ocean ridge"
+      ],
+      [
+       "Transform boundary",
+       "Strike-slip fault"
+      ],
+      [
+       "Ocean + ocean",
+       "Island arc"
+      ],
+      [
+       "Continent + continent",
+       "Mountain belt"
+      ],
+      [
+       "Hotspot",
+       "Volcano in the middle of a plate"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What is the slow loop of hot and cold rock in the mantle called?",
+     "a": "Convection",
+     "alt": [
+      "mantle convection"
+     ]
+    },
+    {
+     "t": "order",
+     "q": "The Wilson cycle. Start with the rift.",
+     "items": [
+      "Rift in a continent",
+      "Young, narrow ocean",
+      "Wide ocean",
+      "Subduction shrinks the ocean",
+      "Two continents collide"
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false?",
+     "true": [
+      "Plates move only a few centimetres in one year",
+      "GPS is used to measure how fast the plates move"
+     ],
+     "lie": "The continental plate sinks, not the oceanic one",
+     "why": "The oceanic plate sinks, because it is denser."
+    },
+    {
+     "t": "type",
+     "q": "Plates move apart. What is this kind of boundary called?",
+     "a": "Divergent",
+     "alt": [
+      "divergent boundary",
+      "divergent plate boundary"
+     ]
+    },
+    {
+     "t": "pick",
+     "q": "How did the Andes form?",
+     "a": "Subduction under a continent",
+     "w": [
+      "A crash between two continents",
+      "A hotspot in the middle of a plate",
+      "Two plates that slid sideways"
+     ]
+    }
+   ]
+  }
+ ]
+}

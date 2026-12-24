@@ -1,0 +1,647 @@
+{
+ "id": "u07",
+ "title": "Bending and breaking",
+ "big": "Push, pull or slide a rock and it changes. Cold rock breaks, hot rock bends.",
+ "words": {
+  "chocolate": "Here: a bar of hard, cold chocolate.",
+  "ruler": "A flat plastic tool for measuring length.",
+  "sloping": "Not flat and not straight up.",
+  "snaps": "What a dry stick does when you push it too far."
+ },
+ "art": {
+  "stress": "<svg viewBox='0 0 320 120'><rect x='35' y='35' width='40' height='50' fill='var(--soft)' stroke='var(--ink)' stroke-width='1.5'/><line x1='35' y1='51.7' x2='75' y2='51.7' stroke='var(--mute)' stroke-width='1.5'/><line x1='35' y1='68.3' x2='75' y2='68.3' stroke='var(--mute)' stroke-width='1.5'/><line x1='8' y1='60' x2='22' y2='60' stroke='var(--trap)' stroke-width='3.5'/><polygon points='31,60 22,66 22,54' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/><line x1='102' y1='60' x2='88' y2='60' stroke='var(--trap)' stroke-width='3.5'/><polygon points='79,60 88,54 88,66' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/><rect x='130' y='34' width='60' height='25' fill='var(--soft)' stroke='var(--ink)' stroke-width='1.5'/><rect x='130' y='61' width='60' height='25' fill='var(--soft)' stroke='var(--ink)' stroke-width='1.5'/><line x1='138' y1='22' x2='173' y2='22' stroke='var(--trap)' stroke-width='3.5'/><polygon points='182,22 173,28 173,16' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/><line x1='182' y1='98' x2='147' y2='98' stroke='var(--trap)' stroke-width='3.5'/><polygon points='138,98 147,92 147,104' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/><rect x='245' y='35' width='40' height='50' fill='var(--soft)' stroke='var(--ink)' stroke-width='1.5'/><line x1='245' y1='51.7' x2='285' y2='51.7' stroke='var(--mute)' stroke-width='1.5'/><line x1='245' y1='68.3' x2='285' y2='68.3' stroke='var(--mute)' stroke-width='1.5'/><line x1='241' y1='60' x2='227' y2='60' stroke='var(--trap)' stroke-width='3.5'/><polygon points='218,60 227,54 227,66' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/><line x1='289' y1='60' x2='303' y2='60' stroke='var(--trap)' stroke-width='3.5'/><polygon points='312,60 303,66 303,54' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/></svg>",
+  "cracks": "<svg viewBox='0 0 320 140'><rect x='10' y='25' width='44' height='22.5' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='10' y='47.5' width='44' height='22.5' fill='var(--teach-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='10' y='70' width='44' height='22.5' fill='var(--ok-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='10' y='92.5' width='44' height='22.5' fill='var(--trap-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='54' y='43' width='44' height='22.5' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='54' y='65.5' width='44' height='22.5' fill='var(--teach-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='54' y='88' width='44' height='22.5' fill='var(--ok-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='54' y='110.5' width='44' height='22.5' fill='var(--trap-soft)' stroke='var(--mute)' stroke-width='1'/><line x1='54' y1='18' x2='54' y2='138' stroke='var(--ink)' stroke-width='3'/><rect x='115' y='25' width='40' height='22.5' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='115' y='47.5' width='40' height='22.5' fill='var(--teach-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='115' y='70' width='40' height='22.5' fill='var(--ok-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='115' y='92.5' width='40' height='22.5' fill='var(--trap-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='167' y='25' width='40' height='22.5' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='167' y='47.5' width='40' height='22.5' fill='var(--teach-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='167' y='70' width='40' height='22.5' fill='var(--ok-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='167' y='92.5' width='40' height='22.5' fill='var(--trap-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='155' y='25' width='12' height='90' fill='var(--card)' stroke='var(--ink)' stroke-width='1.5'/><polygon points='155,28 163,32 155,36' fill='var(--mute)' stroke='var(--mute)' stroke-width='0.5' stroke-linejoin='round'/><polygon points='167,33 159,37 167,41' fill='var(--mute)' stroke='var(--mute)' stroke-width='0.5' stroke-linejoin='round'/><polygon points='155,42 163,46 155,50' fill='var(--mute)' stroke='var(--mute)' stroke-width='0.5' stroke-linejoin='round'/><polygon points='167,47 159,51 167,55' fill='var(--mute)' stroke='var(--mute)' stroke-width='0.5' stroke-linejoin='round'/><polygon points='155,56 163,60 155,64' fill='var(--mute)' stroke='var(--mute)' stroke-width='0.5' stroke-linejoin='round'/><polygon points='167,61 159,65 167,69' fill='var(--mute)' stroke='var(--mute)' stroke-width='0.5' stroke-linejoin='round'/><polygon points='155,70 163,74 155,78' fill='var(--mute)' stroke='var(--mute)' stroke-width='0.5' stroke-linejoin='round'/><polygon points='167,75 159,79 167,83' fill='var(--mute)' stroke='var(--mute)' stroke-width='0.5' stroke-linejoin='round'/><polygon points='155,84 163,88 155,92' fill='var(--mute)' stroke='var(--mute)' stroke-width='0.5' stroke-linejoin='round'/><polygon points='167,89 159,93 167,97' fill='var(--mute)' stroke='var(--mute)' stroke-width='0.5' stroke-linejoin='round'/><polygon points='155,98 163,102 155,106' fill='var(--mute)' stroke='var(--mute)' stroke-width='0.5' stroke-linejoin='round'/><polygon points='167,103 159,107 167,111' fill='var(--mute)' stroke='var(--mute)' stroke-width='0.5' stroke-linejoin='round'/><rect x='222' y='25' width='88' height='22.5' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='222' y='47.5' width='88' height='22.5' fill='var(--teach-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='222' y='70' width='88' height='22.5' fill='var(--ok-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='222' y='92.5' width='88' height='22.5' fill='var(--trap-soft)' stroke='var(--mute)' stroke-width='1'/><line x1='266' y1='18' x2='266' y2='122' stroke='var(--ink)' stroke-width='3'/></svg>",
+  "parts": "<svg viewBox='0 0 320 200'><polygon points='10,40 115,40 137.4,72 10,72' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='10,72 137.4,72 162.6,108 10,108' fill='var(--teach-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='10,108 162.6,108 189.2,146 10,146' fill='var(--ok-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='10,146 189.2,146 216.5,185 10,185' fill='var(--trap-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='136,70 310,70 310,102 158.4,102' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='158.4,102 310,102 310,138 183.6,138' fill='var(--teach-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='183.6,138 310,138 310,176 210.2,176' fill='var(--ok-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='210.2,176 310,176 310,185 216.5,185' fill='var(--trap-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><line x1='110.8' y1='34' x2='216.5' y2='185' stroke='var(--ink)' stroke-width='3'/></svg>",
+  "faults": "<svg viewBox='0 0 320 150'><polygon points='8,40 36,40 44.8,62 8,62' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='8,62 44.8,62 54,85 8,85' fill='var(--teach-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='8,85 54,85 63.2,108 8,108' fill='var(--ok-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='8,108 63.2,108 72,130 8,130' fill='var(--trap-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='29.6,24 100,24 100,46 38.4,46' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='38.4,46 100,46 100,69 47.6,69' fill='var(--teach-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='47.6,69 100,69 100,92 56.8,92' fill='var(--ok-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='56.8,92 100,92 100,130 72,130' fill='var(--trap-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><line x1='27.2' y1='18' x2='72' y2='130' stroke='var(--ink)' stroke-width='3'/><line x1='80' y1='76' x2='80' y2='57' stroke='var(--trap)' stroke-width='3.5'/><polygon points='80,48 86,57 74,57' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/><rect x='115' y='30' width='90' height='45' fill='var(--ok-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='115' y='75' width='90' height='45' fill='var(--ok-soft)' stroke='var(--mute)' stroke-width='1'/><rect x='148' y='30' width='12' height='45' fill='var(--mute)' stroke='var(--mute)' stroke-width='0.5'/><rect x='172' y='75' width='12' height='45' fill='var(--mute)' stroke='var(--mute)' stroke-width='0.5'/><line x1='110' y1='75' x2='210' y2='75' stroke='var(--ink)' stroke-width='3'/><line x1='143' y1='52' x2='129' y2='52' stroke='var(--trap)' stroke-width='3.5'/><polygon points='120,52 129,46 129,58' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/><line x1='189' y1='98' x2='194' y2='98' stroke='var(--trap)' stroke-width='3.5'/><polygon points='203,98 194,104 194,92' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/><polygon points='220,30 248,30 257.6,54 220,54' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='220,54 257.6,54 267.2,78 220,78' fill='var(--teach-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='220,78 267.2,78 277.6,104 220,104' fill='var(--ok-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='220,104 277.6,104 288,130 220,130' fill='var(--trap-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='255.2,48 312,48 312,72 264.8,72' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='264.8,72 312,72 312,96 274.4,96' fill='var(--teach-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='274.4,96 312,96 312,122 284.8,122' fill='var(--ok-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='284.8,122 312,122 312,130 288,130' fill='var(--trap-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><line x1='245.6' y1='24' x2='288' y2='130' stroke='var(--ink)' stroke-width='3'/><line x1='293' y1='66' x2='293' y2='85' stroke='var(--trap)' stroke-width='3.5'/><polygon points='293,94 287,85 299,85' fill='var(--trap)' stroke='var(--trap)' stroke-width='1' stroke-linejoin='round'/></svg>",
+  "folds": "<svg viewBox='0 0 320 190'><polygon points='5,50 15,44 25,38.2 35,32.9 45,28.3 55,24.5 65,21.9 75,20.3 85,20 95,21 105,23.1 115,26.3 125,30.5 135,35.4 145,41 155,47 165,53 175,59 185,64.6 195,69.5 205,73.7 215,76.9 225,79 235,80 245,79.7 255,78.1 265,75.5 275,71.7 285,67.1 295,61.8 305,56 315,50 315,72 305,78 295,83.8 285,89.1 275,93.7 265,97.5 255,100.1 245,101.7 235,102 225,101 215,98.9 205,95.7 195,91.5 185,86.6 175,81 165,75 155,69 145,63 135,57.4 125,52.5 115,48.3 105,45.1 95,43 85,42 75,42.3 65,43.9 55,46.5 45,50.3 35,54.9 25,60.2 15,66 5,72' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='1.2' stroke-linejoin='round'/><polygon points='5,72 15,66 25,60.2 35,54.9 45,50.3 55,46.5 65,43.9 75,42.3 85,42 95,43 105,45.1 115,48.3 125,52.5 135,57.4 145,63 155,69 165,75 175,81 185,86.6 195,91.5 205,95.7 215,98.9 225,101 235,102 245,101.7 255,100.1 265,97.5 275,93.7 285,89.1 295,83.8 305,78 315,72 315,94 305,100 295,105.8 285,111.1 275,115.7 265,119.5 255,122.1 245,123.7 235,124 225,123 215,120.9 205,117.7 195,113.5 185,108.6 175,103 165,97 155,91 145,85 135,79.4 125,74.5 115,70.3 105,67.1 95,65 85,64 75,64.3 65,65.9 55,68.5 45,72.3 35,76.9 25,82.2 15,88 5,94' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='1.2' stroke-linejoin='round'/><polygon points='5,94 15,88 25,82.2 35,76.9 45,72.3 55,68.5 65,65.9 75,64.3 85,64 95,65 105,67.1 115,70.3 125,74.5 135,79.4 145,85 155,91 165,97 175,103 185,108.6 195,113.5 205,117.7 215,120.9 225,123 235,124 245,123.7 255,122.1 265,119.5 275,115.7 285,111.1 295,105.8 305,100 315,94 315,116 305,122 295,127.8 285,133.1 275,137.7 265,141.5 255,144.1 245,145.7 235,146 225,145 215,142.9 205,139.7 195,135.5 185,130.6 175,125 165,119 155,113 145,107 135,101.4 125,96.5 115,92.3 105,89.1 95,87 85,86 75,86.3 65,87.9 55,90.5 45,94.3 35,98.9 25,104.2 15,110 5,116' fill='var(--ok-soft)' stroke='var(--ink)' stroke-width='1.2' stroke-linejoin='round'/><polygon points='5,116 15,110 25,104.2 35,98.9 45,94.3 55,90.5 65,87.9 75,86.3 85,86 95,87 105,89.1 115,92.3 125,96.5 135,101.4 145,107 155,113 165,119 175,125 185,130.6 195,135.5 205,139.7 215,142.9 225,145 235,146 245,145.7 255,144.1 265,141.5 275,137.7 285,133.1 295,127.8 305,122 315,116 315,138 305,144 295,149.8 285,155.1 275,159.7 265,163.5 255,166.1 245,167.7 235,168 225,167 215,164.9 205,161.7 195,157.5 185,152.6 175,147 165,141 155,135 145,129 135,123.4 125,118.5 115,114.3 105,111.1 95,109 85,108 75,108.3 65,109.9 55,112.5 45,116.3 35,120.9 25,126.2 15,132 5,138' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='1.2' stroke-linejoin='round'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "Push, pull, slide",
+   "src": "L7 slides 7 to 11",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Force on a rock",
+     "b": "<b>Stress</b> is the force on each piece of area. There are three types.",
+     "pts": [
+      [
+       "Tension",
+       "pulls the rock apart"
+      ],
+      [
+       "Compression",
+       "pushes it together"
+      ],
+      [
+       "Shear",
+       "the sides slide past each other"
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Look at the arrows. Which stress is it?",
+     "art": "stress",
+     "spots": [
+      [
+       "Compression",
+       17,
+       86
+      ],
+      [
+       "Shear",
+       50,
+       50
+      ],
+      [
+       "Tension",
+       83,
+       86
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The rock gives in",
+     "b": "Every rock can resist some stress. This is its <b>internal strength</b>. When the stress is bigger, the rock changes its shape. That change is called <b>strain</b>."
+    },
+    {
+     "t": "fill",
+     "q": "{Stress} is the force. {Strain} is the change in the rock. It happens when the force is bigger than the {strength} of the rock.",
+     "extra": [
+      "age",
+      "colour"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three ways to change",
+     "pts": [
+      [
+       "Elastic",
+       "springs back when the stress stops"
+      ],
+      [
+       "Ductile",
+       "bends and stays bent"
+      ],
+      [
+       "Brittle",
+       "breaks"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which kind of change is it?",
+     "bins": [
+      "Elastic",
+      "Ductile",
+      "Brittle"
+     ],
+     "items": [
+      [
+       "A ruler springs back",
+       0
+      ],
+      [
+       "Soft clay stays bent",
+       1
+      ],
+      [
+       "Cold chocolate snaps",
+       2
+      ],
+      [
+       "A change that disappears again",
+       0
+      ],
+      [
+       "A layer bends for good",
+       1
+      ],
+      [
+       "A rock cracks",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Bend or break?",
+     "b": "<b>Bends</b>: hot, high pressure, slow change. This is deep down.<br><b>Breaks</b>: cold, low pressure, fast change. This is near the surface.<br>The switch is at about 300 °C."
+    },
+    {
+     "t": "sort",
+     "q": "What does the rock do?",
+     "bins": [
+      "Bends (ductile)",
+      "Breaks (brittle)"
+     ],
+     "items": [
+      [
+       "High temperature",
+       0
+      ],
+      [
+       "Low temperature",
+       1
+      ],
+      [
+       "High pressure",
+       0
+      ],
+      [
+       "Low pressure",
+       1
+      ],
+      [
+       "Slow change",
+       0
+      ],
+      [
+       "Fast change",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Cracks in rock",
+   "src": "L7 slides 12 to 15",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Three kinds of crack",
+     "pts": [
+      [
+       "Joint",
+       "a crack where nothing moved (no <b>displacement</b>)"
+      ],
+      [
+       "Fault",
+       "a crack where the sides moved"
+      ],
+      [
+       "Vein",
+       "a crack filled with minerals, mostly quartz or calcite"
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Look at the layers next to each crack.",
+     "art": "cracks",
+     "spots": [
+      [
+       "Fault",
+       17,
+       50
+      ],
+      [
+       "Vein",
+       50,
+       50
+      ],
+      [
+       "Joint",
+       83,
+       50
+      ]
+     ],
+     "why": "The layers do not fit together any more? Then the sides moved."
+    },
+    {
+     "t": "learn",
+     "h": "Two blocks of a fault",
+     "b": "A fault is often a sloping crack. Old miners hung their lamp on the upper block and stood with their feet on the lower one.",
+     "pts": [
+      [
+       "Hanging wall",
+       "the block above the crack"
+      ],
+      [
+       "Foot wall",
+       "the block below the crack"
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Which block is which?",
+     "art": "parts",
+     "spots": [
+      [
+       "Hanging wall",
+       74,
+       55
+      ],
+      [
+       "Foot wall",
+       24,
+       68
+      ]
+     ],
+     "why": "The hanging wall lies on top of the sloping crack."
+    },
+    {
+     "t": "learn",
+     "h": "More fault words",
+     "pts": [
+      [
+       "Fault plane",
+       "the surface where the blocks slide"
+      ],
+      [
+       "Fault line",
+       "where the fault meets the ground surface"
+      ],
+      [
+       "Fault scarp",
+       "a steep slope or cliff made by the fault"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the part with its meaning.",
+     "pairs": [
+      [
+       "Hanging wall",
+       "Upper block"
+      ],
+      [
+       "Foot wall",
+       "Lower block"
+      ],
+      [
+       "Fault plane",
+       "Sliding surface between the blocks"
+      ],
+      [
+       "Fault line",
+       "Where the fault meets the ground"
+      ],
+      [
+       "Fault scarp",
+       "A cliff made by the fault"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Four kinds of fault",
+   "src": "L7 slide 16",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Which way does it move?",
+     "pts": [
+      [
+       "Normal fault",
+       "pulled apart. The hanging wall goes <b>down</b>"
+      ],
+      [
+       "Reverse fault",
+       "pushed together. The hanging wall goes <b>up</b>"
+      ],
+      [
+       "Strike-slip fault",
+       "the blocks slide <b>sideways</b>"
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Which fault is it? The middle picture is seen from above.",
+     "art": "faults",
+     "spots": [
+      [
+       "Reverse",
+       14,
+       72
+      ],
+      [
+       "Strike-slip",
+       50,
+       50
+      ],
+      [
+       "Normal",
+       86,
+       72
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The flat cousin",
+     "b": "A <b>thrust fault</b> is a reverse fault that is almost flat (a low angle). It also comes from compression."
+    },
+    {
+     "t": "match",
+     "q": "Match the fault with what happens.",
+     "pairs": [
+      [
+       "Normal",
+       "Hanging wall goes down"
+      ],
+      [
+       "Reverse",
+       "Hanging wall goes up, steep crack"
+      ],
+      [
+       "Thrust",
+       "Hanging wall goes up, almost flat crack"
+      ],
+      [
+       "Strike-slip",
+       "Blocks slide sideways"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which stress makes it?",
+     "bins": [
+      "Tension",
+      "Compression",
+      "Shear"
+     ],
+     "items": [
+      [
+       "Normal fault",
+       0
+      ],
+      [
+       "Reverse fault",
+       1
+      ],
+      [
+       "Strike-slip fault",
+       2
+      ],
+      [
+       "Thrust fault",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Folds deep down",
+   "src": "L7 slides 17 to 21",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Layers that bend",
+     "b": "Deep down, rock layers bend into <b>folds</b>.",
+     "pts": [
+      [
+       "Anticline",
+       "an arch, like ∩"
+      ],
+      [
+       "Syncline",
+       "a valley shape, like U"
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Find both folds.",
+     "art": "folds",
+     "spots": [
+      [
+       "Anticline",
+       26,
+       44
+      ],
+      [
+       "Syncline",
+       74,
+       60
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Flat minerals line up",
+     "b": "Deep down, flat minerals such as mica can line up in one direction. The rock gets thin sheets. This is <b>foliation</b>, and it is ductile too."
+    },
+    {
+     "t": "sort",
+     "q": "Did the rock break or bend?",
+     "bins": [
+      "Broke (brittle)",
+      "Bent (ductile)"
+     ],
+     "items": [
+      [
+       "Joint",
+       0
+      ],
+      [
+       "Anticline",
+       1
+      ],
+      [
+       "Fault",
+       0
+      ],
+      [
+       "Syncline",
+       1
+      ],
+      [
+       "Vein",
+       0
+      ],
+      [
+       "Foliation",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Same stress, two results",
+     "b": "Near the surface rock breaks. Deep down it flows.",
+     "pts": [
+      [
+       "Compression",
+       "reverse fault at the top, folds below"
+      ],
+      [
+       "Tension",
+       "normal fault at the top, stretched layers below"
+      ],
+      [
+       "Shear",
+       "strike-slip fault at the top, shear zone below"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which stress made it?",
+     "bins": [
+      "Compression",
+      "Tension",
+      "Shear"
+     ],
+     "items": [
+      [
+       "Reverse fault",
+       0
+      ],
+      [
+       "Normal fault",
+       1
+      ],
+      [
+       "Strike-slip fault",
+       2
+      ],
+      [
+       "Folds",
+       0
+      ],
+      [
+       "Stretched layers",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "label",
+     "q": "Which fault is it? The middle picture is seen from above.",
+     "art": "faults",
+     "spots": [
+      [
+       "Reverse",
+       14,
+       72
+      ],
+      [
+       "Strike-slip",
+       50,
+       50
+      ],
+      [
+       "Normal",
+       86,
+       72
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which fold has the shape of an arch?",
+     "a": "Anticline"
+    },
+    {
+     "t": "fill",
+     "q": "Tension makes a {normal} fault. Compression makes a {reverse} fault. Shear makes a {strike-slip} fault.",
+     "extra": [
+      "elastic",
+      "ductile"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the word with its meaning.",
+     "pairs": [
+      [
+       "Elastic",
+       "Springs back"
+      ],
+      [
+       "Ductile",
+       "Stays bent"
+      ],
+      [
+       "Brittle",
+       "Breaks"
+      ],
+      [
+       "Joint",
+       "Crack where nothing moved"
+      ],
+      [
+       "Vein",
+       "Crack filled with minerals"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which fold has the shape of a U?",
+     "a": "Syncline"
+    },
+    {
+     "t": "type",
+     "q": "What is the upper block of a fault called?",
+     "a": "Hanging wall"
+    },
+    {
+     "t": "sort",
+     "q": "What does the rock do?",
+     "bins": [
+      "Bends",
+      "Breaks"
+     ],
+     "items": [
+      [
+       "Deep and hot",
+       0
+      ],
+      [
+       "Shallow and cold",
+       1
+      ],
+      [
+       "High pressure",
+       0
+      ],
+      [
+       "Low pressure",
+       1
+      ],
+      [
+       "Slow change",
+       0
+      ],
+      [
+       "Fast change",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What do we call a reverse fault that is almost flat?",
+     "a": "Thrust fault",
+     "alt": [
+      "thrust"
+     ]
+    }
+   ]
+  }
+ ]
+}

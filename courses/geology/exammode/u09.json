@@ -1,0 +1,614 @@
+{
+ "id": "u09",
+ "title": "Geological time",
+ "big": "Rocks are a history book. First put the pages in order, then find the dates.",
+ "words": {
+  "absolute": "The name of one of the two kinds of dating.",
+  "camels": "Desert animals. Here they are only part of a memory trick.",
+  "compares": "Looks at two things side by side.",
+  "perhaps": "Maybe.",
+  "pleistocene": "The name of an epoch.",
+  "tertiary": "The name of a period in the history of the Earth."
+ },
+ "art": {
+  "dating": "<svg viewBox='0 0 320 220'><polygon points='0,34 115,34 142.8,78 0,78' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='0,78 142.8,78 197.7,165 0,165' fill='var(--teach-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='0,165 197.7,165 232.5,220 0,220' fill='var(--ok-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='115,34 320,34 320,114 165.5,114' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='165.5,114 320,114 320,201 220.5,201' fill='var(--teach-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='220.5,201 320,201 320,220 232.5,220' fill='var(--ok-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='49,220 71,220 170,121 161.5,107.5' fill='var(--mute)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><polygon points='184.2,143.5 192.7,157 315.7,34 293.7,34' fill='var(--mute)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><line x1='104.9' y1='18' x2='232.5' y2='220' stroke='var(--trap)' stroke-width='3.5'/><text x='20' y='62' font-size='16' font-weight='700' text-anchor='middle' fill='var(--ink)'>A</text><text x='20' y='126' font-size='16' font-weight='700' text-anchor='middle' fill='var(--ink)'>B</text><text x='20' y='198' font-size='16' font-weight='700' text-anchor='middle' fill='var(--ink)'>C</text><text x='200' y='62' font-size='16' font-weight='700' text-anchor='middle' fill='var(--ink)'>A</text><text x='300' y='150' font-size='16' font-weight='700' text-anchor='middle' fill='var(--ink)'>B</text><text x='74' y='160' font-size='16' font-weight='700' text-anchor='middle' fill='var(--ink)'>D</text><text x='262' y='60' font-size='16' font-weight='700' text-anchor='middle' fill='var(--ink)'>D</text><text x='92' y='20' font-size='16' font-weight='700' text-anchor='middle' fill='var(--ink)'>E</text></svg>",
+  "dating2": "<svg viewBox='0 0 320 220'><polygon points='0,34 215,34 175.3,116 0,116' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='0,116 175.3,116 137.6,194 0,194' fill='var(--teach-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='0,194 137.6,194 125,220 0,220' fill='var(--ok-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='215,34 320,34 320,82 191.8,82' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='191.8,82 320,82 320,160 154,160' fill='var(--teach-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><polygon points='154,160 320,160 320,220 125,220' fill='var(--ok-soft)' stroke='var(--mute)' stroke-width='1' stroke-linejoin='round'/><line x1='222.7' y1='18' x2='125' y2='220' stroke='var(--trap)' stroke-width='3.5'/><polygon points='248,220 272,220 86,34 62,34' fill='var(--mute)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><text x='300' y='66' font-size='16' font-weight='700' text-anchor='middle' fill='var(--ink)'>H</text><text x='300' y='128' font-size='16' font-weight='700' text-anchor='middle' fill='var(--ink)'>G</text><text x='300' y='196' font-size='16' font-weight='700' text-anchor='middle' fill='var(--ink)'>F</text><text x='20' y='80' font-size='16' font-weight='700' text-anchor='middle' fill='var(--ink)'>H</text><text x='20' y='162' font-size='16' font-weight='700' text-anchor='middle' fill='var(--ink)'>G</text><text x='20' y='212' font-size='16' font-weight='700' text-anchor='middle' fill='var(--ink)'>F</text><text x='238' y='20' font-size='16' font-weight='700' text-anchor='middle' fill='var(--ink)'>K</text><text x='52' y='28' font-size='16' font-weight='700' text-anchor='middle' fill='var(--ink)'>M</text></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "Older or younger?",
+   "src": "L8 slides 6 to 9",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Order without numbers",
+     "b": "<b>Relative dating</b> tells you what is older. It gives no age in years.",
+     "pts": [
+      [
+       "Superposition",
+       "layers get younger upwards. The lowest is the oldest"
+      ],
+      [
+       "Cross-cutting",
+       "whatever cuts a rock is younger than that rock"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "In a pile of layers the {lowest} one is the oldest. A fault that cuts the layers is {younger} than they are.",
+     "extra": [
+      "highest",
+      "older"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Two more rules",
+     "pts": [
+      [
+       "Original horizontality",
+       "layers are laid down flat. If they are tilted, something moved them later"
+      ],
+      [
+       "Lateral continuity",
+       "a layer spreads sideways until the edge of its basin"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the rule with its name.",
+     "pairs": [
+      [
+       "Superposition",
+       "Layers get younger upwards"
+      ],
+      [
+       "Original horizontality",
+       "Layers start out flat"
+      ],
+      [
+       "Lateral continuity",
+       "Layers spread sideways to the edge"
+      ],
+      [
+       "Cross-cutting",
+       "What cuts is younger"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Read the puzzle",
+     "b": "A, B and C are layers. D is a <b>dike</b>: magma that filled a crack. E is a <b>fault</b>. Ask each time: who cuts whom? A thing that is cut or broken was there <b>first</b>.",
+     "art": "dating"
+    },
+    {
+     "t": "order",
+     "q": "What happened first? Go from oldest to youngest.",
+     "items": [
+      "Layer C",
+      "Layer B",
+      "Layer A",
+      "Dike D",
+      "Fault E"
+     ],
+     "why": "The dike cuts all layers. The fault breaks the dike, so the fault is the youngest.",
+     "art": "dating"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "A real age in years",
+   "src": "L8 slides 10 to 14",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Atoms as a clock",
+     "b": "<b>Absolute dating</b> gives an age in years. It uses <b>radioactive</b> atoms, which turn into other atoms at a steady speed.",
+     "pts": [
+      [
+       "Parent",
+       "the atom at the start"
+      ],
+      [
+       "Daughter",
+       "the atom it turns into"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which kind of dating is it?",
+     "bins": [
+      "Relative",
+      "Absolute"
+     ],
+     "items": [
+      [
+       "Only says older or younger",
+       0
+      ],
+      [
+       "Gives an age in years",
+       1
+      ],
+      [
+       "Superposition",
+       0
+      ],
+      [
+       "Uses radioactive atoms",
+       1
+      ],
+      [
+       "Cross-cutting",
+       0
+      ],
+      [
+       "Compares parent and daughter",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Half, half, half",
+     "b": "The <b>half-life</b> is the time until half of the parent atoms are gone.<br>After 1 half-life: 50 % left.<br>After 2: 25 % left.<br>After 3: 12.5 % left."
+    },
+    {
+     "t": "match",
+     "q": "How much of the parent is left?",
+     "pairs": [
+      [
+       "At the start",
+       "100 %"
+      ],
+      [
+       "After 1 half-life",
+       "50 %"
+      ],
+      [
+       "After 2 half-lives",
+       "25 %"
+      ],
+      [
+       "After 3 half-lives",
+       "12.5 %"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Which clock for what?",
+     "pts": [
+      [
+       "Carbon-14",
+       "half-life 5730 years. Only for <b>young</b> things. Turns into nitrogen-14"
+      ],
+      [
+       "Uranium-238",
+       "half-life 4.5 billion years. For <b>old</b> rocks. Turns into lead-206"
+      ],
+      [
+       "Potassium-40",
+       "for <b>old</b> rocks. Turns into argon-40"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the parent with its daughter.",
+     "pairs": [
+      [
+       "Carbon-14",
+       "Nitrogen-14"
+      ],
+      [
+       "Uranium-238",
+       "Lead-206"
+      ],
+      [
+       "Potassium-40",
+       "Argon-40"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which clock would you use?",
+     "bins": [
+      "Carbon-14",
+      "Uranium-238"
+     ],
+     "items": [
+      [
+       "Something young",
+       0
+      ],
+      [
+       "A very old rock",
+       1
+      ],
+      [
+       "Half-life of 5730 years",
+       0
+      ],
+      [
+       "Half-life of 4.5 billion years",
+       1
+      ]
+     ],
+     "why": "Dinosaurs are far too old for carbon-14: almost none of it is left."
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Eons and eras",
+   "src": "L8 slide 19, L9 slide 7",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Four huge pieces",
+     "b": "The longest pieces of time are <b>eons</b>. From old to young: <b>Hadean, Archean, Proterozoic, Phanerozoic</b>. Trick: H, A, P, P, like in <b>happ</b>y. We live in the Phanerozoic."
+    },
+    {
+     "t": "order",
+     "q": "Order the eons. Start with the oldest.",
+     "items": [
+      "Hadean",
+      "Archean",
+      "Proterozoic",
+      "Phanerozoic"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three eras",
+     "b": "The Phanerozoic has three <b>eras</b>.",
+     "pts": [
+      [
+       "Paleozoic",
+       "the first one"
+      ],
+      [
+       "Mesozoic",
+       "the middle one, with the dinosaurs"
+      ],
+      [
+       "Cenozoic",
+       "the last one. We live in it"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "The first era is the {Paleozoic}. Dinosaurs lived in the {Mesozoic}. Today we are in the {Cenozoic}.",
+     "extra": [
+      "Hadean",
+      "Archean"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Big pieces, small pieces",
+     "b": "An <b>eon</b> is cut into <b>eras</b>. An era is cut into <b>periods</b>. A period is cut into <b>epochs</b>."
+    },
+    {
+     "t": "order",
+     "q": "From the longest piece of time to the shortest.",
+     "items": [
+      "Eon",
+      "Era",
+      "Period",
+      "Epoch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "The periods",
+   "src": "L9 slides 7 to 20, L8 slide 19",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Paleozoic, part one",
+     "b": "The Paleozoic has six periods. The first three are <b>Cambrian, Ordovician, Silurian</b>.<br>Trick: <b>C</b>amels <b>O</b>ften <b>S</b>it ..."
+    },
+    {
+     "t": "fill",
+     "q": "The Paleozoic starts with the {Cambrian}. Then comes the {Ordovician}, then the {Silurian}.",
+     "extra": [
+      "Hadean",
+      "Mesozoic"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Paleozoic, part two",
+     "b": "The last three are <b>Devonian, Carboniferous, Permian</b>.<br>Trick: ... <b>D</b>own <b>C</b>arefully, <b>P</b>erhaps ..."
+    },
+    {
+     "t": "order",
+     "q": "All six Paleozoic periods. Oldest first.",
+     "items": [
+      "Cambrian",
+      "Ordovician",
+      "Silurian",
+      "Devonian",
+      "Carboniferous",
+      "Permian"
+     ],
+     "why": "Camels Often Sit Down Carefully, Perhaps ..."
+    },
+    {
+     "t": "learn",
+     "h": "The two later eras",
+     "b": "<b>Mesozoic</b>: Triassic, Jurassic, Cretaceous.<br>Trick: ... <b>T</b>heir <b>J</b>oints <b>C</b>reak.<br><b>Cenozoic</b>: Tertiary, then Quaternary. The Quaternary is now."
+    },
+    {
+     "t": "order",
+     "q": "Go on after the Permian. Oldest first.",
+     "items": [
+      "Triassic",
+      "Jurassic",
+      "Cretaceous",
+      "Tertiary",
+      "Quaternary"
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which era is it in?",
+     "bins": [
+      "Paleozoic",
+      "Mesozoic",
+      "Cenozoic"
+     ],
+     "items": [
+      [
+       "Cambrian",
+       0
+      ],
+      [
+       "Triassic",
+       1
+      ],
+      [
+       "Tertiary",
+       2
+      ],
+      [
+       "Devonian",
+       0
+      ],
+      [
+       "Jurassic",
+       1
+      ],
+      [
+       "Quaternary",
+       2
+      ],
+      [
+       "Permian",
+       0
+      ],
+      [
+       "Cretaceous",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The last two epochs",
+     "b": "The Quaternary has two epochs. First the <b>Pleistocene</b>, when ice ages came and went. Then the <b>Holocene</b>. We live in it."
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false?",
+     "true": [
+      "Ice ages came and went in the Pleistocene",
+      "We live in the Holocene"
+     ],
+     "lie": "The Holocene is older than the Pleistocene",
+     "why": "First the Pleistocene, then the Holocene."
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "title": "Five dates to know",
+   "src": "L8 slide 21",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Short words for long times",
+     "pts": [
+      [
+       "ka",
+       "thousand years ago"
+      ],
+      [
+       "Ma",
+       "million years ago"
+      ],
+      [
+       "Ga",
+       "billion years ago"
+      ]
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Start with the time closest to today.",
+     "items": [
+      "10 ka",
+      "2 Ma",
+      "540 Ma",
+      "3.5 Ga",
+      "4.6 Ga"
+     ],
+     "why": "ka is the shortest, then Ma, then Ga."
+    },
+    {
+     "t": "learn",
+     "h": "Three old dates",
+     "pts": [
+      [
+       "The Earth forms",
+       "about 4.6 Ga"
+      ],
+      [
+       "First life",
+       "more than 3.5 Ga"
+      ],
+      [
+       "The Phanerozoic begins",
+       "about 540 Ma"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "The Earth formed {4.6} billion years ago. Life is more than {3.5} billion years old. The Phanerozoic began {540} million years ago.",
+     "extra": [
+      "100"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Two young dates",
+     "pts": [
+      [
+       "The Quaternary begins",
+       "about 2 Ma"
+      ],
+      [
+       "The Holocene begins",
+       "about 10 ka"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match all five.",
+     "pairs": [
+      [
+       "Earth forms",
+       "4.6 Ga"
+      ],
+      [
+       "First life",
+       "More than 3.5 Ga"
+      ],
+      [
+       "Phanerozoic begins",
+       "540 Ma"
+      ],
+      [
+       "Quaternary begins",
+       "2 Ma"
+      ],
+      [
+       "Holocene begins",
+       "10 ka"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "order",
+     "q": "A new puzzle. F, G and H are layers, K is a fault, M is a dike that is not broken. Oldest first.",
+     "items": [
+      "Layer F",
+      "Layer G",
+      "Layer H",
+      "Fault K",
+      "Dike M"
+     ],
+     "why": "The dike runs straight across the fault, so it came after the fault.",
+     "art": "dating2"
+    },
+    {
+     "t": "type",
+     "q": "After this time, only 50 % of the parent atoms are left. What is it called?",
+     "a": "Half-life"
+    },
+    {
+     "t": "order",
+     "q": "Oldest first.",
+     "items": [
+      "Cambrian",
+      "Silurian",
+      "Carboniferous",
+      "Permian",
+      "Jurassic",
+      "Cretaceous",
+      "Quaternary"
+     ]
+    },
+    {
+     "t": "order",
+     "q": "First the three old eons, then the three eras of the Phanerozoic. Oldest first.",
+     "items": [
+      "Hadean",
+      "Archean",
+      "Proterozoic",
+      "Paleozoic",
+      "Mesozoic",
+      "Cenozoic"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What is the oldest eon called?",
+     "a": "Hadean"
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false?",
+     "true": [
+      "Uranium-238 is used for old rocks",
+      "After two half-lives, 25 % of the parent is left"
+     ],
+     "lie": "Carbon-14 is used for dinosaur bones",
+     "why": "Its half-life is only 5730 years, so it works only for young things."
+    },
+    {
+     "t": "type",
+     "q": "In which eon do we live?",
+     "a": "Phanerozoic"
+    },
+    {
+     "t": "pick",
+     "q": "How old is the Earth?",
+     "a": "4.6 Ga",
+     "w": [
+      "4.6 Ma",
+      "540 Ma",
+      "10 ka"
+     ],
+     "why": "Ga means billion years ago."
+    },
+    {
+     "t": "type",
+     "q": "In which epoch do we live?",
+     "a": "Holocene"
+    }
+   ]
+  }
+ ]
+}

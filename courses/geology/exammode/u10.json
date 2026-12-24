@@ -1,0 +1,718 @@
+{
+ "id": "u10",
+ "title": "Earth's story",
+ "big": "From a planet of lava to a world of moving continents, ice ages and lost dinosaurs.",
+ "words": {
+  "bare": "With nothing on top.",
+  "crashed": "Moved into each other.",
+  "flood basalts": "Huge amounts of lava that flow out over the land.",
+  "mounds": "Small round hills.",
+  "plume": "Something that rises in a column, like smoke.",
+  "pour": "Flow out in a big stream.",
+  "swing": "A change that goes one way and then back.",
+  "warmer": "With a higher temperature."
+ },
+ "art": {
+  "land": "<svg viewBox='0 0 320 170'><polygon points='0,60 80,60 165,60 165,60 172,60 185,112 222,112 235,60 250,60 320,60 320,165 0,165' fill='var(--mute)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><polygon points='80,60 165,60 165,46 80,46' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><line x1='80' y1='53' x2='165' y2='53' stroke='var(--ink)' stroke-width='1'/><polygon points='172,60 235,60 222,112 185,112' fill='var(--ana-soft)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><line x1='176' y1='75' x2='231' y2='75' stroke='var(--ink)' stroke-width='1'/><line x1='180' y1='93' x2='227' y2='93' stroke='var(--ink)' stroke-width='1'/><polygon points='238,60 254,26 264,42 282,10 296,36 304,24 320,60' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "Who was first?",
+   "src": "L8 slides 24 to 29",
+   "items": [
+    {
+     "t": "learn",
+     "h": "The lava planet",
+     "b": "In the <b>Hadean</b> the Earth was a hot ball of lava. Heavy metal sank and light rock rose. So the core, mantle and crust split up. No rocks are left, only rare crystals called <b>zircons</b>."
+    },
+    {
+     "t": "fill",
+     "q": "The Hadean Earth was a {lava} planet. It split into core, mantle and {crust}. Only rare {zircons} are left from that time.",
+     "extra": [
+      "fossils",
+      "ice"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Two eons full of firsts",
+     "pts": [
+      [
+       "Archean",
+       "first continental crust, first microbes, first photosynthesis"
+      ],
+      [
+       "Proterozoic",
+       "first cells with a nucleus (eukaryotic), first life made of many cells"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "In which eon was it?",
+     "bins": [
+      "Hadean",
+      "Archean",
+      "Proterozoic"
+     ],
+     "items": [
+      [
+       "Lava planet",
+       0
+      ],
+      [
+       "First continental crust",
+       1
+      ],
+      [
+       "First eukaryotic cells",
+       2
+      ],
+      [
+       "Core and mantle split up",
+       0
+      ],
+      [
+       "First microbes",
+       1
+      ],
+      [
+       "First life with many cells",
+       2
+      ],
+      [
+       "First photosynthesis",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Stone made by microbes",
+     "b": "<b>Stromatolites</b> are layered mounds built by mats of microbes. They are among the oldest signs of life, from the Archean. A few still grow today."
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false about stromatolites?",
+     "true": [
+      "Mats of microbes built them, layer by layer",
+      "A few of them still grow today"
+     ],
+     "lie": "They first appeared after the dinosaurs",
+     "why": "They are from the Archean, long before the dinosaurs."
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "How a continent is built",
+   "src": "L8 slides 28 to 32",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Bare table, covered table",
+     "b": "A continent has an old heart. Think of an old wooden table.",
+     "pts": [
+      [
+       "Craton",
+       "the whole table: the old, stable heart"
+      ],
+      [
+       "Shield",
+       "bare wood: old rock you can see"
+      ],
+      [
+       "Platform",
+       "under a cloth: old rock covered by younger layers"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "The old, stable heart of a continent is a {craton}. Where old rock is bare, it is a {shield}. Where younger layers cover it, it is a {platform}.",
+     "extra": [
+      "ridge",
+      "plume"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Mountains, bowls and strangers",
+     "pts": [
+      [
+       "Orogen",
+       "a mountain belt, made where plates push together"
+      ],
+      [
+       "Basin",
+       "an area that sinks and fills with sediment"
+      ],
+      [
+       "Terrane",
+       "a block of crust with a different history from its neighbours"
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "A cut through a continent. Find the parts.",
+     "art": "land",
+     "spots": [
+      [
+       "Shield",
+       12.5,
+       36
+      ],
+      [
+       "Platform",
+       38,
+       20
+      ],
+      [
+       "Basin",
+       63.5,
+       50
+      ],
+      [
+       "Orogen",
+       86,
+       28
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the word with its meaning.",
+     "pairs": [
+      [
+       "Craton",
+       "Old, stable heart"
+      ],
+      [
+       "Shield",
+       "Old rock at the surface"
+      ],
+      [
+       "Platform",
+       "Old rock under younger layers"
+      ],
+      [
+       "Orogen",
+       "Mountain belt"
+      ],
+      [
+       "Terrane",
+       "Block with a different history"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "All land in one piece",
+     "b": "Sometimes all continents join into one <b>supercontinent</b>, and later break apart. It is the Wilson cycle again and again. The last one was <b>Pangea</b>, about 300 Ma."
+    },
+    {
+     "t": "fill",
+     "q": "All continents together form one {supercontinent}. The last one was {Pangea}, about {300} million years ago.",
+     "extra": [
+      "craton",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Why the climate changes",
+   "src": "L9 slides 22 to 27",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Fast swings: the orbit",
+     "b": "Ice ages come and go in cycles of 20 to 100 thousand years. The cause is changes in the <b>orbit</b> of the Earth: the <b>Milankovitch cycles</b>.",
+     "pts": [
+      [
+       "Glacial",
+       "the cold time"
+      ],
+      [
+       "Interglacial",
+       "the warm time, like today"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the word with its meaning.",
+     "pairs": [
+      [
+       "Glacial",
+       "Cold time"
+      ],
+      [
+       "Interglacial",
+       "Warm time"
+      ],
+      [
+       "Milankovitch cycles",
+       "Changes in the orbit"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Slow changes: CO<sub>2</sub>",
+     "b": "Over millions of years, CO<sub>2</sub> in the air decides. It keeps heat in like a blanket.",
+     "pts": [
+      [
+       "More CO<sub>2</sub>",
+       "from volcanoes: ridges, arcs and <b>flood basalts</b> (huge lava floods)"
+      ],
+      [
+       "Less CO<sub>2</sub>",
+       "when rocks weather, and when dead plants are buried as coal"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "What happens to the CO<sub>2</sub> in the air?",
+     "bins": [
+      "More CO<sub>2</sub>",
+      "Less CO<sub>2</sub>"
+     ],
+     "items": [
+      [
+       "Volcanoes erupt",
+       0
+      ],
+      [
+       "Rocks weather",
+       1
+      ],
+      [
+       "Flood basalts pour out",
+       0
+      ],
+      [
+       "Plants are buried as coal",
+       1
+      ],
+      [
+       "Ridges make new lava",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Pangea and the climate",
+     "pts": [
+      [
+       "300 Ma, cold",
+       "Pangea forms. Few volcanoes, plants buried in coal swamps"
+      ],
+      [
+       "100 Ma, hot",
+       "Pangea breaks up. Many volcanoes"
+      ],
+      [
+       "Last 65 Ma, cooling",
+       "the Himalayas rise and weather"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "Pangea forms: the Earth is {cold}. Pangea breaks up: it is {hot}. Later the {Himalayas} rise, weather and cool the Earth.",
+     "extra": [
+      "Andes"
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Fast swing or slow change?",
+     "bins": [
+      "Fast: the orbit",
+      "Slow: CO<sub>2</sub>"
+     ],
+     "items": [
+      [
+       "Glacial and interglacial",
+       0
+      ],
+      [
+       "Pangea breaks up",
+       1
+      ],
+      [
+       "20 to 100 thousand years",
+       0
+      ],
+      [
+       "Millions of years",
+       1
+      ],
+      [
+       "Milankovitch cycles",
+       0
+      ],
+      [
+       "Coal swamps",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Is today warm?",
+     "b": "The mean temperature today is about <b>15 °C</b>. For most of the Phanerozoic the Earth was <b>warmer</b> than today."
+    },
+    {
+     "t": "pick",
+     "q": "Compared with most of the Phanerozoic, the Earth today is ...",
+     "a": "colder",
+     "w": [
+      "warmer",
+      "just as warm"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Mass extinctions",
+   "src": "L9 slides 32 to 35",
+   "items": [
+    {
+     "t": "learn",
+     "h": "When many species die",
+     "b": "A <b>mass extinction</b> is a sudden disaster that kills many species.",
+     "pts": [
+      [
+       "End-Permian",
+       "the largest, the Great Dying. 70 to 90 % of animal species. Cause: flood basalts"
+      ],
+      [
+       "K-T",
+       "dinosaurs, but not birds. Cause: asteroid and flood basalts"
+      ],
+      [
+       "The sixth",
+       "now, by people. 7 % of species so far"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which extinction is it?",
+     "bins": [
+      "End-Permian",
+      "K-T",
+      "The sixth"
+     ],
+     "items": [
+      [
+       "The largest",
+       0
+      ],
+      [
+       "Asteroid",
+       1
+      ],
+      [
+       "Caused by people",
+       2
+      ],
+      [
+       "The Great Dying",
+       0
+      ],
+      [
+       "Dinosaurs died",
+       1
+      ],
+      [
+       "Happening now",
+       2
+      ],
+      [
+       "70 to 90 % of animal species",
+       0
+      ],
+      [
+       "7 % of species so far",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The big five in order",
+     "b": "Each is named after its period. If you know the periods, you know the order: <b>Ordovician, Devonian, Permian, Triassic, Cretaceous</b>. The Cretaceous one is also called K-T."
+    },
+    {
+     "t": "order",
+     "q": "The big five. Oldest first.",
+     "items": [
+      "End-Ordovician",
+      "Late Devonian",
+      "End-Permian",
+      "End-Triassic",
+      "End-Cretaceous"
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false?",
+     "true": [
+      "Birds survived the K-T extinction",
+      "Dinosaurs died in the K-T extinction",
+      "Flood basalts caused the Great Dying"
+     ],
+     "lie": "The K-T extinction was the largest",
+     "why": "The end-Permian one was the largest: 70 to 90 % of animal species."
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "title": "The world map",
+   "src": "L9 slides 37 to 41",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Names on the map",
+     "pts": [
+      [
+       "Cratons",
+       "Superior (North America), Kaapvaal (southern Africa)"
+      ],
+      [
+       "Arcs",
+       "volcano chains: Japan, Mariana, Philippines"
+      ],
+      [
+       "Ridges and rifts",
+       "Mid-Atlantic, East Pacific, East Africa"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "What is it on the world map?",
+     "bins": [
+      "Craton",
+      "Arc",
+      "Ridge or rift"
+     ],
+     "items": [
+      [
+       "Superior",
+       0
+      ],
+      [
+       "Japan",
+       1
+      ],
+      [
+       "Mid-Atlantic",
+       2
+      ],
+      [
+       "Kaapvaal",
+       0
+      ],
+      [
+       "Mariana",
+       1
+      ],
+      [
+       "East Pacific",
+       2
+      ],
+      [
+       "Philippines",
+       1
+      ],
+      [
+       "East Africa",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Two kinds of mountains",
+     "pts": [
+      [
+       "Collisional orogen",
+       "two continents crashed: Alps, Atlas, Zagros, Himalayas"
+      ],
+      [
+       "Accretionary orogen",
+       "an oceanic plate sinks under a continent: the Cordilleras in the west of the Americas"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which kind of mountains?",
+     "bins": [
+      "Collisional",
+      "Accretionary"
+     ],
+     "items": [
+      [
+       "Alps",
+       0
+      ],
+      [
+       "Cordilleras",
+       1
+      ],
+      [
+       "Atlas",
+       0
+      ],
+      [
+       "An oceanic plate sinks",
+       1
+      ],
+      [
+       "Zagros",
+       0
+      ],
+      [
+       "Himalayas",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "sort",
+     "q": "In which eon was it?",
+     "bins": [
+      "Hadean",
+      "Archean",
+      "Proterozoic"
+     ],
+     "items": [
+      [
+       "Lava planet",
+       0
+      ],
+      [
+       "First continental crust",
+       1
+      ],
+      [
+       "First eukaryotic cells",
+       2
+      ],
+      [
+       "First microbes",
+       1
+      ],
+      [
+       "First life with many cells",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What is the old, stable heart of a continent called?",
+     "a": "Craton"
+    },
+    {
+     "t": "label",
+     "q": "Tap the right place.",
+     "art": "land",
+     "spots": [
+      [
+       "Shield",
+       12.5,
+       36
+      ],
+      [
+       "Platform",
+       38,
+       20
+      ],
+      [
+       "Basin",
+       63.5,
+       50
+      ],
+      [
+       "Orogen",
+       86,
+       28
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the extinction with its cause.",
+     "pairs": [
+      [
+       "End-Permian",
+       "Flood basalts"
+      ],
+      [
+       "K-T",
+       "Asteroid and flood basalts"
+      ],
+      [
+       "The sixth",
+       "People"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What was the last supercontinent called?",
+     "a": "Pangea",
+     "alt": [
+      "Pangaea"
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "Over millions of years, {volcanoes} add CO<sub>2</sub> to the air and {weathering} removes it. Ice ages follow the {orbit} of the Earth.",
+     "extra": [
+      "core",
+      "zircons"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "In which eon did the first microbes appear?",
+     "a": "Archean",
+     "alt": [
+      "Archaean"
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false?",
+     "true": [
+      "Japan is a volcanic arc",
+      "Two continents crashed and made the Alps"
+     ],
+     "lie": "The Himalayas are an old, stable craton",
+     "why": "The Himalayas are a collisional orogen, a mountain belt."
+    }
+   ]
+  }
+ ]
+}
