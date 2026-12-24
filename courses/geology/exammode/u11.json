@@ -1,0 +1,694 @@
+{
+ "id": "u11",
+ "title": "Resources and mining",
+ "big": "Everything we dig or pump out of the Earth: what it is, how we find it, how we get it out.",
+ "words": {
+  "aggregates": "One kind of building material.",
+  "biomass": "Plants and plant waste used to make energy.",
+  "burning": "Being on fire.",
+  "construction": "Making houses, roads and bridges.",
+  "crude": "Natural, not cleaned yet.",
+  "crushed": "Broken into small pieces.",
+  "deposit": "A place in nature with a lot of one mineral or rock.",
+  "development": "Making something ready.",
+  "digs": "Takes out of the ground.",
+  "dioxide": "A substance with two oxygen atoms in it.",
+  "discovery": "Finding something for the first time.",
+  "drilled": "Made with a drill, a tool that cuts holes.",
+  "earns": "Gets money.",
+  "expensive": "Costs a lot of money.",
+  "exploration": "Finding out about a place you do not know yet.",
+  "fuel": "Something you burn or use to get energy.",
+  "geothermal": "From the heat inside the Earth.",
+  "method": "A way to do something.",
+  "mine": "A place where people take minerals or rocks out of the Earth.",
+  "nuclear": "About the energy inside atoms.",
+  "pentlandite": "The name of a mineral.",
+  "placer": "The name of one kind of mining.",
+  "power": "Energy for machines and lights.",
+  "prove": "Show that something is true.",
+  "proven": "Shown to be true.",
+  "quarry": "The name of one kind of mine.",
+  "reclamation": "The name of a stage in the life of a mine.",
+  "renewable": "Can be new again.",
+  "reserve": "A mining word for material in the ground.",
+  "riskiest": "With the biggest chance that it goes wrong.",
+  "search": "Look for something.",
+  "shaft": "A narrow hole that goes straight down.",
+  "shafts": "Narrow holes that go straight down.",
+  "stone": "A piece of rock.",
+  "swamp": "Wet land with many plants.",
+  "tunnel": "A long passage, like for a train.",
+  "tunnels": "Long passages, like for trains.",
+  "uraninite": "The name of a mineral.",
+  "washes": "Cleans with water."
+ },
+ "art": {
+  "mines": "<svg viewBox='0 0 320 200'><rect x='0' y='60' width='320' height='140' fill='var(--soft)' stroke='var(--soft)' stroke-width='0'/><line x1='0' y1='60' x2='12' y2='60' stroke='var(--ink)' stroke-width='2'/><line x1='98' y1='60' x2='320' y2='60' stroke='var(--ink)' stroke-width='2'/><polygon points='12,60 24,60 24,74 36,74 36,88 48,88 48,100 62,100 62,88 74,88 74,74 86,74 86,60 98,60' fill='var(--card)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><rect x='12' y='56' width='86' height='6' fill='var(--card)' stroke='var(--card)' stroke-width='0'/><rect x='156' y='60' width='10' height='112' fill='var(--card)' stroke='var(--ink)' stroke-width='1.5'/><rect x='125' y='118' width='31' height='9' fill='var(--card)' stroke='var(--ink)' stroke-width='1.5'/><rect x='166' y='146' width='34' height='9' fill='var(--card)' stroke='var(--ink)' stroke-width='1.5'/><rect x='125' y='163' width='31' height='9' fill='var(--card)' stroke='var(--ink)' stroke-width='1.5'/><polygon points='108,112 125,108 125,132 110,130' fill='var(--teach)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><polygon points='200,140 216,144 214,160 200,160' fill='var(--teach)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><polygon points='144,60 161,32 178,60' fill='var(--mute)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><polygon points='256,60 268,18 280,60' fill='var(--card)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><line x1='260' y1='45' x2='276' y2='45' stroke='var(--ink)' stroke-width='1.5'/><line x1='268' y1='60' x2='268' y2='168' stroke='var(--ink)' stroke-width='3'/><ellipse cx='268' cy='176' rx='42' ry='13' fill='var(--ink)'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "What is a resource?",
+   "src": "L10 slides 6 to 10",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Will it come back?",
+     "pts": [
+      [
+       "Renewable",
+       "nature refills it fast enough for us: Sun, wind, water, biomass, <b>geothermal</b> energy (heat of the Earth)"
+      ],
+      [
+       "Non-renewable",
+       "it forms so slowly that it can run out: minerals, metals, coal, oil, gas, uranium"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Renewable or not?",
+     "bins": [
+      "Renewable",
+      "Non-renewable"
+     ],
+     "items": [
+      [
+       "Wind",
+       0
+      ],
+      [
+       "Coal",
+       1
+      ],
+      [
+       "Sunlight",
+       0
+      ],
+      [
+       "Metals",
+       1
+      ],
+      [
+       "Biomass",
+       0
+      ],
+      [
+       "Natural gas",
+       1
+      ],
+      [
+       "Geothermal energy",
+       0
+      ],
+      [
+       "Uranium",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three groups",
+     "pts": [
+      [
+       "Ore minerals",
+       "we take <b>metal</b> out of them: magnetite, chalcopyrite"
+      ],
+      [
+       "Non-metallic minerals",
+       "used for their own properties: salt, gypsum, clay"
+      ],
+      [
+       "Construction materials",
+       "for building: sand, gravel, granite"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which group?",
+     "bins": [
+      "Ore",
+      "Non-metallic",
+      "Construction"
+     ],
+     "items": [
+      [
+       "Magnetite",
+       0
+      ],
+      [
+       "Salt",
+       1
+      ],
+      [
+       "Sand",
+       2
+      ],
+      [
+       "Chalcopyrite",
+       0
+      ],
+      [
+       "Gypsum",
+       1
+      ],
+      [
+       "Gravel",
+       2
+      ],
+      [
+       "Granite",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Which metal is inside?",
+     "pts": [
+      [
+       "Magnetite",
+       "gives iron"
+      ],
+      [
+       "Chalcopyrite",
+       "gives copper"
+      ],
+      [
+       "Pentlandite",
+       "gives nickel"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the ore with its metal.",
+     "pairs": [
+      [
+       "Magnetite",
+       "Iron"
+      ],
+      [
+       "Chalcopyrite",
+       "Copper"
+      ],
+      [
+       "Pentlandite",
+       "Nickel"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "The life of a mine",
+   "src": "L10 slides 12 to 13 and 17 to 20",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Resource or reserve?",
+     "b": "Many materials in the ground could be worth money one day. That is a <b>resource</b>. The part we already know, can take out and can earn money on <b>today</b> is a <b>reserve</b>."
+    },
+    {
+     "t": "sort",
+     "q": "Is it already a reserve?",
+     "bins": [
+      "Reserve",
+      "Only a resource"
+     ],
+     "items": [
+      [
+       "Known and worth mining today",
+       0
+      ],
+      [
+       "Not discovered yet",
+       1
+      ],
+      [
+       "Proven, and it earns money",
+       0
+      ],
+      [
+       "Too expensive to mine today",
+       1
+      ]
+     ],
+     "why": "A reserve is always a part of a resource."
+    },
+    {
+     "t": "learn",
+     "h": "Before the digging",
+     "pts": [
+      [
+       "Exploration",
+       "search for a deposit"
+      ],
+      [
+       "Discovery",
+       "measure it and prove the reserves"
+      ],
+      [
+       "Development",
+       "plan and build the mine"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "What happens in each stage?",
+     "pairs": [
+      [
+       "Exploration",
+       "Search for a deposit"
+      ],
+      [
+       "Discovery",
+       "Measure and prove it"
+      ],
+      [
+       "Development",
+       "Build the mine"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Digging and cleaning up",
+     "pts": [
+      [
+       "Production",
+       "take the material out and process it"
+      ],
+      [
+       "Reclamation",
+       "close the mine and make the land useful again"
+      ]
+     ]
+    },
+    {
+     "t": "order",
+     "q": "The life of a mine, from start to end.",
+     "items": [
+      "Exploration",
+      "Discovery",
+      "Development",
+      "Production",
+      "Reclamation"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Money and risk",
+     "b": "A mine costs a lot for years before it earns anything. The first stages are the riskiest. The money comes in during production. Closing the mine must be planned and paid for from the start."
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false?",
+     "true": [
+      "It takes years to develop a new mine",
+      "The first stages of a mine are the riskiest"
+     ],
+     "lie": "A mine earns most during exploration",
+     "why": "The money comes in during production. Exploration only costs money."
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "How we mine",
+   "src": "L10 slides 25 to 29",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Three ways to get it out",
+     "pts": [
+      [
+       "Surface mining",
+       "dig from the top"
+      ],
+      [
+       "Underground mining",
+       "shafts and tunnels to reach deep minerals"
+      ],
+      [
+       "Borehole mining",
+       "pump liquids or gas up through a drilled hole"
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Which kind of mining is it?",
+     "art": "mines",
+     "spots": [
+      [
+       "Surface",
+       17,
+       38
+      ],
+      [
+       "Underground",
+       50,
+       72
+      ],
+      [
+       "Borehole",
+       84,
+       58
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three kinds of surface mine",
+     "pts": [
+      [
+       "Open pit",
+       "a huge open hole, for example for metals"
+      ],
+      [
+       "Quarry",
+       "an open pit for <b>building stone</b>"
+      ],
+      [
+       "Placer mining",
+       "washing heavy minerals out of loose sand"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the mine with what happens there.",
+     "pairs": [
+      [
+       "Open pit",
+       "A huge hole for metals"
+      ],
+      [
+       "Quarry",
+       "Digs building stone"
+      ],
+      [
+       "Placer mining",
+       "Washes heavy minerals out of sand"
+      ],
+      [
+       "Underground mine",
+       "Shafts and tunnels"
+      ],
+      [
+       "Borehole",
+       "Pumps up oil and gas"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which method?",
+     "bins": [
+      "Surface",
+      "Underground",
+      "Borehole"
+     ],
+     "items": [
+      [
+       "Quarry",
+       0
+      ],
+      [
+       "Shaft",
+       1
+      ],
+      [
+       "Oil pump",
+       2
+      ],
+      [
+       "Placer mining",
+       0
+      ],
+      [
+       "Tunnel",
+       1
+      ],
+      [
+       "Gas from a drilled hole",
+       2
+      ],
+      [
+       "Open pit",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Energy and building",
+   "src": "L10 slides 32 to 35, 38 and 39",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Three fossil fuels",
+     "pts": [
+      [
+       "Coal",
+       "a <b>solid</b> rock, made from plants in old swamps"
+      ],
+      [
+       "Crude oil",
+       "a <b>liquid</b>, made from plankton and algae in water with little oxygen"
+      ],
+      [
+       "Natural gas",
+       "a <b>gas</b>, mostly methane. It forms like oil"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Coal, oil or gas?",
+     "bins": [
+      "Coal",
+      "Crude oil",
+      "Natural gas"
+     ],
+     "items": [
+      [
+       "A solid rock",
+       0
+      ],
+      [
+       "A liquid",
+       1
+      ],
+      [
+       "Mostly methane",
+       2
+      ],
+      [
+       "Made from swamp plants",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Uranium is different",
+     "b": "<b>Uranium</b> is a radioactive metal. Its main ore is <b>uraninite</b>. Nuclear power plants use it. Coal, oil and gas give off carbon dioxide (CO<sub>2</sub>) when they burn."
+    },
+    {
+     "t": "fill",
+     "q": "Burning coal, oil and gas gives off {carbon dioxide}. Nuclear power plants use {uranium}. Its main ore is {uraninite}.",
+     "extra": [
+      "magnetite",
+      "oxygen"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Stone for building",
+     "pts": [
+      [
+       "Aggregates",
+       "loose pieces: sand, gravel, crushed stone. For concrete and roads"
+      ],
+      [
+       "Dimension stone",
+       "whole stone for buildings, floors and decoration: granite, marble, limestone"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which kind of building material?",
+     "bins": [
+      "Aggregates",
+      "Dimension stone"
+     ],
+     "items": [
+      [
+       "Sand",
+       0
+      ],
+      [
+       "Granite",
+       1
+      ],
+      [
+       "Gravel",
+       0
+      ],
+      [
+       "Marble",
+       1
+      ],
+      [
+       "Crushed stone",
+       0
+      ],
+      [
+       "Limestone",
+       1
+      ],
+      [
+       "Used in concrete",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "sort",
+     "q": "Renewable or not?",
+     "bins": [
+      "Renewable",
+      "Non-renewable"
+     ],
+     "items": [
+      [
+       "Wind",
+       0
+      ],
+      [
+       "Crude oil",
+       1
+      ],
+      [
+       "Biomass",
+       0
+      ],
+      [
+       "Coal",
+       1
+      ],
+      [
+       "Water power",
+       0
+      ],
+      [
+       "Uranium",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which part of a resource is known and worth mining today?",
+     "a": "Reserve"
+    },
+    {
+     "t": "order",
+     "q": "The life of a mine, from start to end.",
+     "items": [
+      "Exploration",
+      "Discovery",
+      "Development",
+      "Production",
+      "Reclamation"
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Which kind of mining is it?",
+     "art": "mines",
+     "spots": [
+      [
+       "Surface",
+       17,
+       38
+      ],
+      [
+       "Underground",
+       50,
+       72
+      ],
+      [
+       "Borehole",
+       84,
+       58
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What do we call an open pit for building stone?",
+     "a": "Quarry"
+    },
+    {
+     "t": "match",
+     "q": "Match the material with its fact.",
+     "pairs": [
+      [
+       "Magnetite",
+       "Gives iron"
+      ],
+      [
+       "Chalcopyrite",
+       "Gives copper"
+      ],
+      [
+       "Uraninite",
+       "Main ore of uranium"
+      ],
+      [
+       "Natural gas",
+       "Mostly methane"
+      ],
+      [
+       "Sand and gravel",
+       "Used in concrete"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which solid fuel was made from plants in old swamps?",
+     "a": "Coal"
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false?",
+     "true": [
+      "A reserve is a part of a resource",
+      "Oil and gas are pumped through boreholes"
+     ],
+     "lie": "Coal, oil and gas are renewable",
+     "why": "They form so slowly that they can run out."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,737 @@
+{
+ "id": "u03",
+ "title": "Sedimentary rocks",
+ "big": "Old rock breaks, travels, settles and gets glued into new rock.",
+ "words": {
+  "alive": "Living, not dead.",
+  "biscuit": "A small dry cake that breaks easily.",
+  "burn": "Set on fire to get heat.",
+  "channel": "The long hollow in the ground that a river flows in.",
+  "crumbles": "Falls into small bits.",
+  "crumbs": "Tiny bits of bread or biscuit.",
+  "dead": "No longer living.",
+  "dries": "Loses its water.",
+  "foot": "The lowest part of a hill, wall or cliff.",
+  "glued": "Stuck together.",
+  "gluing": "Sticking things together.",
+  "pebbles": "Small stones.",
+  "piled": "Lying in a heap.",
+  "pressing": "Pushing hard.",
+  "root": "The part of a plant that grows in the ground.",
+  "spring": "A place where water comes out of the ground.",
+  "turned": "Changed into something else.",
+  "widens": "Makes something wider."
+ },
+ "art": {
+  "pieces": "<svg viewBox='0 0 320 190'><rect x='22' y='36' width='124' height='130' rx='12' fill='var(--teach-soft)' stroke='var(--line)' stroke-width='2'/><rect x='190' y='36' width='116' height='130' rx='12' fill='var(--teach-soft)' stroke='var(--line)' stroke-width='2'/><polygon points='40,62 62,48 74,70 52,82' fill='var(--acc)' stroke='var(--ink)' stroke-width='1.5'/><polygon points='84,50 112,58 98,80' fill='var(--acc)' stroke='var(--ink)' stroke-width='1.5'/><polygon points='60,96 86,88 92,114 70,122' fill='var(--acc)' stroke='var(--ink)' stroke-width='1.5'/><polygon points='102,92 128,84 124,112 106,116' fill='var(--acc)' stroke='var(--ink)' stroke-width='1.5'/><polygon points='36,100 52,92 54,122 34,126' fill='var(--acc)' stroke='var(--ink)' stroke-width='1.5'/><polygon points='78,132 104,124 114,146 84,152' fill='var(--acc)' stroke='var(--ink)' stroke-width='1.5'/><polygon points='36,136 62,132 68,154 42,156' fill='var(--acc)' stroke='var(--ink)' stroke-width='1.5'/><polygon points='116,130 132,122 134,150 122,154' fill='var(--acc)' stroke='var(--ink)' stroke-width='1.5'/><ellipse cx='216' cy='64' rx='15' ry='12' fill='var(--acc)' stroke='var(--ink)' stroke-width='1.5'/><ellipse cx='252' cy='62' rx='14' ry='13' fill='var(--acc)' stroke='var(--ink)' stroke-width='1.5'/><ellipse cx='284' cy='72' rx='13' ry='16' fill='var(--acc)' stroke='var(--ink)' stroke-width='1.5'/><ellipse cx='212' cy='98' rx='13' ry='15' fill='var(--acc)' stroke='var(--ink)' stroke-width='1.5'/><ellipse cx='244' cy='96' rx='15' ry='13' fill='var(--acc)' stroke='var(--ink)' stroke-width='1.5'/><ellipse cx='278' cy='106' rx='14' ry='12' fill='var(--acc)' stroke='var(--ink)' stroke-width='1.5'/><ellipse cx='216' cy='136' rx='15' ry='13' fill='var(--acc)' stroke='var(--ink)' stroke-width='1.5'/><ellipse cx='250' cy='132' rx='14' ry='15' fill='var(--acc)' stroke='var(--ink)' stroke-width='1.5'/><ellipse cx='284' cy='140' rx='13' ry='14' fill='var(--acc)' stroke='var(--ink)' stroke-width='1.5'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "From mountain to mud",
+   "src": "L4 slides 3-10 and 13-20",
+   "items": [
+    {
+     "t": "learn",
+     "h": "The trip starts",
+     "pts": [
+      [
+       "Weathering",
+       "rock breaks down <b>in place</b>"
+      ],
+      [
+       "Erosion",
+       "the pieces are <b>taken away</b> from there"
+      ],
+      [
+       "Transport",
+       "water, wind, ice or gravity <b>carries</b> them"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Think of a biscuit. Match the step.",
+     "pairs": [
+      [
+       "Weathering",
+       "The biscuit crumbles on the table"
+      ],
+      [
+       "Erosion",
+       "The crumbs are swept off the table"
+      ],
+      [
+       "Transport",
+       "The crumbs are carried to the bin"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The trip ends",
+     "pts": [
+      [
+       "Deposition",
+       "the pieces settle when the water, wind or ice loses energy"
+      ],
+      [
+       "Diagenesis",
+       "all changes after settling, for example turning into rock"
+      ]
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Put the whole trip in order.",
+     "items": [
+      "Weathering",
+      "Erosion",
+      "Transport",
+      "Deposition",
+      "Diagenesis"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Two ways to break rock",
+     "pts": [
+      [
+       "Mechanical weathering",
+       "smaller pieces, same material. Freezing water, roots and heat crack the rock"
+      ],
+      [
+       "Chemical weathering",
+       "water and acids change or dissolve the minerals"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Mechanical or chemical weathering?",
+     "bins": [
+      "Mechanical",
+      "Chemical"
+     ],
+     "items": [
+      [
+       "Freezing water widens a crack",
+       0
+      ],
+      [
+       "A root splits a rock",
+       0
+      ],
+      [
+       "Minerals dissolve in water",
+       1
+      ],
+      [
+       "Pieces get smaller, material stays the same",
+       0
+      ],
+      [
+       "Acid changes a mineral",
+       1
+      ]
+     ],
+     "why": "Roots are alive, but in this course they count as mechanical."
+    },
+    {
+     "t": "learn",
+     "h": "Three chemical ways",
+     "b": "The teacher said: remember <b>hydrolysis</b>.",
+     "pts": [
+      [
+       "Hydrolysis",
+       "feldspar turns into clay"
+      ],
+      [
+       "Oxidation",
+       "iron minerals turn to rust"
+      ],
+      [
+       "Dissolution",
+       "the mineral calcite dissolves in rainwater"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the name to what happens.",
+     "pairs": [
+      [
+       "Hydrolysis",
+       "Feldspar turns into clay"
+      ],
+      [
+       "Oxidation",
+       "Iron minerals rust"
+      ],
+      [
+       "Dissolution",
+       "Calcite disappears in rainwater"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "The journey leaves marks",
+   "src": "L4 slides 14 and 18-26",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Long trip, round grains",
+     "b": "On the way the grains bump into each other. A short trip leaves them <b>angular</b> (sharp corners). A long trip makes them <b>rounded</b>."
+    },
+    {
+     "t": "sort",
+     "q": "Short trip or long trip?",
+     "bins": [
+      "Short trip",
+      "Long trip"
+     ],
+     "items": [
+      [
+       "Angular grains",
+       0
+      ],
+      [
+       "Rounded grains",
+       1
+      ],
+      [
+       "Sharp corners",
+       0
+      ],
+      [
+       "Smooth from many bumps",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "How loose sand becomes rock",
+     "b": "Turning sediment into rock is called <b>lithification</b>. It has two parts.",
+     "pts": [
+      [
+       "Compaction",
+       "the grains are pressed together"
+      ],
+      [
+       "Cementation",
+       "the grains are glued together"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "Turning sediment into rock is {lithification}. Pressing the grains is {compaction}. Gluing them is {cementation}.",
+     "extra": [
+      "erosion",
+      "melting"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three places to settle",
+     "pts": [
+      [
+       "Terrestrial",
+       "on land: river, lake, desert, glacier"
+      ],
+      [
+       "Transitional",
+       "where land meets sea: delta, beach, lagoon, tidal flat"
+      ],
+      [
+       "Marine",
+       "in the sea: reef, deep sea floor"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Where is it?",
+     "bins": [
+      "Terrestrial",
+      "Transitional",
+      "Marine"
+     ],
+     "items": [
+      [
+       "River",
+       0
+      ],
+      [
+       "Beach",
+       1
+      ],
+      [
+       "Deep sea floor",
+       2
+      ],
+      [
+       "Desert",
+       0
+      ],
+      [
+       "Delta",
+       1
+      ],
+      [
+       "Glacier",
+       0
+      ],
+      [
+       "Lagoon",
+       1
+      ],
+      [
+       "Reef",
+       2
+      ]
+     ],
+     "why": "Delta, beach and lagoon are transitional, not marine."
+    },
+    {
+     "t": "learn",
+     "h": "Names for land places",
+     "pts": [
+      [
+       "Fluvial",
+       "rivers and streams"
+      ],
+      [
+       "Aeolian",
+       "wind. It carries only sand, so grains are very well sorted by size"
+      ],
+      [
+       "Glacial",
+       "ice. It carries everything, so very poorly sorted"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the name to the place.",
+     "pairs": [
+      [
+       "Fluvial",
+       "Rivers and streams"
+      ],
+      [
+       "Aeolian",
+       "Wind, very well sorted sand"
+      ],
+      [
+       "Glacial",
+       "Ice, a mix of all sizes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Name it by grain size",
+   "src": "L4 slides 29-41",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Three kinds of sedimentary rock",
+     "pts": [
+      [
+       "Clastic",
+       "glued pieces of older rock"
+      ],
+      [
+       "Chemical",
+       "minerals that came out of water"
+      ],
+      [
+       "Biogenic",
+       "remains of living things"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which kind is it?",
+     "bins": [
+      "Clastic",
+      "Chemical",
+      "Biogenic"
+     ],
+     "items": [
+      [
+       "Sand grains glued together",
+       0
+      ],
+      [
+       "Salt left when a lake dries out",
+       1
+      ],
+      [
+       "Shells piled on the sea floor",
+       2
+      ],
+      [
+       "Pebbles glued together",
+       0
+      ],
+      [
+       "Dead plants turned into rock",
+       2
+      ],
+      [
+       "Minerals that came out of spring water",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Learn these numbers",
+     "b": "Clastic rocks are named by grain size.",
+     "pts": [
+      [
+       "Claystone",
+       "under 0.004 mm"
+      ],
+      [
+       "Siltstone",
+       "0.004 to 0.0625 mm"
+      ],
+      [
+       "Sandstone",
+       "0.0625 to 2 mm"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "Claystone grains are smaller than {0.004} mm. Sandstone grains go from {0.0625} mm up to {2} mm.",
+     "extra": [
+      "10",
+      "0.5"
+     ],
+     "why": "Siltstone sits between claystone and sandstone."
+    },
+    {
+     "t": "learn",
+     "h": "Over 2 mm, look at the shape",
+     "pts": [
+      [
+       "Breccia",
+       "angular pieces, short trip, for example at the foot of a cliff"
+      ],
+      [
+       "Conglomerate",
+       "rounded pieces, long trip, for example in a river channel"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Breccia or conglomerate?",
+     "bins": [
+      "Breccia",
+      "Conglomerate"
+     ],
+     "items": [
+      [
+       "Angular pieces",
+       0
+      ],
+      [
+       "Rounded pieces",
+       1
+      ],
+      [
+       "Foot of a cliff",
+       0
+      ],
+      [
+       "River channel",
+       1
+      ],
+      [
+       "Short trip",
+       0
+      ],
+      [
+       "Long trip",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The mud twins",
+     "b": "<b>Mudstone</b> is a mix of clay and silt, all under 0.0625 mm.<br><b>Shale</b> is the same, but it splits into thin flat sheets. That is called <b>fissile</b>."
+    },
+    {
+     "t": "lie",
+     "q": "Find the false one.",
+     "true": [
+      "Shale splits into thin flat sheets.",
+      "Mudstone and shale have the same grain size."
+     ],
+     "lie": "Shale has larger grains than sandstone.",
+     "why": "Shale is made of clay and silt, much finer than sand."
+    },
+    {
+     "t": "order",
+     "q": "Order the rocks. Finest grains first.",
+     "items": [
+      "Claystone",
+      "Siltstone",
+      "Sandstone",
+      "Conglomerate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Out of water, out of life",
+   "src": "L4 slides 42-54",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Chemical rocks by place",
+     "pts": [
+      [
+       "Limestone",
+       "warm shallow sea. Made of calcite"
+      ],
+      [
+       "Travertine",
+       "springs and caves. Also calcite"
+      ],
+      [
+       "Evaporite",
+       "dry basins. Salt minerals like halite, left when water dries up"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the rock to its typical place.",
+     "pairs": [
+      [
+       "Limestone",
+       "Warm shallow sea"
+      ],
+      [
+       "Travertine",
+       "Springs and caves"
+      ],
+      [
+       "Evaporite",
+       "Dry basins with salty water"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Two more chemical rocks",
+     "pts": [
+      [
+       "Chert",
+       "tiny crystals of silica, very hard, mostly deep sea"
+      ],
+      [
+       "Dolostone",
+       "limestone that was changed. Made of the mineral dolomite"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the rock to its main mineral.",
+     "pairs": [
+      [
+       "Limestone",
+       "Calcite"
+      ],
+      [
+       "Chert",
+       "Silica"
+      ],
+      [
+       "Dolostone",
+       "Dolomite"
+      ],
+      [
+       "Evaporite",
+       "Halite, a salt"
+      ]
+     ],
+     "why": "The name dolostone hides its mineral."
+    },
+    {
+     "t": "learn",
+     "h": "Rocks from life",
+     "pts": [
+      [
+       "Coal",
+       "plants from swamps"
+      ],
+      [
+       "Chalk",
+       "limestone from tiny sea plankton"
+      ],
+      [
+       "Coquina",
+       "limestone made of shells"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "Coal was once {plants}. Chalk was tiny {plankton}. Coquina is a pile of {shells}.",
+     "extra": [
+      "salt",
+      "sand"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "type",
+     "q": "Which process breaks rock down in place, before anything moves?",
+     "a": "Weathering",
+     "hint": "Ice, roots and acids do it"
+    },
+    {
+     "t": "order",
+     "q": "Put the steps in order.",
+     "items": [
+      "Weathering",
+      "Erosion",
+      "Transport",
+      "Deposition",
+      "Diagenesis"
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Look at the pieces. Name each rock.",
+     "art": "pieces",
+     "spots": [
+      [
+       "Breccia",
+       26.3,
+       53
+      ],
+      [
+       "Conglomerate",
+       77.5,
+       53
+      ]
+     ],
+     "why": "Angular pieces mean a short trip. Rounded pieces mean a long trip."
+    },
+    {
+     "t": "sort",
+     "q": "Clastic, chemical or biogenic?",
+     "bins": [
+      "Clastic",
+      "Chemical",
+      "Biogenic"
+     ],
+     "items": [
+      [
+       "Sandstone",
+       0
+      ],
+      [
+       "Travertine",
+       1
+      ],
+      [
+       "Coal",
+       2
+      ],
+      [
+       "Evaporite",
+       1
+      ],
+      [
+       "Breccia",
+       0
+      ],
+      [
+       "Coquina",
+       2
+      ],
+      [
+       "Claystone",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What is the reaction that turns feldspar into clay?",
+     "a": "Hydrolysis",
+     "hint": "The teacher said to remember this one"
+    },
+    {
+     "t": "match",
+     "q": "Match the rock to its grain size.",
+     "pairs": [
+      [
+       "Claystone",
+       "Under 0.004 mm"
+      ],
+      [
+       "Siltstone",
+       "0.004 to 0.0625 mm"
+      ],
+      [
+       "Sandstone",
+       "0.0625 to 2 mm"
+      ],
+      [
+       "Conglomerate",
+       "Over 2 mm, rounded"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which rock is like mudstone but splits into thin sheets?",
+     "a": "Shale",
+     "hint": "It is fissile"
+    },
+    {
+     "t": "lie",
+     "q": "Find the false one.",
+     "true": [
+      "A delta is transitional.",
+      "A desert is terrestrial."
+     ],
+     "lie": "A lagoon is marine.",
+     "why": "A lagoon is transitional, because it lies where land meets sea."
+    },
+    {
+     "t": "type",
+     "q": "Which rock is made of plants from old swamps?",
+     "a": "Coal",
+     "hint": "It is black and people burn it"
+    }
+   ]
+  }
+ ]
+}

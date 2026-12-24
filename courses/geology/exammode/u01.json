@@ -1,0 +1,382 @@
+{
+ "id": "u01",
+ "title": "The three rock families",
+ "big": "Every rock is born in one of three ways, and one kind can turn into another.",
+ "words": {
+  "became": "Turned into something.",
+  "brick": "A building block.",
+  "bricks": "Building blocks.",
+  "glued": "Stuck together.",
+  "pressed": "Pushed hard.",
+  "settled": "Sank down and stayed there."
+ },
+ "art": {
+  "cycle": "<svg viewBox='0 0 340 230'><rect x='12' y='20' width='96' height='44' rx='10' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='2'/><rect x='232' y='20' width='96' height='44' rx='10' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='2'/><rect x='232' y='166' width='96' height='44' rx='10' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='2'/><rect x='12' y='166' width='96' height='44' rx='10' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='2'/><path d='M112 42 L220 42' fill='none' stroke='var(--ink)' stroke-width='2.5'/><polygon points='220,36 232,42 220,48' fill='var(--ink)'/><text x='170' y='32' font-size='11' text-anchor='middle' fill='var(--ink)'>breaks down,</text><text x='170' y='60' font-size='11' text-anchor='middle' fill='var(--ink)'>pressed and glued</text><path d='M280 66 L280 154' fill='none' stroke='var(--ink)' stroke-width='2.5'/><polygon points='274,154 280,166 286,154' fill='var(--ink)'/><text x='240' y='108' font-size='11' text-anchor='middle' fill='var(--ink)'>heat and</text><text x='240' y='122' font-size='11' text-anchor='middle' fill='var(--ink)'>pressure</text><path d='M228 188 L120 188' fill='none' stroke='var(--ink)' stroke-width='2.5'/><polygon points='120,182 108,188 120,194' fill='var(--ink)'/><text x='170' y='179' font-size='11' text-anchor='middle' fill='var(--ink)'>melts</text><path d='M60 164 L60 76' fill='none' stroke='var(--ink)' stroke-width='2.5'/><polygon points='54,76 60,64 66,76' fill='var(--ink)'/><text x='88' y='118' font-size='11' text-anchor='middle' fill='var(--ink)'>cools</text></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "Three ways to make a rock",
+   "src": "L3 slide 2, L4 slide 3, L5 slides 2-5",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Three families",
+     "b": "Geologists sort rocks by how they formed.",
+     "pts": [
+      [
+       "Igneous",
+       "melted rock that cooled and became solid"
+      ],
+      [
+       "Sedimentary",
+       "loose pieces that settled and became rock"
+      ],
+      [
+       "Metamorphic",
+       "an old rock changed by heat and pressure, still solid"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "How did it form? Tap the right family.",
+     "bins": [
+      "Igneous",
+      "Sedimentary",
+      "Metamorphic"
+     ],
+     "items": [
+      [
+       "Hot melt cooled down",
+       0
+      ],
+      [
+       "Loose sand settled and became rock",
+       1
+      ],
+      [
+       "An old rock was heated and squeezed",
+       2
+      ],
+      [
+       "Melted rock became solid",
+       0
+      ],
+      [
+       "Loose pieces were pressed and glued",
+       1
+      ],
+      [
+       "A solid rock changed but never melted",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The names tell you",
+     "pts": [
+      [
+       "Igneous",
+       "comes from <b>magma</b>, which is melted rock"
+      ],
+      [
+       "Sedimentary",
+       "comes from <b>sediment</b>, loose material that settles"
+      ],
+      [
+       "Metamorphic",
+       "simply means <b>changed</b>"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "Igneous rock comes from {magma}. Sedimentary rock comes from {sediment}. The word metamorphic means {changed}.",
+     "extra": [
+      "frozen",
+      "fossils"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "One example of each",
+     "pts": [
+      [
+       "Granite",
+       "igneous: magma that cooled underground"
+      ],
+      [
+       "Sandstone",
+       "sedimentary: sand grains glued together"
+      ],
+      [
+       "Marble",
+       "metamorphic: limestone changed by heat and pressure"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the rock to its family.",
+     "pairs": [
+      [
+       "Granite",
+       "Igneous"
+      ],
+      [
+       "Sandstone",
+       "Sedimentary"
+      ],
+      [
+       "Marble",
+       "Metamorphic"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Bricks and the big circle",
+   "src": "L2 step 1, L5 slides 42-44",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Mineral or rock?",
+     "b": "Minerals are like LEGO bricks. A rock is what you build from them.<br>Granite is built from three kinds of brick: <b>quartz</b>, <b>feldspar</b> and <b>mica</b>."
+    },
+    {
+     "t": "sort",
+     "q": "Is it a brick or the finished build?",
+     "bins": [
+      "Mineral",
+      "Rock"
+     ],
+     "items": [
+      [
+       "Quartz",
+       0
+      ],
+      [
+       "Granite",
+       1
+      ],
+      [
+       "Feldspar",
+       0
+      ],
+      [
+       "Sandstone",
+       1
+      ],
+      [
+       "Mica",
+       0
+      ],
+      [
+       "Marble",
+       1
+      ]
+     ],
+     "why": "Quartz, feldspar and mica are the bricks. Granite, sandstone and marble are rocks."
+    },
+    {
+     "t": "learn",
+     "h": "Rocks get recycled",
+     "b": "Magma cools into igneous rock. At the surface it breaks down into sediment. Pressed and glued, sediment becomes sedimentary rock."
+    },
+    {
+     "t": "order",
+     "q": "Start with magma. What comes next?",
+     "items": [
+      "Magma",
+      "Igneous rock",
+      "Sediment",
+      "Sedimentary rock"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The circle closes",
+     "b": "Sedimentary rock gets dragged deep into the Earth. Heat and pressure change it into metamorphic rock. If that melts, it is magma again. This is the <b>rock cycle</b>."
+    },
+    {
+     "t": "label",
+     "q": "Put the names in the rock cycle. Read the arrows.",
+     "art": "cycle",
+     "spots": [
+      [
+       "Igneous rock",
+       17.6,
+       18.3
+      ],
+      [
+       "Sedimentary rock",
+       82.4,
+       18.3
+      ],
+      [
+       "Metamorphic rock",
+       82.4,
+       81.7
+      ],
+      [
+       "Magma",
+       17.6,
+       81.7
+      ]
+     ],
+     "why": "Magma cools into igneous rock, that becomes sedimentary rock, that becomes metamorphic rock, and that melts."
+    },
+    {
+     "t": "learn",
+     "h": "There are shortcuts",
+     "b": "Metamorphic rock that comes back up can break down into sediment. Igneous rock can also turn straight into metamorphic rock."
+    },
+    {
+     "t": "lie",
+     "q": "Two are true. Find the false one.",
+     "true": [
+      "Igneous rock can turn straight into metamorphic rock.",
+      "Metamorphic rock can break down into sediment."
+     ],
+     "lie": "Metamorphic rock can never change again.",
+     "why": "Rocks keep changing. Metamorphic rock can melt, or break down into sediment."
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "sort",
+     "q": "Which family is it?",
+     "bins": [
+      "Igneous",
+      "Sedimentary",
+      "Metamorphic"
+     ],
+     "items": [
+      [
+       "Granite",
+       0
+      ],
+      [
+       "Sandstone",
+       1
+      ],
+      [
+       "Marble",
+       2
+      ],
+      [
+       "Comes from magma",
+       0
+      ],
+      [
+       "Comes from sediment",
+       1
+      ],
+      [
+       "Changed while still solid",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which rock family forms when magma cools?",
+     "a": "Igneous",
+     "alt": [
+      "igneous rock",
+      "igneous rocks",
+      "magmatic"
+     ],
+     "hint": "Granite belongs to it"
+    },
+    {
+     "t": "pick",
+     "q": "Which one is a mineral, not a rock?",
+     "a": "Quartz",
+     "w": [
+      "Granite",
+      "Marble",
+      "Sandstone"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which rock family has a name that means changed?",
+     "a": "Metamorphic",
+     "alt": [
+      "metamorphic rock",
+      "metamorphic rocks"
+     ],
+     "hint": "Marble belongs to it"
+    },
+    {
+     "t": "match",
+     "q": "What does each step make?",
+     "pairs": [
+      [
+       "Magma cools",
+       "Igneous rock"
+      ],
+      [
+       "Sediment is pressed and glued",
+       "Sedimentary rock"
+      ],
+      [
+       "Heat and pressure change a solid rock",
+       "Metamorphic rock"
+      ],
+      [
+       "Rock melts",
+       "Magma"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What do we call loose rock material that settles?",
+     "a": "Sediment",
+     "alt": [
+      "sediments"
+     ],
+     "hint": "Sandstone is made from it"
+    },
+    {
+     "t": "label",
+     "q": "Last one: fill in the rock cycle again.",
+     "art": "cycle",
+     "spots": [
+      [
+       "Igneous rock",
+       17.6,
+       18.3
+      ],
+      [
+       "Sedimentary rock",
+       82.4,
+       18.3
+      ],
+      [
+       "Metamorphic rock",
+       82.4,
+       81.7
+      ],
+      [
+       "Magma",
+       17.6,
+       81.7
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

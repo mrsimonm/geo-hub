@@ -1,0 +1,778 @@
+{
+ "id": "u05",
+ "title": "Minerals",
+ "big": "The bricks of every rock. For the 22 minerals you only need the name and the use.",
+ "words": {
+  "decoration": "Something used only to look nice.",
+  "dries": "Loses its water.",
+  "opal": "A stone with shimmering colours, used in jewellery.",
+  "passport": "A document that shows who you are.",
+  "polishing": "Rubbing something until it is smooth."
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "What counts as a mineral",
+   "src": "L2 slides 2-11 and 20",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Is it a mineral?",
+     "b": "A mineral is natural and solid. Its atoms sit in an ordered pattern: it is <b>crystalline</b>.<br>Glass, obsidian and opal have no such order. They are <b>amorphous</b>, so they are not minerals."
+    },
+    {
+     "t": "sort",
+     "q": "Mineral or not?",
+     "bins": [
+      "Mineral",
+      "Not a mineral"
+     ],
+     "items": [
+      [
+       "Quartz",
+       0
+      ],
+      [
+       "Obsidian",
+       1
+      ],
+      [
+       "Calcite",
+       0
+      ],
+      [
+       "Glass",
+       1
+      ],
+      [
+       "Feldspar",
+       0
+      ],
+      [
+       "Opal",
+       1
+      ]
+     ],
+     "why": "No ordered pattern inside means no mineral."
+    },
+    {
+     "t": "learn",
+     "h": "Three atom words",
+     "b": "An atom has protons, neutrons and electrons.",
+     "pts": [
+      [
+       "Element",
+       "set by the number of <b>protons</b>"
+      ],
+      [
+       "Ion",
+       "changed number of <b>electrons</b>, so it has a charge"
+      ],
+      [
+       "Isotope",
+       "changed number of <b>neutrons</b>, so a different weight"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the word to the particle that decides it.",
+     "pairs": [
+      [
+       "Element",
+       "Protons"
+      ],
+      [
+       "Ion",
+       "Electrons"
+      ],
+      [
+       "Isotope",
+       "Neutrons"
+      ]
+     ],
+     "why": "Protons are the passport, electrons the charge, neutrons the weight."
+    },
+    {
+     "t": "learn",
+     "h": "Two kinds of ion",
+     "pts": [
+      [
+       "Cation",
+       "positive, it has fewer electrons. The t looks like a plus"
+      ],
+      [
+       "Anion",
+       "negative, it has more electrons"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Cation or anion?",
+     "bins": [
+      "Cation",
+      "Anion"
+     ],
+     "items": [
+      [
+       "Positive charge",
+       0
+      ],
+      [
+       "Negative charge",
+       1
+      ],
+      [
+       "Fewer electrons",
+       0
+      ],
+      [
+       "More electrons",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "How to test and sort them",
+   "src": "L2 slides 25-28 and 32-58",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Break it, rub it",
+     "pts": [
+      [
+       "Streak",
+       "the colour of its powder. It can differ from the colour you see"
+      ],
+      [
+       "Cleavage",
+       "it breaks along flat planes"
+      ],
+      [
+       "Fracture",
+       "it breaks without flat planes"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "A grey mineral can leave a red {streak}. Breaking along flat planes is {cleavage}. Breaking without them is {fracture}.",
+     "extra": [
+      "weight",
+      "melting"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three more tests",
+     "pts": [
+      [
+       "Hardness",
+       "tested by scratching. Mohs scale: 1 is talc, 10 is diamond"
+      ],
+      [
+       "Luster",
+       "how it reflects light"
+      ],
+      [
+       "Density",
+       "how heavy it is for its size"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the property to what it tells you.",
+     "pairs": [
+      [
+       "Hardness",
+       "How easily it gets scratched"
+      ],
+      [
+       "Luster",
+       "How it reflects light"
+      ],
+      [
+       "Density",
+       "How heavy it is for its size"
+      ],
+      [
+       "Streak",
+       "The colour of its powder"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Do not mix these three",
+     "pts": [
+      [
+       "Sulfide",
+       "metal plus sulfur (S). Example: pyrite. Many are metal ores"
+      ],
+      [
+       "Sulfate",
+       "metal plus sulfur <b>and oxygen</b> (SO₄). Example: gypsum"
+      ],
+      [
+       "Oxide",
+       "oxygen, no sulfur: hematite. In this course quartz is here too"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which class is it?",
+     "bins": [
+      "Sulfide",
+      "Sulfate",
+      "Oxide"
+     ],
+     "items": [
+      [
+       "Pyrite",
+       0
+      ],
+      [
+       "Gypsum",
+       1
+      ],
+      [
+       "Quartz",
+       2
+      ],
+      [
+       "Sulfur without oxygen",
+       0
+      ],
+      [
+       "Sulfur with oxygen",
+       1
+      ],
+      [
+       "Hematite",
+       2
+      ]
+     ],
+     "why": "Quartz is SiO₂. This course lists it with the oxides."
+    },
+    {
+     "t": "learn",
+     "h": "Three more classes",
+     "pts": [
+      [
+       "Silicates",
+       "metal plus silicon and oxygen (SiO₄), over 90 % of the Earth's crust"
+      ],
+      [
+       "Carbonates",
+       "contain CO₃, many react with acid, like calcite"
+      ],
+      [
+       "Halides",
+       "form when salty water dries out, like halite"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the class to its clue.",
+     "pairs": [
+      [
+       "Silicates",
+       "Over 90 % of the Earth's crust"
+      ],
+      [
+       "Carbonates",
+       "Many react with acid"
+      ],
+      [
+       "Halides",
+       "Left when salty water dries out"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Metals, pencils and glass",
+   "src": "L2 slides 38-50, L2 step 7",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Name and use, part 1",
+     "b": "The teacher wants only the name and the use.",
+     "pts": [
+      [
+       "Graphite",
+       "pencils, batteries"
+      ],
+      [
+       "Diamond",
+       "gemstones, cutting tools"
+      ],
+      [
+       "Quartz",
+       "glass, electronics"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the mineral to its use.",
+     "pairs": [
+      [
+       "Graphite",
+       "Pencils"
+      ],
+      [
+       "Diamond",
+       "Cutting tools"
+      ],
+      [
+       "Quartz",
+       "Glass"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Name and use, part 2",
+     "b": "An <b>ore</b> is rock we mine for a metal.",
+     "pts": [
+      [
+       "Galena",
+       "main ore of lead"
+      ],
+      [
+       "Chalcopyrite",
+       "main ore of copper"
+      ],
+      [
+       "Pyrite",
+       "used to make sulfuric acid"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the mineral to its use.",
+     "pairs": [
+      [
+       "Galena",
+       "Lead ore"
+      ],
+      [
+       "Chalcopyrite",
+       "Copper ore"
+      ],
+      [
+       "Pyrite",
+       "Sulfuric acid"
+      ]
+     ],
+     "why": "Galena and lead both have an L."
+    },
+    {
+     "t": "learn",
+     "h": "The two iron ores",
+     "b": "<b>Hematite</b> and <b>magnetite</b> are the major iron ores.<br>Trap: pyrite contains iron too, but it is mainly used for sulfuric acid."
+    },
+    {
+     "t": "sort",
+     "q": "Is it a major iron ore?",
+     "bins": [
+      "Major iron ore",
+      "Other main use"
+     ],
+     "items": [
+      [
+       "Hematite",
+       0
+      ],
+      [
+       "Pyrite",
+       1
+      ],
+      [
+       "Magnetite",
+       0
+      ],
+      [
+       "Galena",
+       1
+      ],
+      [
+       "Chalcopyrite",
+       1
+      ],
+      [
+       "Graphite",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Kitchen, building, bathroom",
+   "src": "L2 slides 56-59, L2 steps 7-8",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Name and use, part 3",
+     "pts": [
+      [
+       "Halite",
+       "table salt, salt for icy roads"
+      ],
+      [
+       "Calcite",
+       "cement and lime"
+      ],
+      [
+       "Zeolite",
+       "water softeners"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the mineral to its use.",
+     "pairs": [
+      [
+       "Halite",
+       "Table salt"
+      ],
+      [
+       "Calcite",
+       "Cement and lime"
+      ],
+      [
+       "Zeolite",
+       "Water softeners"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Name and use, part 4",
+     "pts": [
+      [
+       "Kaolinite (clay)",
+       "porcelain and paper"
+      ],
+      [
+       "Muscovite (white mica)",
+       "electrical insulators, cosmetics"
+      ],
+      [
+       "Garnet",
+       "abrasive, which means it grinds and polishes"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the mineral to its use.",
+     "pairs": [
+      [
+       "Kaolinite",
+       "Porcelain and paper"
+      ],
+      [
+       "Muscovite",
+       "Electrical insulators"
+      ],
+      [
+       "Garnet",
+       "Grinding and polishing"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Name and use, part 5",
+     "pts": [
+      [
+       "K-feldspar",
+       "ceramics (fired clay, like tiles) and glass"
+      ],
+      [
+       "Plagioclase",
+       "ceramics and filler"
+      ],
+      [
+       "Olivine",
+       "material that resists great heat, also a gemstone"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "The two feldspars, K-feldspar and plagioclase, are used for {ceramics}. {Olivine} is used where a material must resist great heat.",
+     "extra": [
+      "pencils",
+      "Halite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "title": "Five without a big use",
+   "src": "L2 step 8",
+   "items": [
+    {
+     "t": "learn",
+     "h": "No use can be the right answer",
+     "b": "These three dark minerals build many rocks but have no major industrial use: <b>pyroxene</b>, <b>amphibole</b> and <b>biotite</b> (black mica)."
+    },
+    {
+     "t": "sort",
+     "q": "Does industry use it?",
+     "bins": [
+      "Has a use",
+      "No major use"
+     ],
+     "items": [
+      [
+       "Pyroxene",
+       1
+      ],
+      [
+       "Muscovite",
+       0
+      ],
+      [
+       "Biotite",
+       1
+      ],
+      [
+       "Garnet",
+       0
+      ],
+      [
+       "Amphibole",
+       1
+      ],
+      [
+       "Zeolite",
+       0
+      ]
+     ],
+     "why": "White mica (muscovite) is useful, black mica (biotite) is not."
+    },
+    {
+     "t": "learn",
+     "h": "Two green ones",
+     "pts": [
+      [
+       "Chlorite",
+       "no industrial use"
+      ],
+      [
+       "Epidote",
+       "no major use, sometimes ornamental (for decoration)"
+      ]
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "Find the false one.",
+     "true": [
+      "Chlorite has no industrial use.",
+      "Epidote is sometimes used for decoration."
+     ],
+     "lie": "Biotite is used for electrical insulators.",
+     "why": "That is muscovite, the white mica. Biotite has no major use."
+    },
+    {
+     "t": "sort",
+     "q": "Which metal do we get from it?",
+     "bins": [
+      "Iron",
+      "Copper",
+      "Lead"
+     ],
+     "items": [
+      [
+       "Hematite",
+       0
+      ],
+      [
+       "Galena",
+       2
+      ],
+      [
+       "Chalcopyrite",
+       1
+      ],
+      [
+       "Magnetite",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Mixed round. Match the use.",
+     "pairs": [
+      [
+       "Calcite",
+       "Cement and lime"
+      ],
+      [
+       "Quartz",
+       "Glass and electronics"
+      ],
+      [
+       "Pyrite",
+       "Sulfuric acid"
+      ],
+      [
+       "Kaolinite",
+       "Porcelain and paper"
+      ],
+      [
+       "Graphite",
+       "Pencils"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "match",
+     "q": "Match the mineral to its use.",
+     "pairs": [
+      [
+       "Halite",
+       "Table salt"
+      ],
+      [
+       "Diamond",
+       "Cutting tools"
+      ],
+      [
+       "Kaolinite",
+       "Porcelain and paper"
+      ],
+      [
+       "Muscovite",
+       "Electrical insulators"
+      ],
+      [
+       "Calcite",
+       "Cement and lime"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which mineral is the main ore of lead?",
+     "a": "Galena",
+     "hint": "It has an L in it, like lead"
+    },
+    {
+     "t": "sort",
+     "q": "Use or no major use?",
+     "bins": [
+      "Has a use",
+      "No major use"
+     ],
+     "items": [
+      [
+       "Graphite",
+       0
+      ],
+      [
+       "Pyroxene",
+       1
+      ],
+      [
+       "Chlorite",
+       1
+      ],
+      [
+       "Quartz",
+       0
+      ],
+      [
+       "Amphibole",
+       1
+      ],
+      [
+       "Garnet",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Same element, different number of neutrons. What is it called?",
+     "a": "Isotope",
+     "alt": [
+      "isotopes",
+      "an isotope"
+     ],
+     "hint": "The weight is different, the element is the same"
+    },
+    {
+     "t": "lie",
+     "q": "Find the false one.",
+     "true": [
+      "Hematite is a major iron ore.",
+      "Chalcopyrite is a copper ore."
+     ],
+     "lie": "Pyrite is the most important iron ore.",
+     "why": "Pyrite is mainly used for sulfuric acid. Hematite and magnetite are the major iron ores."
+    },
+    {
+     "t": "fill",
+     "q": "Metal plus sulfur alone is a {sulfide}. With oxygen too, it is a {sulfate}. Over 90 % of the crust is made of {silicates}.",
+     "extra": [
+      "halides"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What do we call the colour of a mineral's powder?",
+     "a": "Streak",
+     "hint": "You rub the mineral on a porcelain plate"
+    },
+    {
+     "t": "pick",
+     "q": "Which one is not a mineral?",
+     "a": "Obsidian",
+     "w": [
+      "Olivine",
+      "Magnetite",
+      "Biotite"
+     ],
+     "why": "Obsidian is glass, it has no ordered pattern inside."
+    },
+    {
+     "t": "type",
+     "q": "Which mineral is used in water softeners?",
+     "a": "Zeolite",
+     "alt": [
+      "zeolites"
+     ],
+     "hint": "It is a silicate full of tiny holes"
+    }
+   ]
+  }
+ ]
+}

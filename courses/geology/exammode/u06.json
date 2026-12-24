@@ -1,0 +1,723 @@
+{
+ "id": "u06",
+ "title": "Inside the Earth",
+ "big": "The Earth has layers, like a peach. Split them by what they are made of, or by how they behave.",
+ "words": {
+  "behaves": "What it does, how it acts.",
+  "clue": "A small sign that helps you find out something.",
+  "clues": "Small signs that help you find out something.",
+  "drilled": "Made or taken with a drill, a tool that cuts holes.",
+  "mini": "Very small.",
+  "slice": "A piece cut out, like a slice of cake.",
+  "story": "What happened to it.",
+  "wearing": "Wearing down means slowly getting smaller by rubbing and breaking."
+ },
+ "art": {
+  "wedge3": "<svg viewBox='0 0 320 240'><path d='M160 232 L40.2 47.5 A220 220 0 0 1 279.8 47.5 Z' fill='var(--ok-soft)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><path d='M160 232 L53.3 67.6 A196 196 0 0 1 266.7 67.6 Z' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><path d='M160 232 L105.5 148.1 A100 100 0 0 1 214.5 148.1 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/></svg>",
+  "wedge5": "<svg viewBox='0 0 320 240'><path d='M160 232 L40.2 47.5 A220 220 0 0 1 279.8 47.5 Z' fill='var(--ok-soft)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><path d='M160 232 L58.7 76 A186 186 0 0 1 261.3 76 Z' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><path d='M160 232 L78.3 106.2 A150 150 0 0 1 241.7 106.2 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><path d='M160 232 L105.5 148.1 A100 100 0 0 1 214.5 148.1 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><path d='M160 232 L131.7 188.4 A52 52 0 0 1 188.3 188.4 Z' fill='var(--ana-soft)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "Three layers by material",
+   "src": "L6 slides 10 to 12",
+   "items": [
+    {
+     "t": "learn",
+     "h": "The Earth is like a peach",
+     "b": "Split the Earth by what it is <b>made of</b>. You get three <b>chemical layers</b>.",
+     "pts": [
+      [
+       "Crust",
+       "the thin rocky skin"
+      ],
+      [
+       "Mantle",
+       "the thick rock layer in the middle"
+      ],
+      [
+       "Core",
+       "the metal ball in the centre"
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "This is a slice of the Earth. Find the three layers.",
+     "art": "wedge3",
+     "spots": [
+      [
+       "Crust",
+       50,
+       10
+      ],
+      [
+       "Mantle",
+       50,
+       35
+      ],
+      [
+       "Core",
+       50,
+       70
+      ]
+     ],
+     "why": "Real crust is much thinner than in this drawing."
+    },
+    {
+     "t": "learn",
+     "h": "What each layer is made of",
+     "pts": [
+      [
+       "Crust",
+       "<b>granite</b> and <b>basalt</b>"
+      ],
+      [
+       "Mantle",
+       "<b>peridotite</b>, a heavy rock"
+      ],
+      [
+       "Core",
+       "<b>iron and nickel</b>, a metal mix (Ni-Fe alloy)"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Where does it belong?",
+     "bins": [
+      "Crust",
+      "Mantle",
+      "Core"
+     ],
+     "items": [
+      [
+       "Granite",
+       0
+      ],
+      [
+       "Peridotite",
+       1
+      ],
+      [
+       "Nickel and iron",
+       2
+      ],
+      [
+       "Basalt",
+       0
+      ],
+      [
+       "The thick rock layer",
+       1
+      ],
+      [
+       "The metal ball",
+       2
+      ],
+      [
+       "The thin skin",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Two borders with names",
+     "b": "A sharp border inside the Earth is called a <b>discontinuity</b>.",
+     "pts": [
+      [
+       "Moho",
+       "the border between crust and mantle"
+      ],
+      [
+       "Gutenberg",
+       "the border between mantle and core"
+      ]
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Travel from the surface to the centre. What comes first?",
+     "items": [
+      "Crust",
+      "Moho",
+      "Mantle",
+      "Gutenberg discontinuity",
+      "Core"
+     ],
+     "why": "Moho is the mini one near the top. Gutenberg is the giant one deep down."
+    },
+    {
+     "t": "learn",
+     "h": "How deep?",
+     "b": "The Moho depth changes because the crust is thin in some places and thick in others.",
+     "pts": [
+      [
+       "Moho",
+       "5 to 70 km deep"
+      ],
+      [
+       "Gutenberg",
+       "2900 km deep"
+      ],
+      [
+       "Centre of the Earth",
+       "6378 km deep"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the place with its depth.",
+     "pairs": [
+      [
+       "Moho",
+       "5 to 70 km"
+      ],
+      [
+       "Gutenberg discontinuity",
+       "2900 km"
+      ],
+      [
+       "Centre of the Earth",
+       "6378 km"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Five layers by behaviour",
+   "src": "L6 slides 17 to 19 and the class worksheet (slide 26)",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Stiff or slowly flowing?",
+     "b": "Now ask how a layer <b>behaves</b>.",
+     "pts": [
+      [
+       "Lithosphere",
+       "<b>rigid</b> (stiff). It is the crust plus the top of the mantle"
+      ],
+      [
+       "Asthenosphere",
+       "<b>plastic</b>: it flows very slowly. It lies under the lithosphere"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "The {lithosphere} is rigid. It is the crust plus the top of the {mantle}. Below it lies the plastic {asthenosphere}.",
+     "extra": [
+      "core"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three deeper layers",
+     "pts": [
+      [
+       "Mesosphere",
+       "the lower mantle. <b>Rigid</b> again"
+      ],
+      [
+       "Outer core",
+       "<b>liquid</b> metal"
+      ],
+      [
+       "Inner core",
+       "<b>rigid</b> metal. The huge pressure keeps it solid"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "How does each layer behave?",
+     "bins": [
+      "Rigid",
+      "Plastic",
+      "Liquid"
+     ],
+     "items": [
+      [
+       "Lithosphere",
+       0
+      ],
+      [
+       "Asthenosphere",
+       1
+      ],
+      [
+       "Outer core",
+       2
+      ],
+      [
+       "Mesosphere",
+       0
+      ],
+      [
+       "Inner core",
+       0
+      ]
+     ],
+     "why": "From the top: rigid, plastic, rigid, liquid, rigid."
+    },
+    {
+     "t": "order",
+     "q": "Put the five layers in order. Start at the surface.",
+     "items": [
+      "Lithosphere",
+      "Asthenosphere",
+      "Mesosphere",
+      "Outer core",
+      "Inner core"
+     ],
+     "why": "Trick: Lazy Ants March Over Ice."
+    },
+    {
+     "t": "label",
+     "q": "Now find them in the slice.",
+     "art": "wedge5",
+     "spots": [
+      [
+       "Lithosphere",
+       50,
+       12.1
+      ],
+      [
+       "Asthenosphere",
+       50,
+       26.7
+      ],
+      [
+       "Mesosphere",
+       50,
+       44.6
+      ],
+      [
+       "Outer core",
+       50,
+       65
+      ],
+      [
+       "Inner core",
+       50,
+       82.5
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "One Earth, two lists",
+     "b": "<b>Chemical</b> layers: what they are made of.<br><b>Physical</b> layers: how they behave.<br>Trap: the lithosphere is <b>not</b> the same as the crust. It also holds the top of the mantle."
+    },
+    {
+     "t": "sort",
+     "q": "Which list is it from?",
+     "bins": [
+      "Chemical (made of)",
+      "Physical (behaves)"
+     ],
+     "items": [
+      [
+       "Crust",
+       0
+      ],
+      [
+       "Lithosphere",
+       1
+      ],
+      [
+       "Mantle",
+       0
+      ],
+      [
+       "Asthenosphere",
+       1
+      ],
+      [
+       "Core",
+       0
+      ],
+      [
+       "Mesosphere",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "How do we know?",
+   "src": "L6 slides 7, 8, 13 to 16 and 20 to 28",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Rocks that tell secrets",
+     "b": "Nobody has ever taken a sample of the core. So we look for clues.",
+     "pts": [
+      [
+       "Xenolith",
+       "deep rock carried up by magma"
+      ],
+      [
+       "Ophiolite",
+       "a piece of oceanic crust now lying on land"
+      ],
+      [
+       "Meteorite",
+       "rock from space, made of the same material as the Earth"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the clue with its story.",
+     "pairs": [
+      [
+       "Xenolith",
+       "Carried up from the deep by magma"
+      ],
+      [
+       "Ophiolite",
+       "Oceanic crust, now on land"
+      ],
+      [
+       "Meteorite",
+       "Came from space"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Waves and a compass",
+     "pts": [
+      [
+       "Seismic waves",
+       "start in earthquakes. Their speed shows how rigid and dense the rock is"
+      ],
+      [
+       "Magnetic field",
+       "made by moving liquid metal in the outer core. This is the <b>geodynamo</b>"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "{Earthquakes} send seismic waves through the Earth. The {liquid} outer core makes the {magnetic} field.",
+     "extra": [
+      "Oceans",
+      "rigid"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Heat from inside and outside",
+     "b": "Inside heat moves plates and makes magma. The Sun drives weather and wears rocks down.",
+     "pts": [
+      [
+       "Primordial heat",
+       "inside, left over from the birth of the Earth"
+      ],
+      [
+       "Radiogenic heat",
+       "inside, from radioactive atoms (K, Th, U)"
+      ],
+      [
+       "Solar energy",
+       "outside, from the Sun"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Is it about heat from inside the Earth, or from outside?",
+     "bins": [
+      "Inside heat",
+      "Heat from the Sun"
+     ],
+     "items": [
+      [
+       "Primordial heat",
+       0
+      ],
+      [
+       "Solar energy",
+       1
+      ],
+      [
+       "Radiogenic heat",
+       0
+      ],
+      [
+       "Wind and weather",
+       1
+      ],
+      [
+       "Moving plates",
+       0
+      ],
+      [
+       "Rocks wearing down",
+       1
+      ],
+      [
+       "New magma",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false?",
+     "true": [
+      "The inner core is rigid because of the huge pressure",
+      "Radiogenic heat comes from radioactive atoms"
+     ],
+     "lie": "Scientists have drilled samples out of the core",
+     "why": "Nobody has a sample of the core. We only have indirect clues."
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Ocean crust or land crust",
+   "src": "L6 slides 29 to 33",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Two kinds of crust",
+     "pts": [
+      [
+       "Oceanic crust",
+       "thin and heavy (dense). Made of basalt and gabbro"
+      ],
+      [
+       "Continental crust",
+       "thick and light. Made of all kinds of rock"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which crust is it?",
+     "bins": [
+      "Oceanic",
+      "Continental"
+     ],
+     "items": [
+      [
+       "Thin",
+       0
+      ],
+      [
+       "Thick",
+       1
+      ],
+      [
+       "Dense (heavy)",
+       0
+      ],
+      [
+       "Light",
+       1
+      ],
+      [
+       "Basalt and gabbro",
+       0
+      ],
+      [
+       "All kinds of rock",
+       1
+      ]
+     ],
+     "why": "The light continental crust floats higher. That is why it is land."
+    },
+    {
+     "t": "learn",
+     "h": "The numbers",
+     "pts": [
+      [
+       "Oceanic crust",
+       "5 to 7 km thick. Young: up to about 200 million years"
+      ],
+      [
+       "Continental crust",
+       "on average 35 km thick. Old: up to billions of years"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the number.",
+     "pairs": [
+      [
+       "Oceanic thickness",
+       "5 to 7 km"
+      ],
+      [
+       "Continental thickness",
+       "35 km on average"
+      ],
+      [
+       "Oldest oceanic crust",
+       "About 200 million years"
+      ],
+      [
+       "Oldest continental crust",
+       "Billions of years"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Where ocean crust is born",
+     "b": "Oceanic crust forms at <b>mid-ocean ridges</b>. These are long mountain chains under the sea, where the mantle melts. That is why ocean crust is youngest at the ridge."
+    },
+    {
+     "t": "pick",
+     "q": "Where does new oceanic crust form?",
+     "a": "At mid-ocean ridges",
+     "w": [
+      "In old continents",
+      "In the outer core",
+      "At the Gutenberg border"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "fill",
+     "q": "Worksheet: the mantle is made of {peridotite} and the core of {nickel and iron}. The asthenosphere is {plastic}, the outer core is {liquid}.",
+     "extra": [
+      "granite",
+      "rigid"
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Tap the right place.",
+     "art": "wedge3",
+     "spots": [
+      [
+       "Moho",
+       50,
+       15
+      ],
+      [
+       "Gutenberg",
+       50,
+       55
+      ],
+      [
+       "Earth centre",
+       50,
+       92
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What is the border between crust and mantle called?",
+     "a": "Moho",
+     "alt": [
+      "Mohorovicic",
+      "Moho discontinuity",
+      "Mohorovicic discontinuity"
+     ]
+    },
+    {
+     "t": "order",
+     "q": "From the surface down.",
+     "items": [
+      "Lithosphere",
+      "Asthenosphere",
+      "Mesosphere",
+      "Outer core",
+      "Inner core"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which layer is the rigid shell made of crust plus the top of the mantle?",
+     "a": "Lithosphere"
+    },
+    {
+     "t": "sort",
+     "q": "Oceanic or continental crust?",
+     "bins": [
+      "Oceanic",
+      "Continental"
+     ],
+     "items": [
+      [
+       "5 to 7 km thick",
+       0
+      ],
+      [
+       "About 35 km thick",
+       1
+      ],
+      [
+       "Dense (heavy)",
+       0
+      ],
+      [
+       "Light",
+       1
+      ],
+      [
+       "Young",
+       0
+      ],
+      [
+       "Up to billions of years old",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the place with its depth.",
+     "pairs": [
+      [
+       "Moho",
+       "5 to 70 km"
+      ],
+      [
+       "Gutenberg discontinuity",
+       "2900 km"
+      ],
+      [
+       "Centre of the Earth",
+       "6378 km"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which layer is liquid metal?",
+     "a": "Outer core"
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false?",
+     "true": [
+      "Seismic waves are made by earthquakes",
+      "The liquid outer core makes the magnetic field"
+     ],
+     "lie": "The lithosphere is another word for the crust",
+     "why": "The lithosphere is the crust plus the top of the mantle."
+    }
+   ]
+  }
+ ]
+}
