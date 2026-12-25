@@ -20,5 +20,172 @@
   "u10.json",
   "u11.json",
   "u14.json"
- ]
+ ],
+ "fast": {
+  "password": "exam",
+  "note": "Picked from what the teacher said in class and wrote on the slides, then the main idea of each lecture.",
+  "chapters": [
+   {
+    "id": "ign",
+    "title": "Rocks from melt",
+    "steps": [
+     ["u01-l1", "The base for every rock sample"],
+     ["u01-l2", "The rock cycle"],
+     ["u02-l1", "The base for the rock names"],
+     ["u02-l2", "You must write the texture of a real rock", 1],
+     ["u02-l3", "The slide says: what you need to know", 1]
+    ]
+   },
+   {
+    "id": "sed",
+    "title": "Rocks from pieces",
+    "steps": [
+     ["u03-l1", "The teacher: remember hydrolysis", 1],
+     ["u03-l3", "How these rocks get their names"],
+     ["u03-l4", "The other two kinds"]
+    ]
+   },
+   {
+    "id": "met",
+    "title": "Rocks that changed",
+    "steps": [
+     ["u04-l1", "What changes a rock"],
+     ["u04-l3", "The teacher: you must recognise these rocks", 1],
+     ["u04-l4", "The teacher: you must recognise these rocks", 1]
+    ]
+   },
+   {
+    "id": "min",
+    "title": "The 22 minerals",
+    "steps": [
+     ["u05-l1", "What counts as a mineral"],
+     ["u05-l6", "The teacher: I will want you to remember this", 1],
+     ["u05-l3", "The teacher: learn the name and the use", 1],
+     ["u05-l4", "The teacher: learn the name and the use", 1],
+     ["u05-l5", "The teacher: learn the name and the use", 1]
+    ]
+   },
+   {
+    "id": "sample",
+    "title": "The rock samples",
+    "steps": [
+     ["u12-l1", "Exactly what you write in the exam", 1],
+     ["u12-l2", "Minerals are part of the answer", 1],
+     ["u12-l4", "The teacher: know how the triangle works", 1],
+     ["u13-l1", "Real samples are in the exam", 1],
+     ["u13-l2", "Real samples are in the exam", 1],
+     ["u13-l3", "Real samples are in the exam", 1]
+    ],
+    "link": {
+     "id": "rocks",
+     "title": "Rock samples from photos",
+     "href": "https://mrsimonm.github.io/study-hub/rocks/#exam",
+     "text": "Now with photos: write minerals, texture, type and name, like in the exam. One round is 5 rocks. The photos open with your Rock ID password."
+    }
+   },
+   {
+    "id": "inside",
+    "title": "Inside the Earth and plates",
+    "steps": [
+     ["u06-l1", "The layers by material"],
+     ["u06-l2", "The layers by behaviour"],
+     ["u07-l1", "The words for the stress table"],
+     ["u07-l2", "The words for a fault"],
+     ["u07-l3", "The teacher: know how to describe a fault", 1],
+     ["u07-l5", "A drawing to fill in, blank version on Moodle", 1],
+     ["u08-l1", "The three kinds of plate edge"],
+     ["u08-l3", "What happens when plates crash"]
+    ]
+   },
+   {
+    "id": "time",
+    "title": "Time",
+    "steps": [
+     ["u09-l1", "How to put layers in order"],
+     ["u09-l2", "How to get an age in years"],
+     ["u09-l3", "The time scale, in order", 1],
+     ["u09-l4", "The time scale, in order", 1],
+     ["u09-l5", "The dates from the slide", 1],
+     ["u10-l4", "The big five extinctions"]
+    ]
+   },
+   {
+    "id": "ore",
+    "title": "Resources and mining",
+    "steps": [
+     ["u11-l1", "The three groups"],
+     ["u11-l2", "The life of a mine"],
+     ["u11-l3", "How we dig"],
+     ["u14-l1", "The words of lecture 11"],
+     ["u14-l3", "How ore is made"]
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "id": "final",
+    "title": "Geology exam",
+    "n": 20,
+    "pass": 50,
+    "kinds": ["pick", "pair", "odd", "lie", "next"],
+    "weekly": {
+     "need": 50,
+     "exam": 60,
+     "max": 42
+    },
+    "real": "The real exam is written: 90 minutes, with drawings to fill in and real rock samples. Practise the samples in Rock ID as well."
+   }
+  ],
+  "memoLinks": [
+   ["Time scale trainer", "https://mrsimonm.github.io/study-hub/memo/"]
+  ],
+  "skipWords": ["Course"],
+  "memo": [
+   {
+    "id": "min",
+    "title": "Minerals and their use",
+    "from": ["u05-l3-0", "u05-l3-2", "u05-l4-0", "u05-l4-2", "u05-l4-4", "u05-l5-2"]
+   },
+   {
+    "id": "time",
+    "title": "The time scale",
+    "from": ["u09-l3-5", "u09-l3-1", "u09-check-3", "u09-l4-3", "u09-l4-5", "u09-l5-0", "u09-l5-2", "u09-l5-4", "u10-l4-3"]
+   },
+   {
+    "id": "rocks",
+    "title": "Rocks: what they look like",
+    "from": ["u12-l2-0", "u12-l2-2", "u13-l3-2", "u13-l1-0", "u13-l1-2", "u13-l1-4", "u13-l2-4", "u13-l2-6"]
+   },
+   {
+    "id": "tex",
+    "title": "Textures",
+    "from": ["u02-l2-3", "u02-l2-5", "u13-l2-1"]
+   },
+   {
+    "id": "twin",
+    "title": "Rock twins and silica",
+    "from": ["u02-l1-3", "u02-l3-5", "u12-l2-5"]
+   },
+   {
+    "id": "size",
+    "title": "Grain sizes",
+    "from": ["u03-l3-8", "u03-check-5"]
+   },
+   {
+    "id": "meta",
+    "title": "The mud ladder and parent rocks",
+    "from": ["u04-l3-3", "u04-l4-5", "u04-l4-7"]
+   },
+   {
+    "id": "stress",
+    "title": "Stress, faults, plates",
+    "from": ["u07-l5-4", "u07-l3-0", "u08-l1-6"]
+   },
+   {
+    "id": "earth",
+    "title": "Layers of the Earth",
+    "from": ["u06-l1-5", "u06-l2-4", "u06-l1-7"]
+   }
+  ]
+ }
 }
