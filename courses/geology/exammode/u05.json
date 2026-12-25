@@ -7,13 +7,18 @@
   "dries": "Loses its water.",
   "opal": "A stone with shimmering colours, used in jewellery.",
   "passport": "A document that shows who you are.",
-  "polishing": "Rubbing something until it is smooth."
+  "polishing": "Rubbing something until it is smooth.",
+  "boron": "A chemical element with the symbol B.",
+  "families": "Groups of things that belong together.",
+  "fluorine": "A chemical element with the symbol F, a gas.",
+  "magnesium": "A chemical element with the symbol Mg, a light metal.",
+  "twenty": "The number 20."
  },
  "lessons": [
   {
    "id": "l1",
    "title": "What counts as a mineral",
-   "src": "L2 slides 2-11 and 20",
+   "src": "L2 slides 2-11 and 20-22",
    "items": [
     {
      "t": "learn",
@@ -132,6 +137,208 @@
        1
       ]
      ]
+    },
+    {
+     "t": "learn",
+     "h": "The pattern inside",
+     "b": "The ordered pattern of atoms is the <b>crystal lattice</b>. Its smallest piece, repeated again and again, is the <b>unit cell</b>. By the shape of that piece there are <b>seven crystal systems</b>. You do not need the angles."
+    },
+    {
+     "t": "fill",
+     "q": "The ordered pattern is the crystal {lattice}. Its smallest repeating piece is the unit {cell}. There are {seven} crystal systems.",
+     "extra": [
+      "twenty",
+      "atom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "title": "Families of elements",
+   "src": "L2 slides 12 to 15. The teacher: something I will want you to remember",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Look at the edges",
+     "b": "The periodic table puts related elements together.",
+     "pts": [
+      [
+       "Alkali metals",
+       "far left column: sodium, potassium"
+      ],
+      [
+       "Alkaline earth metals",
+       "the next column: magnesium, calcium"
+      ],
+      [
+       "Noble gases",
+       "far right column: helium, argon"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the family with its members.",
+     "pairs": [
+      [
+       "Alkali metals",
+       "Sodium and potassium"
+      ],
+      [
+       "Alkaline earth metals",
+       "Magnesium and calcium"
+      ],
+      [
+       "Noble gases",
+       "Helium and argon"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The middle and next to the edge",
+     "pts": [
+      [
+       "Transition metals",
+       "the big block in the middle: iron, copper, gold"
+      ],
+      [
+       "Halogens",
+       "next to the noble gases: fluorine, chlorine"
+      ],
+      [
+       "Metalloids",
+       "between metals and nonmetals: silicon, boron"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which family is it?",
+     "bins": [
+      "Transition metals",
+      "Halogens",
+      "Metalloids"
+     ],
+     "items": [
+      [
+       "Iron",
+       0
+      ],
+      [
+       "Chlorine",
+       1
+      ],
+      [
+       "Silicon",
+       2
+      ],
+      [
+       "Copper",
+       0
+      ],
+      [
+       "Fluorine",
+       1
+      ],
+      [
+       "Boron",
+       2
+      ],
+      [
+       "Gold",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The two rows below",
+     "pts": [
+      [
+       "Lanthanoids",
+       "the upper row. Also called <b>rare earth elements</b>"
+      ],
+      [
+       "Actinoids",
+       "the lower row, with uranium and thorium"
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Find the four families in the table.",
+     "art": "table",
+     "spots": [
+      [
+       "Alkali metals",
+       5.7,
+       38.4
+      ],
+      [
+       "Transition metals",
+       39.7,
+       50.0
+      ],
+      [
+       "Noble gases",
+       94.3,
+       18.7
+      ],
+      [
+       "Rare earth elements",
+       57.7,
+       77.7
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which family is it?",
+     "bins": [
+      "Actinoids",
+      "Noble gases",
+      "Alkali metals"
+     ],
+     "items": [
+      [
+       "Uranium",
+       0
+      ],
+      [
+       "Helium",
+       1
+      ],
+      [
+       "Sodium",
+       2
+      ],
+      [
+       "Thorium",
+       0
+      ],
+      [
+       "Argon",
+       1
+      ],
+      [
+       "Potassium",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What is the other name for the lanthanoids?",
+     "a": "Rare earth elements",
+     "alt": [
+      "rare earths",
+      "rare earth",
+      "rare earth element",
+      "rare earth metals"
+     ],
+     "hint": "Three words. They are often in the news because of mining"
     }
    ]
   },
@@ -774,5 +981,8 @@
     }
    ]
   }
- ]
+ ],
+ "art": {
+  "table": "<svg viewBox='0 0 330 190'><rect x='12' y='10' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='12' y='27' width='17' height='17' fill='var(--trap)' stroke='var(--card)' stroke-width='1'/><rect x='12' y='44' width='17' height='17' fill='var(--trap)' stroke='var(--card)' stroke-width='1'/><rect x='12' y='61' width='17' height='17' fill='var(--trap)' stroke='var(--card)' stroke-width='1'/><rect x='12' y='78' width='17' height='17' fill='var(--trap)' stroke='var(--card)' stroke-width='1'/><rect x='12' y='95' width='17' height='17' fill='var(--trap)' stroke='var(--card)' stroke-width='1'/><rect x='12' y='112' width='17' height='17' fill='var(--trap)' stroke='var(--card)' stroke-width='1'/><rect x='29' y='27' width='17' height='17' fill='var(--teach)' stroke='var(--card)' stroke-width='1'/><rect x='29' y='44' width='17' height='17' fill='var(--teach)' stroke='var(--card)' stroke-width='1'/><rect x='29' y='61' width='17' height='17' fill='var(--teach)' stroke='var(--card)' stroke-width='1'/><rect x='29' y='78' width='17' height='17' fill='var(--teach)' stroke='var(--card)' stroke-width='1'/><rect x='29' y='95' width='17' height='17' fill='var(--teach)' stroke='var(--card)' stroke-width='1'/><rect x='29' y='112' width='17' height='17' fill='var(--teach)' stroke='var(--card)' stroke-width='1'/><rect x='46' y='61' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='63' y='61' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='80' y='61' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='97' y='61' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='114' y='61' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='131' y='61' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='148' y='61' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='165' y='61' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='182' y='61' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='199' y='61' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='46' y='78' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='63' y='78' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='80' y='78' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='97' y='78' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='114' y='78' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='131' y='78' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='148' y='78' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='165' y='78' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='182' y='78' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='199' y='78' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='63' y='95' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='80' y='95' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='97' y='95' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='114' y='95' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='131' y='95' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='148' y='95' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='165' y='95' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='182' y='95' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='199' y='95' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='63' y='112' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='80' y='112' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='97' y='112' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='114' y='112' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='131' y='112' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='148' y='112' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='165' y='112' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='182' y='112' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='199' y='112' width='17' height='17' fill='var(--acc)' stroke='var(--card)' stroke-width='1'/><rect x='46' y='95' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='46' y='112' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='216' y='27' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='233' y='27' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='250' y='27' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='267' y='27' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='216' y='44' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='233' y='44' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='250' y='44' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='267' y='44' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='216' y='61' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='233' y='61' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='250' y='61' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='267' y='61' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='216' y='78' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='233' y='78' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='250' y='78' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='267' y='78' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='216' y='95' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='233' y='95' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='250' y='95' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='267' y='95' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='216' y='112' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='233' y='112' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='250' y='112' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='267' y='112' width='17' height='17' fill='var(--line)' stroke='var(--card)' stroke-width='1'/><rect x='284' y='27' width='17' height='17' fill='var(--ana)' stroke='var(--card)' stroke-width='1'/><rect x='284' y='44' width='17' height='17' fill='var(--ana)' stroke='var(--card)' stroke-width='1'/><rect x='284' y='61' width='17' height='17' fill='var(--ana)' stroke='var(--card)' stroke-width='1'/><rect x='284' y='78' width='17' height='17' fill='var(--ana)' stroke='var(--card)' stroke-width='1'/><rect x='284' y='95' width='17' height='17' fill='var(--ana)' stroke='var(--card)' stroke-width='1'/><rect x='284' y='112' width='17' height='17' fill='var(--ana)' stroke='var(--card)' stroke-width='1'/><rect x='301' y='10' width='17' height='17' fill='var(--ok)' stroke='var(--card)' stroke-width='1'/><rect x='301' y='27' width='17' height='17' fill='var(--ok)' stroke='var(--card)' stroke-width='1'/><rect x='301' y='44' width='17' height='17' fill='var(--ok)' stroke='var(--card)' stroke-width='1'/><rect x='301' y='61' width='17' height='17' fill='var(--ok)' stroke='var(--card)' stroke-width='1'/><rect x='301' y='78' width='17' height='17' fill='var(--ok)' stroke='var(--card)' stroke-width='1'/><rect x='301' y='95' width='17' height='17' fill='var(--ok)' stroke='var(--card)' stroke-width='1'/><rect x='301' y='112' width='17' height='17' fill='var(--ok)' stroke='var(--card)' stroke-width='1'/><rect x='63' y='139.2' width='17' height='17' fill='var(--teach-soft)' stroke='var(--card)' stroke-width='1'/><rect x='80' y='139.2' width='17' height='17' fill='var(--teach-soft)' stroke='var(--card)' stroke-width='1'/><rect x='97' y='139.2' width='17' height='17' fill='var(--teach-soft)' stroke='var(--card)' stroke-width='1'/><rect x='114' y='139.2' width='17' height='17' fill='var(--teach-soft)' stroke='var(--card)' stroke-width='1'/><rect x='131' y='139.2' width='17' height='17' fill='var(--teach-soft)' stroke='var(--card)' stroke-width='1'/><rect x='148' y='139.2' width='17' height='17' fill='var(--teach-soft)' stroke='var(--card)' stroke-width='1'/><rect x='165' y='139.2' width='17' height='17' fill='var(--teach-soft)' stroke='var(--card)' stroke-width='1'/><rect x='182' y='139.2' width='17' height='17' fill='var(--teach-soft)' stroke='var(--card)' stroke-width='1'/><rect x='199' y='139.2' width='17' height='17' fill='var(--teach-soft)' stroke='var(--card)' stroke-width='1'/><rect x='216' y='139.2' width='17' height='17' fill='var(--teach-soft)' stroke='var(--card)' stroke-width='1'/><rect x='233' y='139.2' width='17' height='17' fill='var(--teach-soft)' stroke='var(--card)' stroke-width='1'/><rect x='250' y='139.2' width='17' height='17' fill='var(--teach-soft)' stroke='var(--card)' stroke-width='1'/><rect x='267' y='139.2' width='17' height='17' fill='var(--teach-soft)' stroke='var(--card)' stroke-width='1'/><rect x='284' y='139.2' width='17' height='17' fill='var(--teach-soft)' stroke='var(--card)' stroke-width='1'/><rect x='301' y='139.2' width='17' height='17' fill='var(--teach-soft)' stroke='var(--card)' stroke-width='1'/><rect x='63' y='156.2' width='17' height='17' fill='var(--trap-soft)' stroke='var(--card)' stroke-width='1'/><rect x='80' y='156.2' width='17' height='17' fill='var(--trap-soft)' stroke='var(--card)' stroke-width='1'/><rect x='97' y='156.2' width='17' height='17' fill='var(--trap-soft)' stroke='var(--card)' stroke-width='1'/><rect x='114' y='156.2' width='17' height='17' fill='var(--trap-soft)' stroke='var(--card)' stroke-width='1'/><rect x='131' y='156.2' width='17' height='17' fill='var(--trap-soft)' stroke='var(--card)' stroke-width='1'/><rect x='148' y='156.2' width='17' height='17' fill='var(--trap-soft)' stroke='var(--card)' stroke-width='1'/><rect x='165' y='156.2' width='17' height='17' fill='var(--trap-soft)' stroke='var(--card)' stroke-width='1'/><rect x='182' y='156.2' width='17' height='17' fill='var(--trap-soft)' stroke='var(--card)' stroke-width='1'/><rect x='199' y='156.2' width='17' height='17' fill='var(--trap-soft)' stroke='var(--card)' stroke-width='1'/><rect x='216' y='156.2' width='17' height='17' fill='var(--trap-soft)' stroke='var(--card)' stroke-width='1'/><rect x='233' y='156.2' width='17' height='17' fill='var(--trap-soft)' stroke='var(--card)' stroke-width='1'/><rect x='250' y='156.2' width='17' height='17' fill='var(--trap-soft)' stroke='var(--card)' stroke-width='1'/><rect x='267' y='156.2' width='17' height='17' fill='var(--trap-soft)' stroke='var(--card)' stroke-width='1'/><rect x='284' y='156.2' width='17' height='17' fill='var(--trap-soft)' stroke='var(--card)' stroke-width='1'/><rect x='301' y='156.2' width='17' height='17' fill='var(--trap-soft)' stroke='var(--card)' stroke-width='1'/></svg>"
+ }
 }
