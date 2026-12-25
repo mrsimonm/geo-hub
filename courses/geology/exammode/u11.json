@@ -41,7 +41,11 @@
   "tunnel": "A long passage, like for a train.",
   "tunnels": "Long passages, like for trains.",
   "uraninite": "The name of a mineral.",
-  "washes": "Cleans with water."
+  "washes": "Cleans with water.",
+  "abiotic": "Not alive and never was alive.",
+  "biotic": "Coming from something that lives or once lived.",
+  "politics": "What governments decide and do.",
+  "safety": "Being safe, without danger."
  },
  "art": {
   "mines": "<svg viewBox='0 0 320 200'><rect x='0' y='60' width='320' height='140' fill='var(--soft)' stroke='var(--soft)' stroke-width='0'/><line x1='0' y1='60' x2='12' y2='60' stroke='var(--ink)' stroke-width='2'/><line x1='98' y1='60' x2='320' y2='60' stroke='var(--ink)' stroke-width='2'/><polygon points='12,60 24,60 24,74 36,74 36,88 48,88 48,100 62,100 62,88 74,88 74,74 86,74 86,60 98,60' fill='var(--card)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><rect x='12' y='56' width='86' height='6' fill='var(--card)' stroke='var(--card)' stroke-width='0'/><rect x='156' y='60' width='10' height='112' fill='var(--card)' stroke='var(--ink)' stroke-width='1.5'/><rect x='125' y='118' width='31' height='9' fill='var(--card)' stroke='var(--ink)' stroke-width='1.5'/><rect x='166' y='146' width='34' height='9' fill='var(--card)' stroke='var(--ink)' stroke-width='1.5'/><rect x='125' y='163' width='31' height='9' fill='var(--card)' stroke='var(--ink)' stroke-width='1.5'/><polygon points='108,112 125,108 125,132 110,130' fill='var(--teach)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><polygon points='200,140 216,144 214,160 200,160' fill='var(--teach)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><polygon points='144,60 161,32 178,60' fill='var(--mute)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><polygon points='256,60 268,18 280,60' fill='var(--card)' stroke='var(--ink)' stroke-width='1.5' stroke-linejoin='round'/><line x1='260' y1='45' x2='276' y2='45' stroke='var(--ink)' stroke-width='1.5'/><line x1='268' y1='60' x2='268' y2='168' stroke='var(--ink)' stroke-width='3'/><ellipse cx='268' cy='176' rx='42' ry='13' fill='var(--ink)'/></svg>"
@@ -562,6 +566,127 @@
        0
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "title": "Search, find, close",
+   "src": "L10 slides 6, 11, 21, 23 and 24",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Living or not?",
+     "pts": [
+      [
+       "Biotic resources",
+       "from living things: forests, animals, crops. Fossil fuels too"
+      ],
+      [
+       "Abiotic resources",
+       "from the part that is not alive: minerals, metals, water, air, sunlight"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Biotic or abiotic?",
+     "bins": [
+      "Biotic",
+      "Abiotic"
+     ],
+     "items": [
+      [
+       "Forests",
+       0
+      ],
+      [
+       "Metals",
+       1
+      ],
+      [
+       "Coal",
+       0
+      ],
+      [
+       "Water",
+       1
+      ],
+      [
+       "Animals",
+       0
+      ],
+      [
+       "Sunlight",
+       1
+      ]
+     ],
+     "why": "Coal was once living plants."
+    },
+    {
+     "t": "learn",
+     "h": "How to find a deposit",
+     "b": "A <b>deposit</b> is a place where nature collected enough of a mineral to make mining interesting.",
+     "pts": [
+      [
+       "Mapping and sampling",
+       "look at the rocks and take pieces"
+      ],
+      [
+       "Geochemistry",
+       "test what rocks, soil and water contain"
+      ],
+      [
+       "Geophysics",
+       "measure gravity or magnetism from above"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Which method is it?",
+     "pairs": [
+      [
+       "Mapping and sampling",
+       "Look at rocks and take pieces"
+      ],
+      [
+       "Geochemistry",
+       "Test what the soil and water contain"
+      ],
+      [
+       "Geophysics",
+       "Measure gravity or magnetism"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Why does a mine close?",
+     "pts": [
+      [
+       "Empty",
+       "the resource is used up"
+      ],
+      [
+       "Money",
+       "prices fall or costs rise"
+      ],
+      [
+       "Other",
+       "danger, pollution, new laws, politics or war"
+      ]
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false?",
+     "true": [
+      "A mine can close because prices fall",
+      "A mine can close because of pollution"
+     ],
+     "lie": "A mine closes only when it is empty",
+     "why": "Being empty is just one reason. Money, safety, pollution and politics also close mines."
     }
    ]
   },

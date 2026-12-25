@@ -1,0 +1,955 @@
+{
+ "id": "u14",
+ "title": "Ores and their price",
+ "big": "Where metals come from, how a stone becomes metal, and what mining does to nature and people.",
+ "words": {
+  "children": "Young people.",
+  "congo": "A country in Africa.",
+  "hand": "The part of the body at the end of the arm.",
+  "managed": "Taken care of.",
+  "toxic": "Poisonous.",
+  "attacks": "Slowly destroys.",
+  "benefication": "The name of a step in making metal. Also written beneficiation.",
+  "brazil": "A big country in South America.",
+  "brumadinho": "The name of a town.",
+  "child": "A young person.",
+  "cobalt": "A metal used in batteries, symbol Co.",
+  "concentrate": "A material with a lot of one thing in it.",
+  "construction": "Making houses, roads and bridges.",
+  "country": "A state, like Czechia or Canada.",
+  "crushing": "Breaking into small pieces.",
+  "crystallizes": "Turns from liquid into crystals.",
+  "deposit": "A place in nature with a lot of one mineral or rock.",
+  "effective": "Working well.",
+  "export": "Selling things to other countries.",
+  "extraction": "Taking something out.",
+  "farming": "Growing plants and keeping animals for food.",
+  "gangue": "A mining word for some of the minerals in a deposit.",
+  "import": "Buying things from other countries.",
+  "impure": "Not clean, mixed with other things.",
+  "labor": "Work.",
+  "laterite": "The name of a soil-like material.",
+  "mine": "A place where people take minerals or rocks out of the Earth.",
+  "pentlandite": "The name of a mineral.",
+  "phone": "A thing for calling people.",
+  "phosphate": "A material with phosphorus in it.",
+  "plaster": "White powder that becomes hard with water. For walls.",
+  "political": "About what governments decide and do.",
+  "politics": "What governments decide and do.",
+  "population": "All the people who live somewhere.",
+  "problem": "Something that is not good and must be solved.",
+  "purity": "How clean something is.",
+  "recycling": "Making new things from old things.",
+  "refinement": "The name of a step in making metal.",
+  "sedex": "A short name for one kind of deposit.",
+  "slag": "A material that comes from hot melting work.",
+  "slavery": "Making people work without freedom.",
+  "smelting": "The name of a step in making metal.",
+  "sudbury": "The name of a town.",
+  "sustainable": "Can go on for a long time without harm.",
+  "tailings": "A material that comes from crushing and separating rock.",
+  "tourism": "Travelling for fun.",
+  "trouble": "Problems.",
+  "unevenly": "Not the same everywhere.",
+  "worries": "Is afraid that something bad will happen.",
+  "worthless": "Has no value."
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "Ore or not?",
+   "src": "L11 slides 5, 6, 8 and 9",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Three kinds of mineral resources",
+     "pts": [
+      [
+       "Ore minerals",
+       "we take a <b>metal</b> out of them"
+      ],
+      [
+       "Non-metallic minerals",
+       "we use them for what they can do: clay, salt, gypsum, limestone"
+      ],
+      [
+       "Construction and decorative materials",
+       "for building: sand, gravel, granite, marble"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which kind is it?",
+     "bins": [
+      "Ore",
+      "Non-metallic",
+      "Construction"
+     ],
+     "items": [
+      [
+       "Magnetite",
+       0
+      ],
+      [
+       "Salt",
+       1
+      ],
+      [
+       "Gravel",
+       2
+      ],
+      [
+       "Chalcopyrite",
+       0
+      ],
+      [
+       "Gypsum",
+       1
+      ],
+      [
+       "Sand",
+       2
+      ],
+      [
+       "Clay",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Which metal is inside?",
+     "pts": [
+      [
+       "Magnetite",
+       "iron"
+      ],
+      [
+       "Chalcopyrite",
+       "copper"
+      ],
+      [
+       "Pentlandite",
+       "nickel"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the ore mineral with its metal.",
+     "pairs": [
+      [
+       "Magnetite",
+       "Iron"
+      ],
+      [
+       "Chalcopyrite",
+       "Copper"
+      ],
+      [
+       "Pentlandite",
+       "Nickel"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Ore and gangue",
+     "pts": [
+      [
+       "Ore",
+       "the minerals with the metal we want"
+      ],
+      [
+       "Gangue",
+       "the worthless minerals mixed with the ore"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "The minerals with the metal are the {ore}. The worthless ones next to them are the {gangue}.",
+     "extra": [
+      "magma",
+      "fossil"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "What is an ore deposit?",
+     "b": "A place where nature <b>concentrated</b> minerals with metal in a <b>small area</b>. One metal can be in several ore minerals. Deposits are spread <b>unevenly</b> over the planet, and that leads to political trouble."
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false?",
+     "true": [
+      "One metal can be in several minerals",
+      "A deposit is a small area with a lot of metal"
+     ],
+     "lie": "Every country has the same amount of ore",
+     "why": "Ore deposits are spread unevenly over the planet."
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "From stone to metal",
+   "src": "L11 slide 10",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Step 1: benefication",
+     "b": "First the rock from the mine is <b>crushed</b> and <b>separated</b>. You get two things.",
+     "pts": [
+      [
+       "Concentrate",
+       "the useful part"
+      ],
+      [
+       "Tailings",
+       "the waste"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "Benefication means crushing and separating. The useful part is the {concentrate}. The waste is called {tailings}.",
+     "extra": [
+      "slag",
+      "lava"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Steps 2 and 3",
+     "pts": [
+      [
+       "Smelting",
+       "the concentrate is <b>heated</b>. You get impure metal, and waste called <b>slag</b>"
+      ],
+      [
+       "Refinement",
+       "the last cleaning. You get metal of high purity"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "What comes out of each step?",
+     "pairs": [
+      [
+       "Benefication",
+       "Concentrate and tailings"
+      ],
+      [
+       "Smelting",
+       "Impure metal and slag"
+      ],
+      [
+       "Refinement",
+       "Metal of high purity"
+      ]
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Put the way of the metal in order.",
+     "items": [
+      "Mining the ore",
+      "Benefication",
+      "Smelting",
+      "Refinement"
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Useful or waste?",
+     "bins": [
+      "Useful",
+      "Waste"
+     ],
+     "items": [
+      [
+       "Concentrate",
+       0
+      ],
+      [
+       "Tailings",
+       1
+      ],
+      [
+       "Slag",
+       1
+      ],
+      [
+       "Pure metal",
+       0
+      ],
+      [
+       "Gangue",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Five ways to make ore",
+   "src": "L11 slides 11, 12, 16, 20, 22 and 25",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Hot ways",
+     "pts": [
+      [
+       "Magmatic",
+       "minerals collect while <b>magma</b> crystallizes"
+      ],
+      [
+       "Hydrothermal",
+       "<b>hot fluids</b> with metals move through the crust. They cool and leave minerals behind"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Magmatic or hydrothermal?",
+     "bins": [
+      "Magmatic",
+      "Hydrothermal"
+     ],
+     "items": [
+      [
+       "Hot fluids",
+       1
+      ],
+      [
+       "Magma crystallizes",
+       0
+      ],
+      [
+       "Veins in the rock",
+       1
+      ],
+      [
+       "Inside a magma body",
+       0
+      ],
+      [
+       "Fluids cool down",
+       1
+      ]
+     ],
+     "why": "Hydrothermal ore often sits in veins and breccias."
+    },
+    {
+     "t": "learn",
+     "h": "Ways at the surface",
+     "pts": [
+      [
+       "Sedimentary",
+       "ore minerals settle and form <b>layers</b>"
+      ],
+      [
+       "Weathering",
+       "strong <b>chemical weathering</b> in the tropics. Some elements are washed out, others stay and collect"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the deposit with how it forms.",
+     "pairs": [
+      [
+       "Magmatic",
+       "Magma crystallizes"
+      ],
+      [
+       "Hydrothermal",
+       "Hot fluids cool"
+      ],
+      [
+       "Sedimentary",
+       "Minerals settle in layers"
+      ],
+      [
+       "Weathering",
+       "Hot, wet climate attacks the rock"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The rare one",
+     "b": "<b>Impact-related</b>: a big asteroid hit the Earth. Then the mantle rose and its magma came in. A melt rich in sulfur separated and took the metals. One important place in the world: <b>Sudbury</b> in Canada."
+    },
+    {
+     "t": "fill",
+     "q": "An impact deposit starts with an {asteroid}. The one important example is {Sudbury} in {Canada}.",
+     "extra": [
+      "Brazil",
+      "volcano"
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false?",
+     "true": [
+      "Weathering deposits form in hot, wet places",
+      "Sedimentary deposits form layers"
+     ],
+     "lie": "Hydrothermal deposits need an asteroid",
+     "why": "Hydrothermal deposits need hot fluids. The asteroid belongs to impact deposits."
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Names of the deposits",
+   "src": "L11 slides 12, 16, 20, 22, 25 and 30",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Three from magma",
+     "pts": [
+      [
+       "Layered mafic intrusions",
+       "layers in a big body of dark magma"
+      ],
+      [
+       "Magmatic sulfide deposits",
+       "from sulfide magma"
+      ],
+      [
+       "Pegmatites",
+       "rock with huge crystals and rare minerals"
+      ]
+     ]
+    },
+    {
+     "t": "pick",
+     "q": "Which one is a magmatic deposit?",
+     "a": "Pegmatite",
+     "w": [
+      "Banded iron formation",
+      "Laterite"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three from hot fluids",
+     "pts": [
+      [
+       "Porphyry copper",
+       "copper"
+      ],
+      [
+       "Orogenic gold",
+       "gold"
+      ],
+      [
+       "SEDEX",
+       "short for sedimentary exhalative. Lead and zinc"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Which metal do you get there?",
+     "pairs": [
+      [
+       "Porphyry copper",
+       "Copper"
+      ],
+      [
+       "Orogenic gold",
+       "Gold"
+      ],
+      [
+       "SEDEX",
+       "Lead and zinc"
+      ],
+      [
+       "Banded iron formation",
+       "Iron"
+      ]
+     ],
+     "why": "SEDEX sounds sedimentary, but the slides list it as hydrothermal."
+    },
+    {
+     "t": "learn",
+     "h": "The surface ones",
+     "pts": [
+      [
+       "Banded iron formations (BIF)",
+       "sedimentary. The main source of iron"
+      ],
+      [
+       "Ni-laterites",
+       "weathering. Nickel"
+      ],
+      [
+       "Al-laterites",
+       "weathering. Aluminium"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which group does it belong to?",
+     "bins": [
+      "Magmatic",
+      "Hydrothermal",
+      "Surface"
+     ],
+     "items": [
+      [
+       "Pegmatite",
+       0
+      ],
+      [
+       "Orogenic gold",
+       1
+      ],
+      [
+       "Banded iron formation",
+       2
+      ],
+      [
+       "Al-laterite",
+       2
+      ],
+      [
+       "SEDEX",
+       1
+      ],
+      [
+       "Ni-laterite",
+       2
+      ],
+      [
+       "Layered mafic intrusion",
+       0
+      ],
+      [
+       "Porphyry copper",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Deposits without metal",
+     "b": "They mostly come from <b>sedimentation</b> and <b>weathering</b>.",
+     "pts": [
+      [
+       "Evaporite",
+       "salt and gypsum (for plaster)"
+      ],
+      [
+       "Phosphate",
+       "fertilizer"
+      ],
+      [
+       "Clay and limestone",
+       "clay and kaolin: ceramics, paper. Limestone: cement"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "What do we use it for?",
+     "pairs": [
+      [
+       "Evaporite",
+       "Salt and plaster"
+      ],
+      [
+       "Phosphate",
+       "Fertilizer"
+      ],
+      [
+       "Kaolin",
+       "Ceramics and paper"
+      ],
+      [
+       "Limestone",
+       "Cement"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "title": "What mining costs",
+   "src": "L11 slides 36 to 39",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Six kinds of harm to nature",
+     "pts": [
+      [
+       "Land",
+       "lost habitats, and a lot of <b>waste</b>"
+      ],
+      [
+       "Water",
+       "it is polluted, and a lot of it is used"
+      ],
+      [
+       "Air",
+       "air pollution, energy use and CO<sub>2</sub>"
+      ]
+     ]
+    },
+    {
+     "t": "pick",
+     "q": "Which one is <b>not</b> on the list of harm to nature?",
+     "a": "More earthquakes in the tropics",
+     "w": [
+      "A lot of water is used",
+      "Habitats are lost"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "One real example",
+     "b": "In <b>Brumadinho</b> (Brazil) a dam that held <b>tailings</b> broke. Toxic water and mud flowed out. People died and nature was damaged. The dam was badly managed."
+    },
+    {
+     "t": "fill",
+     "q": "In Brumadinho a {dam} with {tailings} broke. It happened in {Brazil}.",
+     "extra": [
+      "volcano",
+      "Canada"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Trouble for people and states",
+     "pts": [
+      [
+       "Power",
+       "resources are in few places, so a country can use them to press others"
+      ],
+      [
+       "Supply risk",
+       "deliveries can stop"
+      ],
+      [
+       "Ethics",
+       "child labor, slavery, early death"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Nature or people and politics?",
+     "bins": [
+      "Nature",
+      "People and politics"
+     ],
+     "items": [
+      [
+       "Lost habitats",
+       0
+      ],
+      [
+       "Child labor",
+       1
+      ],
+      [
+       "Polluted water",
+       0
+      ],
+      [
+       "Supply can stop",
+       1
+      ],
+      [
+       "Slavery",
+       1
+      ],
+      [
+       "Air pollution",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Another real example",
+     "b": "In <b>Congo</b> children dig for <b>cobalt</b> in small mines, by hand. The work is dangerous and toxic."
+    },
+    {
+     "t": "sort",
+     "q": "Which place is it?",
+     "bins": [
+      "Brumadinho",
+      "Congo"
+     ],
+     "items": [
+      [
+       "A dam broke",
+       0
+      ],
+      [
+       "Children dig by hand",
+       1
+      ],
+      [
+       "Toxic mud",
+       0
+      ],
+      [
+       "Cobalt",
+       1
+      ],
+      [
+       "Badly managed tailings",
+       0
+      ],
+      [
+       "Many small mines",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "title": "New search for minerals",
+   "src": "L11 slides 41 to 43, 46 and 47",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Why do we need more?",
+     "pts": [
+      [
+       "People",
+       "there are more of us and we want more"
+      ],
+      [
+       "Technology",
+       "new devices need a lot of metal"
+      ],
+      [
+       "Recycling",
+       "there is not enough of it and it is not good enough yet"
+      ]
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false?",
+     "true": [
+      "The population is still growing",
+      "New technology needs many metals"
+     ],
+     "lie": "Recycling already gives us all the metal we need",
+     "why": "Recycling is not common and effective enough yet."
+    },
+    {
+     "t": "learn",
+     "h": "The plan of the EU",
+     "b": "The <b>Critical Raw Materials Act</b> (CRMA) should make the EU more independent. A material is <b>critical</b> when it is important for the economy <b>and</b> its supply is at risk."
+    },
+    {
+     "t": "fill",
+     "q": "A critical material is important for the {economy} and its {supply} is at risk.",
+     "extra": [
+      "colour",
+      "weather"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "What does the act support?",
+     "b": "Projects for <b>extraction</b>, <b>processing</b> and <b>recycling</b>. They get faster permits, help with money and help from diplomats."
+    },
+    {
+     "t": "pick",
+     "q": "Which three things does the act support?",
+     "a": "Extraction, processing, recycling",
+     "w": [
+      "Smelting, farming, tourism",
+      "Import, export, transport"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Can mining be better?",
+     "pts": [
+      [
+       "Need less",
+       "use things longer and recycle"
+      ],
+      [
+       "Dig better",
+       "waste less, prevent pollution, plan how the mine will close"
+      ],
+      [
+       "Be fair",
+       "good conditions for workers, open information"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Does it make mining more sustainable?",
+     "bins": [
+      "Yes",
+      "No"
+     ],
+     "items": [
+      [
+       "Use a phone longer",
+       0
+      ],
+      [
+       "Recycle metals",
+       0
+      ],
+      [
+       "Plan the closing of the mine",
+       0
+      ],
+      [
+       "Hide information",
+       1
+      ],
+      [
+       "Prevent pollution",
+       0
+      ],
+      [
+       "Use more water than needed",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "match",
+     "q": "Match the words.",
+     "pairs": [
+      [
+       "Ore",
+       "Minerals with the metal"
+      ],
+      [
+       "Tailings",
+       "Waste after crushing"
+      ],
+      [
+       "Slag",
+       "Waste after smelting"
+      ]
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Put the way of the metal in order.",
+     "items": [
+      "Benefication",
+      "Smelting",
+      "Refinement"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which deposits form when hot fluids with metals cool down?",
+     "a": "Hydrothermal",
+     "alt": [
+      "hydrothermal deposits"
+     ],
+     "hint": "Water and heat are in the name"
+    },
+    {
+     "t": "match",
+     "q": "Which group does it belong to?",
+     "pairs": [
+      [
+       "Pegmatite",
+       "Magmatic"
+      ],
+      [
+       "Porphyry copper",
+       "Hydrothermal"
+      ],
+      [
+       "Banded iron formation",
+       "Sedimentary"
+      ],
+      [
+       "Laterite",
+       "Weathering"
+      ],
+      [
+       "Sudbury",
+       "Impact-related"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What do we call the worthless minerals next to the ore?",
+     "a": "Gangue",
+     "hint": "It starts with G"
+    },
+    {
+     "t": "match",
+     "q": "What do we use it for?",
+     "pairs": [
+      [
+       "Gypsum",
+       "Plaster"
+      ],
+      [
+       "Phosphate",
+       "Fertilizer"
+      ],
+      [
+       "Kaolin",
+       "Ceramics and paper"
+      ],
+      [
+       "Limestone",
+       "Cement"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "A country worries about a material: it is important, and its supply is at risk. What do we call such a material?",
+     "a": "Critical",
+     "alt": [
+      "critical material",
+      "critical raw material"
+     ],
+     "hint": "The EU has an act with this word in the name"
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false?",
+     "true": [
+      "Mining uses a lot of water",
+      "Child labor is a problem in some cobalt mines"
+     ],
+     "lie": "Ore is spread evenly over the planet",
+     "why": "It is spread unevenly, and that causes political trouble."
+    }
+   ]
+  }
+ ]
+}

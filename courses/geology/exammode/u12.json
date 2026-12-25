@@ -1,0 +1,619 @@
+{
+ "id": "u12",
+ "title": "Igneous rocks up close",
+ "big": "In the exam you get a real rock. Learn which minerals to look for and how to read the two diagrams.",
+ "words": {
+  "triangle": "A shape with three sides and three corners."
+ },
+ "art": {
+  "silica": "<svg viewBox='0 0 360 256'><polygon points='40,222 40,22 340,22 340,222' fill='var(--card)' stroke='var(--ink)' stroke-width='1.2'/><polygon points='40,122 65,96 90,70 115,46 140,30 163,22 40,22' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='1.2'/><polygon points='40,162 65,148 90,128 115,92 140,58 165,34 187,22 163,22 140,30 115,46 90,70 65,96 40,122' fill='var(--line)' stroke='var(--ink)' stroke-width='1.2'/><polygon points='40,194 65,182 90,170 115,160 140,156 165,156 174,158 184,163 210,192 227,222 40,222' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='1.2'/><polygon points='40,204 65,196 90,186 115,172 140,164 165,161 184,163 210,192 227,222 40,222' fill='var(--ana)' stroke='var(--ink)' stroke-width='1.2' fill-opacity='.55'/><polygon points='40,210 65,208 90,202 115,192 140,180 165,172 190,176 210,192 227,222 40,222' fill='var(--ok-soft)' stroke='var(--ink)' stroke-width='1.2'/><polygon points='174,158 190,152 205,136 220,108 235,72 247,42 263,22 325,22 306,46 294,86 282,132 268,178 250,206 227,222 210,192 184,163' fill='var(--mute)' stroke='var(--ink)' stroke-width='1.2' fill-opacity='.5'/><polygon points='227,222 250,206 268,178 282,132 294,86 306,46 325,22 340,22 340,222' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.2' fill-opacity='.45'/><text x='40' y='237' font-size='11' text-anchor='middle' fill='var(--ink)'>70</text><text x='140' y='237' font-size='11' text-anchor='middle' fill='var(--ink)'>60</text><text x='240' y='237' font-size='11' text-anchor='middle' fill='var(--ink)'>50</text><text x='340' y='237' font-size='11' text-anchor='middle' fill='var(--ink)'>40</text><text x='190' y='251' font-size='11' text-anchor='middle' fill='var(--ink)'>silica in the rock (%)</text><text x='30' y='26' font-size='10' text-anchor='end' fill='var(--ink)'>100</text><text x='30' y='225' font-size='10' text-anchor='end' fill='var(--ink)'>0</text><text x='70' y='14' font-size='11' text-anchor='middle' fill='var(--ink)'>Granite</text><text x='180' y='14' font-size='11' text-anchor='middle' fill='var(--ink)'>Diorite</text><text x='245' y='14' font-size='11' text-anchor='middle' fill='var(--ink)'>Gabbro</text><text x='312' y='14' font-size='11' text-anchor='middle' fill='var(--ink)'>Peridotite</text></svg>",
+  "tri": "<svg viewBox='0 0 320 246'><polygon points='160,24 287,222 32,222' fill='var(--card)' stroke='var(--ink)' stroke-width='2'/><polygon points='109,103 174.3,103 189.9,183.5 57.2,183.5' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='1.5'/><polygon points='174.3,103 210.6,103 261.9,183.5 189.9,183.5' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='1.5'/><polygon points='189.9,183.5 261.9,183.5 287,222 197.4,222' fill='var(--ana-soft)' stroke='var(--ink)' stroke-width='1.5'/><text x='160' y='17' font-size='15' font-weight='700' text-anchor='middle' fill='var(--ink)'>Q</text><text x='20' y='232' font-size='15' font-weight='700' text-anchor='middle' fill='var(--ink)'>A</text><text x='301' y='232' font-size='15' font-weight='700' text-anchor='middle' fill='var(--ink)'>P</text></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "Four things to write",
+   "src": "Practical, 22 October (said in class, no slide), L3 slide 12",
+   "items": [
+    {
+     "t": "learn",
+     "h": "A real rock in the exam",
+     "b": "The teacher brings real samples. For each one you write four things: <b>minerals</b>, <b>texture</b>, <b>type</b> and <b>name</b>.<br>From the lecture (no slide)."
+    },
+    {
+     "t": "fill",
+     "q": "For each sample you write the {minerals}, the {texture}, the {type} and the {name}.",
+     "extra": [
+      "age",
+      "price"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "What goes where",
+     "pts": [
+      [
+       "Minerals",
+       "what it is made of, for example quartz"
+      ],
+      [
+       "Texture",
+       "how big the grains are and how they lie"
+      ],
+      [
+       "Type",
+       "igneous, sedimentary or metamorphic"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Where do you write it?",
+     "bins": [
+      "Minerals",
+      "Texture",
+      "Type"
+     ],
+     "items": [
+      [
+       "Quartz and mica",
+       0
+      ],
+      [
+       "Coarse grains",
+       1
+      ],
+      [
+       "Igneous",
+       2
+      ],
+      [
+       "Olivine",
+       0
+      ],
+      [
+       "Grains lie in layers",
+       1
+      ],
+      [
+       "Metamorphic",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The acid drop",
+     "b": "Calcite fizzes in acid. You do not test it yourself: the result is written on the sample. If it fizzes, think of <b>limestone</b> or <b>marble</b>.<br>From the lecture (no slide)."
+    },
+    {
+     "t": "sort",
+     "q": "What does acid do to it?",
+     "bins": [
+      "It fizzes",
+      "It does not"
+     ],
+     "items": [
+      [
+       "Limestone",
+       0
+      ],
+      [
+       "Granite",
+       1
+      ],
+      [
+       "Marble",
+       0
+      ],
+      [
+       "Basalt",
+       1
+      ],
+      [
+       "Quartzite",
+       1
+      ]
+     ],
+     "why": "Limestone and marble are made of calcite."
+    },
+    {
+     "t": "learn",
+     "h": "Close is good enough",
+     "b": "Some rocks look almost the same, so these mix-ups are accepted: granite with granodiorite, and gabbro with diorite. Calling a gabbro a granite is <b>wrong</b>.<br>From the lecture (no slide)."
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false?",
+     "true": [
+      "Granite and granodiorite may be mixed up",
+      "Gabbro and diorite may be mixed up"
+     ],
+     "lie": "Granite and gabbro may be mixed up",
+     "why": "Granite is light and gabbro is dark. That mix-up is a real mistake."
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "What is inside",
+   "src": "L3 slides 44 to 52",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Two rocks you see often",
+     "pts": [
+      [
+       "Granite",
+       "quartz, K-feldspar, plagioclase, biotite. White, pink or light grey"
+      ],
+      [
+       "Diorite",
+       "plagioclase, amphibole, biotite. Black and white, like salt and pepper"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Granite or diorite?",
+     "bins": [
+      "Granite",
+      "Diorite"
+     ],
+     "items": [
+      [
+       "K-feldspar",
+       0
+      ],
+      [
+       "Amphibole",
+       1
+      ],
+      [
+       "Pink or white",
+       0
+      ],
+      [
+       "Salt and pepper look",
+       1
+      ],
+      [
+       "A lot of quartz",
+       0
+      ]
+     ],
+     "why": "Both also have plagioclase and biotite."
+    },
+    {
+     "t": "learn",
+     "h": "The dark ones",
+     "pts": [
+      [
+       "Gabbro",
+       "plagioclase and <b>pyroxene</b>. Dark grey to black"
+      ],
+      [
+       "Peridotite",
+       "<b>olivine</b> and pyroxene. Dark green to black"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Which mineral helps you name the rock?",
+     "pairs": [
+      [
+       "Granite",
+       "K-feldspar"
+      ],
+      [
+       "Diorite",
+       "Amphibole"
+      ],
+      [
+       "Gabbro",
+       "Pyroxene"
+      ],
+      [
+       "Peridotite",
+       "Olivine"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The one in between",
+     "b": "<b>Granodiorite</b> sits between granite and diorite. <b>Tonalite</b> is almost the same rock. Both have much plagioclase and quartz, but little K-feldspar. The volcanic twin is <b>dacite</b>."
+    },
+    {
+     "t": "match",
+     "q": "All four pairs of twins.",
+     "pairs": [
+      [
+       "Granite",
+       "Rhyolite"
+      ],
+      [
+       "Granodiorite",
+       "Dacite"
+      ],
+      [
+       "Diorite",
+       "Andesite"
+      ],
+      [
+       "Gabbro",
+       "Basalt"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Twins share their minerals",
+     "b": "A volcanic rock has the same minerals as its plutonic twin. Only the crystals are smaller. So if you know granite, you also know rhyolite."
+    },
+    {
+     "t": "fill",
+     "q": "Basalt is made of {plagioclase} and {pyroxene}, just like its twin {gabbro}.",
+     "extra": [
+      "quartz",
+      "granite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "The mineral diagram",
+   "src": "L3 slides 18 and 19",
+   "items": [
+    {
+     "t": "learn",
+     "h": "One picture for all rocks",
+     "b": "The teacher gave this picture in class with empty fields.<br>Left: much silica, light rocks. Right: little silica, dark rocks. A <b>tall</b> field means there is a lot of that mineral.",
+     "art": "silica"
+    },
+    {
+     "t": "sort",
+     "q": "Left side or right side?",
+     "bins": [
+      "Left: much silica",
+      "Right: little silica"
+     ],
+     "items": [
+      [
+       "Granite",
+       0
+      ],
+      [
+       "Peridotite",
+       1
+      ],
+      [
+       "Light rocks",
+       0
+      ],
+      [
+       "Dark rocks",
+       1
+      ],
+      [
+       "Gabbro",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "From left to right",
+     "pts": [
+      [
+       "Left",
+       "K-feldspar in the corner, then quartz"
+      ],
+      [
+       "Middle",
+       "plagioclase, the biggest field"
+      ],
+      [
+       "Right",
+       "pyroxene, then olivine"
+      ]
+     ],
+     "art": "silica"
+    },
+    {
+     "t": "order",
+     "q": "Go from the left side to the right side.",
+     "items": [
+      "K-feldspar",
+      "Quartz",
+      "Plagioclase",
+      "Pyroxene",
+      "Olivine"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "At the bottom",
+     "b": "<b>Amphibole</b> makes a low hill at the bottom. On top of it lie two thin stripes, the two micas: first biotite, then muscovite.",
+     "art": "silica"
+    },
+    {
+     "t": "label",
+     "q": "Fill in the diagram.",
+     "art": "silica",
+     "spots": [
+      [
+       "K-feldspar",
+       18.6,
+       21.1
+      ],
+      [
+       "Quartz",
+       25.0,
+       39.8
+      ],
+      [
+       "Plagioclase",
+       47.2,
+       38.3
+      ],
+      [
+       "Amphibole",
+       47.2,
+       78.1
+      ],
+      [
+       "Pyroxene",
+       69.4,
+       49.2
+      ],
+      [
+       "Olivine",
+       86.7,
+       51.6
+      ]
+     ],
+     "why": "K-feldspar and quartz on the left, plagioclase in the middle, pyroxene and olivine on the right, amphibole at the bottom."
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "The triangle",
+   "src": "L3 slides 20 and 21",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Four letters",
+     "b": "This diagram is called <b>QAPF</b>. It names a rock by its light minerals.<br><b>Q</b> is quartz, <b>A</b> is alkali feldspar (like K-feldspar), <b>P</b> is plagioclase, <b>F</b> is foid, a rarer mineral group."
+    },
+    {
+     "t": "match",
+     "q": "What does each letter mean?",
+     "pairs": [
+      [
+       "Q",
+       "Quartz"
+      ],
+      [
+       "A",
+       "Alkali feldspar"
+      ],
+      [
+       "P",
+       "Plagioclase"
+      ],
+      [
+       "F",
+       "Foid"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "How to read it",
+     "b": "The closer a rock is to a corner, the more of that mineral it has.",
+     "art": "tri"
+    },
+    {
+     "t": "fill",
+     "q": "Close to the top there is much {quartz}. Close to the left corner there is much {alkali feldspar}. Close to the right corner there is much {plagioclase}.",
+     "extra": [
+      "olivine",
+      "mica"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Only three fields to know",
+     "pts": [
+      [
+       "Granite",
+       "on the left: quartz and alkali feldspar"
+      ],
+      [
+       "Granodiorite and tonalite",
+       "on the right: quartz and mostly plagioclase"
+      ],
+      [
+       "Diorite and gabbro",
+       "low on the right: plagioclase, very little quartz"
+      ]
+     ],
+     "art": "tri"
+    },
+    {
+     "t": "label",
+     "q": "Find the three fields.",
+     "art": "tri",
+     "spots": [
+      [
+       "Granite",
+       38.1,
+       59.8
+      ],
+      [
+       "Granodiorite",
+       66.9,
+       59.8
+      ],
+      [
+       "Diorite and gabbro",
+       72.8,
+       82.9
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The volcanic triangle",
+     "b": "There is a second triangle for volcanic rocks. It looks the same, only the names change to the twins."
+    },
+    {
+     "t": "match",
+     "q": "Which volcanic rock is in the same place?",
+     "pairs": [
+      [
+       "Granite",
+       "Rhyolite"
+      ],
+      [
+       "Granodiorite",
+       "Dacite"
+      ],
+      [
+       "Diorite and gabbro",
+       "Andesite and basalt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "fill",
+     "q": "For each sample you write the {minerals}, the {texture}, the {type} and the {name}.",
+     "extra": [
+      "colour",
+      "age"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which green mineral makes up most of peridotite?",
+     "a": "Olivine",
+     "hint": "It is on the far right of the mineral diagram"
+    },
+    {
+     "t": "label",
+     "q": "Fill in the mineral diagram again.",
+     "art": "silica",
+     "spots": [
+      [
+       "K-feldspar",
+       18.6,
+       21.1
+      ],
+      [
+       "Quartz",
+       25.0,
+       39.8
+      ],
+      [
+       "Plagioclase",
+       47.2,
+       38.3
+      ],
+      [
+       "Amphibole",
+       47.2,
+       78.1
+      ],
+      [
+       "Pyroxene",
+       69.4,
+       49.2
+      ],
+      [
+       "Olivine",
+       86.7,
+       51.6
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What is the volcanic twin of granodiorite?",
+     "a": "Dacite",
+     "hint": "It starts with a D"
+    },
+    {
+     "t": "match",
+     "q": "Which mineral helps you name the rock?",
+     "pairs": [
+      [
+       "Granite",
+       "K-feldspar"
+      ],
+      [
+       "Diorite",
+       "Amphibole"
+      ],
+      [
+       "Gabbro",
+       "Pyroxene"
+      ],
+      [
+       "Peridotite",
+       "Olivine"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "A black, coarse rock with plagioclase. Which dark mineral makes it a gabbro?",
+     "a": "Pyroxene",
+     "hint": "Diorite has amphibole instead"
+    },
+    {
+     "t": "label",
+     "q": "Find the three fields in the triangle.",
+     "art": "tri",
+     "spots": [
+      [
+       "Granite",
+       38.1,
+       59.8
+      ],
+      [
+       "Granodiorite",
+       66.9,
+       59.8
+      ],
+      [
+       "Diorite and gabbro",
+       72.8,
+       82.9
+      ]
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false?",
+     "true": [
+      "Rhyolite has the same minerals as granite",
+      "Diorite has little quartz"
+     ],
+     "lie": "Granite is full of olivine",
+     "why": "Olivine belongs to dark rocks with little silica, like peridotite."
+    }
+   ]
+  }
+ ]
+}
