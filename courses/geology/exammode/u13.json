@@ -1,0 +1,733 @@
+{
+ "id": "u13",
+ "title": "Name the rock sample",
+ "big": "Look at the grains, look for layers, look for one special mineral. Then the name is easy.",
+ "words": {
+  "glued": "Stuck together.",
+  "pale": "Light in colour.",
+  "pebbles": "Small stones, like the ones in a river.",
+  "surfaces": "The outsides of something.",
+  "scattered": "Lying here and there, without order.",
+  "scoria": "The name of a rock.",
+  "tufa": "The name of a rock."
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "Sedimentary samples",
+   "src": "L4 slides 32, 35 to 41, 44, 47, 49 and 50",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Can you see pieces?",
+     "pts": [
+      [
+       "Conglomerate",
+       "rounded pebbles"
+      ],
+      [
+       "Breccia",
+       "pieces with sharp corners"
+      ],
+      [
+       "Sandstone",
+       "sand grains, mostly quartz"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "What do you see in the rock?",
+     "pairs": [
+      [
+       "Conglomerate",
+       "Rounded pebbles"
+      ],
+      [
+       "Breccia",
+       "Pieces with sharp corners"
+      ],
+      [
+       "Sandstone",
+       "Sand grains, mostly quartz"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Too fine to see grains",
+     "pts": [
+      [
+       "Claystone",
+       "made of clay minerals, the finest of all"
+      ],
+      [
+       "Siltstone",
+       "quartz and clay minerals, a bit coarser"
+      ],
+      [
+       "Shale",
+       "like mudstone, but breaks into flat sheets"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the fine rocks.",
+     "pairs": [
+      [
+       "Claystone",
+       "Only clay minerals"
+      ],
+      [
+       "Siltstone",
+       "Quartz and clay, a bit coarser"
+      ],
+      [
+       "Shale",
+       "Breaks into flat sheets"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Calcite or silica?",
+     "pts": [
+      [
+       "Limestone",
+       "calcite. May contain fossils"
+      ],
+      [
+       "Travertine",
+       "calcite. Full of holes, often with bands"
+      ],
+      [
+       "Chert",
+       "silica. Hard, breaks with curved surfaces"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which rock is it?",
+     "bins": [
+      "Limestone",
+      "Travertine",
+      "Chert"
+     ],
+     "items": [
+      [
+       "Fossils inside",
+       0
+      ],
+      [
+       "Holes and bands",
+       1
+      ],
+      [
+       "Made of silica",
+       2
+      ],
+      [
+       "From a warm shallow sea",
+       0
+      ],
+      [
+       "From springs and caves",
+       1
+      ],
+      [
+       "Breaks with curved surfaces",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Where was it made?",
+     "pts": [
+      [
+       "Fine rocks",
+       "quiet water: lakes, lagoons, deep sea"
+      ],
+      [
+       "Sandstone",
+       "rivers, beaches, deserts"
+      ],
+      [
+       "Breccia",
+       "below steep slopes. Conglomerate: river channels"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the rock with its place.",
+     "pairs": [
+      [
+       "Claystone",
+       "Quiet lakes and deep sea"
+      ],
+      [
+       "Sandstone",
+       "Beaches and deserts"
+      ],
+      [
+       "Breccia",
+       "Below steep slopes"
+      ],
+      [
+       "Conglomerate",
+       "River channels"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Metamorphic samples",
+   "src": "L5 slides 21, 22 and 45 to 54",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Four kinds of layers",
+     "b": "Each one has its own word for the texture. <b>Gneiss</b> has light and dark bands: <b>gneissic banding</b>.",
+     "pts": [
+      [
+       "Slate",
+       "slaty cleavage, flat sheets"
+      ],
+      [
+       "Phyllite",
+       "phyllitic sheen, a silky shine"
+      ],
+      [
+       "Schist",
+       "schistosity, mica you can see"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the rock with its texture.",
+     "pairs": [
+      [
+       "Slate",
+       "Slaty cleavage"
+      ],
+      [
+       "Phyllite",
+       "Phyllitic sheen"
+      ],
+      [
+       "Schist",
+       "Schistosity"
+      ],
+      [
+       "Gneiss",
+       "Gneissic banding"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Minerals in the layers",
+     "pts": [
+      [
+       "Slate and phyllite",
+       "mica, chlorite, quartz, feldspar"
+      ],
+      [
+       "Schist",
+       "mica, quartz, feldspar, <b>garnet</b>"
+      ],
+      [
+       "Gneiss",
+       "quartz, feldspar, mica, <b>amphibole</b>"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "Schist has red {garnet}. Slate and phyllite have green {chlorite}. The dark bands in gneiss are mica and {amphibole}.",
+     "extra": [
+      "olivine",
+      "calcite"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Two pale rocks without layers",
+     "pts": [
+      [
+       "Quartzite",
+       "made of quartz. It was sandstone"
+      ],
+      [
+       "Marble",
+       "made of calcite, so it fizzes. It was limestone"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Quartzite or marble?",
+     "bins": [
+      "Quartzite",
+      "Marble"
+     ],
+     "items": [
+      [
+       "Made of quartz",
+       0
+      ],
+      [
+       "Made of calcite",
+       1
+      ],
+      [
+       "Was sandstone",
+       0
+      ],
+      [
+       "Was limestone",
+       1
+      ],
+      [
+       "Fizzes in acid",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three rocks that were basalt",
+     "pts": [
+      [
+       "Greenschist",
+       "chlorite and epidote. Green and layered"
+      ],
+      [
+       "Amphibolite",
+       "amphibole and plagioclase. Dark"
+      ],
+      [
+       "Eclogite",
+       "red garnet in green pyroxene"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the rock with its minerals.",
+     "pairs": [
+      [
+       "Greenschist",
+       "Chlorite and epidote"
+      ],
+      [
+       "Amphibolite",
+       "Amphibole and plagioclase"
+      ],
+      [
+       "Eclogite",
+       "Garnet and green pyroxene"
+      ],
+      [
+       "Marble",
+       "Calcite"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Rocks that look alike",
+   "src": "L3 slides 14, 15 and 44 to 53, L5 slides 19 and 51, practical 22 October",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Random or lined up?",
+     "b": "In an igneous rock the crystals lie in all directions. In most metamorphic rocks they are lined up. <b>Granite</b> and <b>orthogneiss</b> have almost the same minerals, but only orthogneiss has bands."
+    },
+    {
+     "t": "sort",
+     "q": "How do the crystals lie?",
+     "bins": [
+      "Random",
+      "Lined up"
+     ],
+     "items": [
+      [
+       "Granite",
+       0
+      ],
+      [
+       "Orthogneiss",
+       1
+      ],
+      [
+       "Gabbro",
+       0
+      ],
+      [
+       "Schist",
+       1
+      ],
+      [
+       "Diorite",
+       0
+      ],
+      [
+       "Slate",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Fine rocks: use the colour",
+     "b": "The volcanic rocks are too fine to see most minerals. Look at the colour.",
+     "pts": [
+      [
+       "Rhyolite",
+       "white, pink or orange"
+      ],
+      [
+       "Andesite",
+       "medium grey"
+      ],
+      [
+       "Basalt",
+       "dark grey to black"
+      ]
+     ]
+    },
+    {
+     "t": "order",
+     "q": "From light to dark.",
+     "items": [
+      "Rhyolite",
+      "Andesite",
+      "Basalt"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Two more traps",
+     "pts": [
+      [
+       "Granite or pegmatite?",
+       "the same minerals, but pegmatite crystals are huge"
+      ],
+      [
+       "Peridotite or eclogite?",
+       "both are green, but eclogite has red garnet"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which rock is it?",
+     "bins": [
+      "Pegmatite",
+      "Peridotite",
+      "Eclogite"
+     ],
+     "items": [
+      [
+       "Huge pale crystals",
+       0
+      ],
+      [
+       "Green with red garnet",
+       2
+      ],
+      [
+       "Mostly green olivine",
+       1
+      ],
+      [
+       "Looks like a giant granite",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "A full answer",
+     "b": "This is how you write it:<br><b>Minerals:</b> quartz, K-feldspar, plagioclase, biotite.<br><b>Texture:</b> coarse (phaneritic).<br><b>Type:</b> igneous, plutonic.<br><b>Name:</b> granite."
+    },
+    {
+     "t": "fill",
+     "q": "Your turn: basalt. Minerals: plagioclase and {pyroxene}. Texture: fine, so {aphanitic}. Type: {igneous}, volcanic.",
+     "extra": [
+      "foliated",
+      "sedimentary"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "A chart of questions",
+   "src": "Moodle: Rock recognition hint. The teacher: useful, but do not rely on it completely",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Start here",
+     "b": "The first question is always: do I see many <b>crystals</b>? If yes, how do they lie?",
+     "pts": [
+      [
+       "Scattered",
+       "light: granite or marble. Dark: gabbro"
+      ],
+      [
+       "In layers",
+       "all layers the same: schist. Different: gneiss"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "You see many crystals. Which rock is it?",
+     "pairs": [
+      [
+       "Scattered and dark",
+       "Gabbro"
+      ],
+      [
+       "Scattered, light, no fizz",
+       "Granite"
+      ],
+      [
+       "Scattered, light, fizzes",
+       "Marble"
+      ],
+      [
+       "Layers all the same",
+       "Schist"
+      ],
+      [
+       "Layers that differ",
+       "Gneiss"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "No crystals? Look for pieces",
+     "pts": [
+      [
+       "Small sand grains",
+       "sandstone"
+      ],
+      [
+       "Big pebbles",
+       "conglomerate"
+      ],
+      [
+       "Holes",
+       "dark: scoria or pumice. Light: tufa"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "What do you see?",
+     "bins": [
+      "Pieces",
+      "Holes"
+     ],
+     "items": [
+      [
+       "Sandstone",
+       0
+      ],
+      [
+       "Pumice",
+       1
+      ],
+      [
+       "Conglomerate",
+       0
+      ],
+      [
+       "Tufa",
+       1
+      ],
+      [
+       "Scoria",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Solid, no crystals, no pieces",
+     "b": "Ask in this order.",
+     "pts": [
+      [
+       "Does it fizz?",
+       "limestone"
+      ],
+      [
+       "Has it layers?",
+       "shiny: slate. Dull: shale"
+      ],
+      [
+       "Is it like glass?",
+       "yes: obsidian. No: light is rhyolite, dark is basalt"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Which rock is it?",
+     "pairs": [
+      [
+       "Fizzes",
+       "Limestone"
+      ],
+      [
+       "Shiny layers",
+       "Slate"
+      ],
+      [
+       "Dull layers",
+       "Shale"
+      ],
+      [
+       "Like glass",
+       "Obsidian"
+      ],
+      [
+       "Dark, no layers",
+       "Basalt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "type",
+     "q": "Pebbles with sharp corners, glued together. What is it?",
+     "a": "Breccia",
+     "hint": "The pieces did not travel far"
+    },
+    {
+     "t": "fill",
+     "q": "Marble. Minerals: {calcite}. Texture: {non-foliated}. Type: {metamorphic}. Acid: it {fizzes}.",
+     "extra": [
+      "quartz",
+      "igneous"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "A layered rock with a lot of mica and red garnet. What is it?",
+     "a": "Schist",
+     "hint": "Medium grade"
+    },
+    {
+     "t": "sort",
+     "q": "Which type is it?",
+     "bins": [
+      "Igneous",
+      "Sedimentary",
+      "Metamorphic"
+     ],
+     "items": [
+      [
+       "Dacite",
+       0
+      ],
+      [
+       "Chert",
+       1
+      ],
+      [
+       "Phyllite",
+       2
+      ],
+      [
+       "Pegmatite",
+       0
+      ],
+      [
+       "Siltstone",
+       1
+      ],
+      [
+       "Amphibolite",
+       2
+      ],
+      [
+       "Travertine",
+       1
+      ],
+      [
+       "Eclogite",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "A pale, hard rock made only of quartz. It was sandstone before. What is it?",
+     "a": "Quartzite",
+     "hint": "It does not fizz"
+    },
+    {
+     "t": "match",
+     "q": "Match the rock with its minerals.",
+     "pairs": [
+      [
+       "Diorite",
+       "Plagioclase and amphibole"
+      ],
+      [
+       "Peridotite",
+       "Olivine and pyroxene"
+      ],
+      [
+       "Greenschist",
+       "Chlorite and epidote"
+      ],
+      [
+       "Eclogite",
+       "Garnet and green pyroxene"
+      ],
+      [
+       "Limestone",
+       "Calcite"
+      ]
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "Which one is false?",
+     "true": [
+      "Orthogneiss has almost the same minerals as granite",
+      "Travertine is full of holes"
+     ],
+     "lie": "Chert fizzes because it is made of calcite",
+     "why": "Chert is made of silica, so it does not fizz."
+    },
+    {
+     "t": "type",
+     "q": "A dark, fine rock with plagioclase and pyroxene. What is it?",
+     "a": "Basalt",
+     "hint": "The volcanic twin of gabbro"
+    }
+   ]
+  }
+ ]
+}

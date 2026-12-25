@@ -243,6 +243,40 @@
       ]
      ],
      "why": "Dinosaurs are far too old for carbon-14: almost none of it is left."
+    },
+    {
+     "t": "learn",
+     "h": "Two uranium clocks",
+     "b": "Uranium has two clocks, and both end as lead.",
+     "pts": [
+      [
+       "Uranium-238",
+       "becomes lead-206"
+      ],
+      [
+       "Uranium-235",
+       "becomes lead-207. Its half-life is 704 million years"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the parent with its daughter.",
+     "pairs": [
+      [
+       "Uranium-238",
+       "Lead-206"
+      ],
+      [
+       "Uranium-235",
+       "Lead-207"
+      ],
+      [
+       "Carbon-14",
+       "Nitrogen-14"
+      ]
+     ],
+     "why": "The bigger uranium gives the smaller lead."
     }
    ]
   },
